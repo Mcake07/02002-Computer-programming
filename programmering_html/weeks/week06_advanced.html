@@ -1,0 +1,819 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 6: Advanced &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week06_advanced';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 7: Strings" href="../_scratch/w07.html" />
+    <link rel="prev" title="Week 6: Closure" href="week06_closure.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 6: Advanced</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced">Advanced</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-1-mutable-objects-as-default">Advanced 6.1: Mutable objects as default</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-2-why-0-indexing">Advanced 6.2: Why 0-Indexing?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-3-enumerate-and-zip">Advanced 6.3: <code class="docutils literal notranslate"><span class="pre">enumerate</span></code> and <code class="docutils literal notranslate"><span class="pre">zip</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-4-list-comprehension">Advanced 6.4: List Comprehension</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-5-sum-of-squares">Advanced 6.5: Sum of Squares</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-6-sum-anything">Advanced 6.6: Sum Anything</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-7-prime-numbers">Advanced 6.7: Prime Numbers</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-8-lists-of-zeros">Advanced 6.8: Lists of Zeros</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-9-list-of-functions">Advanced 6.9: List of Functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-10-additional-list-methods-and-functions">Advanced 6.10: Additional List Methods and Functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-11-median-of-a-list-of-numbers">Advanced 6.11: Median of a List of Numbers</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-11-pascal-s-triangle">Advanced 6.11: Pascal’s Triangle</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 6: Lists" src="../_images/w06.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-6-advanced">
+<h1>Week 6: Advanced<a class="headerlink" href="#week-6-advanced" title="Link to this heading">#</a></h1>
+<div class="meta-info-style">
+<p><strong>Note about the material in <em>Advanced</em> section.</strong>
+The advanced material contains more some additional topics related to the weeks’s content. You are not required to read this material, and none of the exercises or exam questions will rely on this material.</p>
+</div><section id="advanced">
+<h2>Advanced<a class="headerlink" href="#advanced" title="Link to this heading">#</a></h2>
+<section id="advanced-6-1-mutable-objects-as-default">
+<h3>Advanced 6.1: Mutable objects as default<a class="headerlink" href="#advanced-6-1-mutable-objects-as-default" title="Link to this heading">#</a></h3>
+<p>Last week, the advanced material covered Default Parameter Values in functions.</p>
+<p>Read <a class="reference external" href="https://www.geeksforgeeks.org/python/default-arguments-in-python/">Geeks for geeks: Default Arguments in Python</a>, specifically the part about <em>Using mutable objects as default argument values in python</em>, to learn why <code class="docutils literal notranslate"><span class="pre">None</span></code> is a commonly used default value in Python functions.</p>
+</section>
+<section id="advanced-6-2-why-0-indexing">
+<h3>Advanced 6.2: Why 0-Indexing?<a class="headerlink" href="#advanced-6-2-why-0-indexing" title="Link to this heading">#</a></h3>
+<p>In Python, the first element in a sequence has the index 0. This is called zero-indexing, and it is used in many programming languages. While this may seem unusual—since in everyday life we usually start counting from 1—zero-indexing has practical and historical reasons, connected to how computer memory works.</p>
+<p>A short explanation is that an index represents an offset from the start of a sequence, not the number of the element. The first element is 0 elements away from the start.</p>
+<p>For a slightly longer explanation, imagine that data is organized in blocks of 8 bytes. The offsets of these blocks, in bytes, are 0, 8, 16, 24, and so on. With zero-indexing, the starting position of each block can be computed simply as a product of block index and block size, which is exactly how hardware calculates memory addresses. Because this approach was practical in early programming languages that worked closely with low-level memory, zero-indexing became a standard convention adopted by many later languages, including Python.</p>
+</section>
+<section id="advanced-6-3-enumerate-and-zip">
+<h3>Advanced 6.3: <code class="docutils literal notranslate"><span class="pre">enumerate</span></code> and <code class="docutils literal notranslate"><span class="pre">zip</span></code><a class="headerlink" href="#advanced-6-3-enumerate-and-zip" title="Link to this heading">#</a></h3>
+<p>The functions <code class="docutils literal notranslate"><span class="pre">enumerate</span></code> and <code class="docutils literal notranslate"><span class="pre">zip</span></code> are commonly used with lists and loops. They allow you to iterate over multiple lists at the same time. The <code class="docutils literal notranslate"><span class="pre">enumerate</span></code> function returns both the index and the value of each element in a list. For example consider below:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">months</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"January"</span><span class="p">,</span> <span class="s2">"February"</span><span class="p">,</span> <span class="s2">"March"</span><span class="p">]</span>
+<span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">month</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">months</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Month </span><span class="si">{</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="si">}</span><span class="s2"> is </span><span class="si">{</span><span class="n">month</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The following code shows how <code class="docutils literal notranslate"><span class="pre">zip</span></code> can be used to iterate over multiple lists at the same time:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"Anne-marie"</span><span class="p">,</span> <span class="s2">"Benjamin"</span><span class="p">,</span> <span class="s2">"Cirkeline"</span><span class="p">]</span>
+<span class="n">ages</span> <span class="o">=</span> <span class="p">[</span><span class="mi">25</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">35</span><span class="p">]</span>
+<span class="n">occupations</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"Engineer"</span><span class="p">,</span> <span class="s2">"Doctor"</span><span class="p">,</span> <span class="s2">"Artist"</span><span class="p">]</span>
+<span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">age</span><span class="p">,</span> <span class="n">occupation</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">names</span><span class="p">,</span> <span class="n">ages</span><span class="p">,</span> <span class="n">occupations</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> is </span><span class="si">{</span><span class="n">age</span><span class="si">}</span><span class="s2"> years old and works as a </span><span class="si">{</span><span class="n">occupation</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="advanced-6-4-list-comprehension">
+<h3>Advanced 6.4: List Comprehension<a class="headerlink" href="#advanced-6-4-list-comprehension" title="Link to this heading">#</a></h3>
+<p>List comprehension is a powerful tool that can shorten code significantly and sometimes make it more readable (subjective). For example, consider the code below that generates a list of squared numbers using a list comprehension instead of a loop:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]</span>
+<span class="n">squared_numbers</span> <span class="o">=</span> <span class="p">[</span><span class="n">number</span><span class="o">**</span><span class="mi">2</span> <span class="k">for</span> <span class="n">number</span> <span class="ow">in</span> <span class="n">numbers</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">squared_numbers</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Similarly, the following snippets from the preparation material are shown with list comprehension:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">weekdays</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Monday'</span><span class="p">,</span> <span class="s1">'Tuesday'</span><span class="p">,</span> <span class="s1">'Wednesday'</span><span class="p">,</span> <span class="s1">'Thursday'</span><span class="p">,</span> <span class="s1">'Friday'</span><span class="p">]</span>
+<span class="n">lengths</span> <span class="o">=</span> <span class="p">[</span><span class="nb">len</span><span class="p">(</span><span class="n">weekday</span><span class="p">)</span> <span class="k">for</span> <span class="n">weekday</span> <span class="ow">in</span> <span class="n">weekdays</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">lengths</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">recorded_data</span> <span class="o">=</span> <span class="p">[</span><span class="mf">3.0</span><span class="p">,</span> <span class="mf">4.2</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mf">2.5</span><span class="p">,</span> <span class="mf">3.7</span><span class="p">,</span><span class="o">-</span><span class="mi">1000</span><span class="p">]</span>
+<span class="n">positive_data</span> <span class="o">=</span> <span class="p">[</span><span class="n">value</span> <span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">recorded_data</span> <span class="k">if</span> <span class="n">value</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">positive_data</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The <code class="docutils literal notranslate"><span class="pre">if</span></code> statement in list comprehension can be used to filter out elements that do not meet a certain condition. You can also use <code class="docutils literal notranslate"><span class="pre">if</span></code> and <code class="docutils literal notranslate"><span class="pre">else</span></code> the expression before the <code class="docutils literal notranslate"><span class="pre">for</span></code>. For example try below code:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]</span>
+<span class="n">even_or_odd</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"even"</span> <span class="k">if</span> <span class="n">number</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="s2">"odd"</span> <span class="k">for</span> <span class="n">number</span> <span class="ow">in</span> <span class="n">numbers</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">even_or_odd</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Rewrite the following example to use list comprehension:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">vowels</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'a'</span><span class="p">,</span> <span class="s1">'e'</span><span class="p">,</span> <span class="s1">'i'</span><span class="p">,</span> <span class="s1">'o'</span><span class="p">,</span> <span class="s1">'u'</span><span class="p">]</span>
+<span class="n">alphabet</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="s1">'abcdefghijklmnopqrstuvwxyz'</span><span class="p">)</span>
+<span class="n">consonants</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">letter</span> <span class="ow">in</span> <span class="n">alphabet</span><span class="p">:</span>
+    <span class="k">if</span> <span class="n">letter</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">vowels</span><span class="p">:</span>
+        <span class="n">consonants</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">letter</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">consonants</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="advanced-6-5-sum-of-squares">
+<h3>Advanced 6.5: Sum of Squares<a class="headerlink" href="#advanced-6-5-sum-of-squares" title="Link to this heading">#</a></h3>
+<p>Write a function <code class="docutils literal notranslate"><span class="pre">sum_of_squares</span></code> that takes an integer <code class="docutils literal notranslate"><span class="pre">n</span></code> and returns the sum of the squares of all integers from 1 to <code class="docutils literal notranslate"><span class="pre">n</span></code>. The function can be written in a single line using list comprehension.</p>
+</section>
+<section id="advanced-6-6-sum-anything">
+<h3>Advanced 6.6: Sum Anything<a class="headerlink" href="#advanced-6-6-sum-anything" title="Link to this heading">#</a></h3>
+<p>Rewrite the function <code class="docutils literal notranslate"><span class="pre">sum_anything</span></code>, which takes a list of numbers and number-like strings, to use list comprehension. Can you make the function a single line?</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">sum_anything</span><span class="p">(</span><span class="n">lst</span><span class="p">):</span>
+    <span class="n">total</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">element</span> <span class="ow">in</span> <span class="n">lst</span><span class="p">:</span>
+        <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">element</span><span class="p">)</span> <span class="o">==</span> <span class="nb">str</span><span class="p">:</span>
+            <span class="n">total</span> <span class="o">+=</span> <span class="nb">float</span><span class="p">(</span><span class="n">element</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">total</span> <span class="o">+=</span> <span class="n">element</span>
+    <span class="k">return</span> <span class="n">total</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">sum_anything</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"3"</span><span class="p">,</span> <span class="s2">"4.5"</span><span class="p">]))</span>
+</pre></div>
+</div>
+</section>
+<section id="advanced-6-7-prime-numbers">
+<h3>Advanced 6.7: Prime Numbers<a class="headerlink" href="#advanced-6-7-prime-numbers" title="Link to this heading">#</a></h3>
+<p>Write the following function in a single line using list comprehension:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">is_prime</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+    <span class="n">p</span> <span class="o">=</span> <span class="kc">True</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">n</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">n</span> <span class="o">%</span> <span class="n">i</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">p</span> <span class="o">=</span> <span class="kc">False</span>
+    <span class="k">return</span> <span class="n">p</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Remember, the <code class="docutils literal notranslate"><span class="pre">all</span></code> function can be used to check if all elements in a list are <code class="docutils literal notranslate"><span class="pre">True</span></code>.</p>
+</div>
+</section>
+<section id="advanced-6-8-lists-of-zeros">
+<h3>Advanced 6.8: Lists of Zeros<a class="headerlink" href="#advanced-6-8-lists-of-zeros" title="Link to this heading">#</a></h3>
+<p>Use list comprehension to create a list containing <code class="docutils literal notranslate"><span class="pre">n</span></code> zeros. Write a function <code class="docutils literal notranslate"><span class="pre">zero_list</span></code>, such that <code class="docutils literal notranslate"><span class="pre">zero_list(5)</span></code> returns <code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">0,</span> <span class="pre">0,</span> <span class="pre">0,</span> <span class="pre">0]</span></code>.</p>
+<p>Write an additional function called <code class="docutils literal notranslate"><span class="pre">zero_list_of_lists</span></code> such that <code class="docutils literal notranslate"><span class="pre">zero_list_of_lists(2,</span> <span class="pre">3)</span></code> returns <code class="docutils literal notranslate"><span class="pre">[[0,</span> <span class="pre">0,</span> <span class="pre">0],</span> <span class="pre">[0,</span> <span class="pre">0,</span> <span class="pre">0]]</span></code>.</p>
+</section>
+<section id="advanced-6-9-list-of-functions">
+<h3>Advanced 6.9: List of Functions<a class="headerlink" href="#advanced-6-9-list-of-functions" title="Link to this heading">#</a></h3>
+<p>Almost any object in Python can be stored in a list, including functions. This can be useful if you want to apply a series of functions to a value. For example try below:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">my_list</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]</span>
+<span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="p">[</span><span class="nb">len</span><span class="p">,</span> <span class="nb">min</span><span class="p">,</span> <span class="nb">max</span><span class="p">,</span> <span class="nb">sum</span><span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"f ="</span><span class="p">,</span> <span class="n">f</span><span class="o">.</span><span class="vm">__name__</span><span class="p">,</span> <span class="s2">", result ="</span><span class="p">,</span> <span class="n">f</span><span class="p">(</span><span class="n">my_list</span><span class="p">))</span>
+</pre></div>
+</div>
+</section>
+<section id="advanced-6-10-additional-list-methods-and-functions">
+<h3>Advanced 6.10: Additional List Methods and Functions<a class="headerlink" href="#advanced-6-10-additional-list-methods-and-functions" title="Link to this heading">#</a></h3>
+<p>The <code class="docutils literal notranslate"><span class="pre">insert</span></code> method can be used to insert an element at a specific index in a list. For example:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">rocky_planets</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"mercury"</span><span class="p">,</span> <span class="s2">"venus"</span><span class="p">,</span> <span class="s2">"mars"</span><span class="p">]</span>
+<span class="n">rocky_planets</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="s2">"earth"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">rocky_planets</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Notice that, of course the index of all elements after the inserted element will be increased by one.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">remove</span></code> method can be used to remove the first occurrence of a specific element in a list. For example:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">rocky_planets</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"mercury"</span><span class="p">,</span> <span class="s2">"venus"</span><span class="p">,</span> <span class="s2">"earth"</span><span class="p">,</span> <span class="s2">"mars"</span><span class="p">,</span> <span class="s2">"jupiter"</span><span class="p">]</span>
+<span class="n">rocky_planets</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="s2">"jupiter"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>This method is basically the same as using <code class="docutils literal notranslate"><span class="pre">rocky_planets.pop(rocky_planets.index(&quot;jupiter&quot;))</span></code>, but in a more readable way.</p>
+<p>During the course, the <code class="docutils literal notranslate"><span class="pre">sort</span></code> method was used to sort lists, however for cases where you want to sort a list without changing the original list, you can use the <code class="docutils literal notranslate"><span class="pre">sorted</span></code> function. The <code class="docutils literal notranslate"><span class="pre">sorted</span></code> function returns a new sorted list, while the <code class="docutils literal notranslate"><span class="pre">sort</span></code> method sorts the list in place. For example:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">3</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">]</span>
+<span class="n">sorted_numbers</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">numbers</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"sorted_numbers ="</span><span class="p">,</span> <span class="n">sorted_numbers</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"numbers ="</span><span class="p">,</span> <span class="n">numbers</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Similarly, the <code class="docutils literal notranslate"><span class="pre">reverse</span></code> method can be used to reverse a list in place (instead of using <code class="docutils literal notranslate"><span class="pre">my_list.sort(reversed=True)</span></code>), while the <code class="docutils literal notranslate"><span class="pre">reversed</span></code> function returns a new reversed list. For example:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">3</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">]</span>
+<span class="n">reversed_numbers</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nb">reversed</span><span class="p">(</span><span class="n">numbers</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"reversed_numbers ="</span><span class="p">,</span> <span class="n">reversed_numbers</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"numbers ="</span><span class="p">,</span> <span class="n">numbers</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>A small note about the <code class="docutils literal notranslate"><span class="pre">reversed</span></code> function: it returns an iterator, which is why we use <code class="docutils literal notranslate"><span class="pre">list(reversed(numbers))</span></code> to convert it to a list. Try to remove the <code class="docutils literal notranslate"><span class="pre">list</span></code> function and see what happens. The difference is similar to that of <code class="docutils literal notranslate"><span class="pre">range(5)</span></code> and <code class="docutils literal notranslate"><span class="pre">list(range(5))</span></code>.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">map</span></code> function can be used to apply a function to all elements in a list. For example:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">square</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span>
+<span class="n">squared_numbers</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="n">square</span><span class="p">,</span> <span class="n">numbers</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">squared_numbers</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Sometimes you may want to use a lambda function instead of defining a separate function. The code above can be shortened to:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]</span>
+<span class="n">squared_numbers</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span><span class="p">,</span> <span class="n">numbers</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>The <code class="docutils literal notranslate"><span class="pre">lambda</span></code> function is an anonymous function that can be used for simple operations. The syntax is <code class="docutils literal notranslate"><span class="pre">lambda</span> <span class="pre">arguments:</span> <span class="pre">expression</span></code>. For example, the two functions below are equivalent:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">polynomial1</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">a</span><span class="p">,</span><span class="n">b</span><span class="p">,</span><span class="n">c</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">a</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">b</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="n">c</span>
+<span class="n">polynomial2</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">x</span><span class="p">,</span><span class="n">a</span><span class="p">,</span><span class="n">b</span><span class="p">,</span><span class="n">c</span><span class="p">:</span> <span class="n">a</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">b</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="n">c</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">polynomial1</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">polynomial2</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+</pre></div>
+</div>
+</section>
+<section id="advanced-6-11-median-of-a-list-of-numbers">
+<h3>Advanced 6.11: Median of a List of Numbers<a class="headerlink" href="#advanced-6-11-median-of-a-list-of-numbers" title="Link to this heading">#</a></h3>
+<p>Complete the function median to find the median of a list of numbers. The median is the number that is in the middle of a data set if the set is ordered from largest to smallest. The function should take an input numbers and return the median. If the list has an even length, take the average of the two middle values. You should expect the results seen below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> median([1, 5, 2, 4, 3])
+3
+>>> median([2, 4, 6, 8, 5, 10, 12, 15, 16, 17])
+9.0
+>>> median([999,4,5,1])
+4.5
+</span></pre></div></div></div>
+</div>
+</section>
+<section id="advanced-6-11-pascal-s-triangle">
+<h3>Advanced 6.11: Pascal’s Triangle<a class="headerlink" href="#advanced-6-11-pascal-s-triangle" title="Link to this heading">#</a></h3>
+<p>Pascale’s triangle is a triangle of numbers where each number is the sum of the two numbers directly above it. The first few rows of Pascal’s triangle look like this:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>          <span class="mi">1</span>
+        <span class="mi">1</span>   <span class="mi">1</span>
+      <span class="mi">1</span>   <span class="mi">2</span>   <span class="mi">1</span>
+    <span class="mi">1</span>   <span class="mi">3</span>   <span class="mi">3</span>   <span class="mi">1</span>
+  <span class="mi">1</span>   <span class="mi">4</span>   <span class="mi">6</span>   <span class="mi">4</span>   <span class="mi">1</span>
+</pre></div>
+</div>
+<p>Write a function <code class="docutils literal notranslate"><span class="pre">pascals_triangle</span></code> that takes an integer <code class="docutils literal notranslate"><span class="pre">n</span></code> as input and displays the first <code class="docutils literal notranslate"><span class="pre">n</span></code> rows of Pascal’s triangle. Also see if you format the numbers in a nice way when printing a triangle with 2 or 3-digit numbers (up to <code class="docutils literal notranslate"><span class="pre">pascals_triangle(13)</span></code>)</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Consider using a list to represent the current row, starting with row 1 (<code class="docutils literal notranslate"><span class="pre">[1]</span></code>). Make a function/code to go from one row to the next.</p>
+<p>To format an integer, <code class="docutils literal notranslate"><span class="pre">x</span></code>, so it always has a width of 3 characters you can use <code class="docutils literal notranslate"><span class="pre">f&quot;{x:3d}&quot;</span></code>.</p>
+</div>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="week06_closure.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 6: Closure</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="../_scratch/w07.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 7: Strings</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced">Advanced</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-1-mutable-objects-as-default">Advanced 6.1: Mutable objects as default</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-2-why-0-indexing">Advanced 6.2: Why 0-Indexing?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-3-enumerate-and-zip">Advanced 6.3: <code class="docutils literal notranslate"><span class="pre">enumerate</span></code> and <code class="docutils literal notranslate"><span class="pre">zip</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-4-list-comprehension">Advanced 6.4: List Comprehension</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-5-sum-of-squares">Advanced 6.5: Sum of Squares</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-6-sum-anything">Advanced 6.6: Sum Anything</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-7-prime-numbers">Advanced 6.7: Prime Numbers</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-8-lists-of-zeros">Advanced 6.8: Lists of Zeros</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-9-list-of-functions">Advanced 6.9: List of Functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-10-additional-list-methods-and-functions">Advanced 6.10: Additional List Methods and Functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-11-median-of-a-list-of-numbers">Advanced 6.11: Median of a List of Numbers</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-6-11-pascal-s-triangle">Advanced 6.11: Pascal’s Triangle</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

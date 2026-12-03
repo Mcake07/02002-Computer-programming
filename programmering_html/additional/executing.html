@@ -1,0 +1,773 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Executing Python &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'additional/executing';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Run Python" href="run_python.html" />
+    <link rel="prev" title="Course Syllabus" href="syllabus.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../weeks/week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Executing Python</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-terminal">The Terminal</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interactive-mode">Interactive Mode</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#script-mode">Script Mode</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#output-in-the-interactive-and-script-modes">Output in the Interactive and Script Modes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#integrated-development-environments">Integrated Development Environments</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cell-mode">Cell Mode</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#jupyter-notebooks">Jupyter Notebooks</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#python-online">Python Online</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#executing-python-in-this-course">Executing Python in This Course</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="executing-python">
+<span id="executing"></span><h1>Executing Python<a class="headerlink" href="#executing-python" title="Link to this heading">#</a></h1>
+<div class="meta-info-style">
+<p><strong>This page.</strong>
+As soon as you start programming in Python, you need to execute Python code. Later, you might want to execute Python in different ways, depending on the task at hand. This page provides a systematic overview of different ways to execute Python code. You should visit this page in the first week of the course, and revisit it when you start using VS Code.</p>
+</div><p>A program is a file on your computer that can be executed. <em>Executing</em> (or <em>running</em>) a program means making it do what it is designed to do. Programs can perform various tasks, such as calculating, processing data, playing music, displaying images, downloading content from the internet, or executing other programs. For programs that are designed to keep running, we also say to <em>start</em> or <em>open</em> a program. In this course, we only write simple programs that print text and numbers.</p>
+<p>To create a program, programmers write instructions in a programming language. These instructions are referred to as the <em>source code</em> of the program, and writing code is also known as <em>coding</em>. The source code can be written and read by humans, but computers cannot understand it directly. To be executed, the source code must be translated into a language that the computer understands.</p>
+<p>For Python, this translation is performed using a program called the Python interpreter. When we talk about <em>installing Python</em>, we mean installing this interpreter on your computer.</p>
+<p>There are different ways to execute Python code. Some are more suitable when the program is complete, while others are more suitable when it is still being written and tested. In this course, you learn how to write small Python programs and execute them to check whether they work as expected. Most of the time, you’ll execute your programs in the same way, but it’s useful to know there are multiple options.</p>
+<p>This page introduces a few methods for executing Python code. The examples use simple Python commands, and you may guess what they do. Don’t worry if some parts are unclear. As you gain experience with writing programs, you will also be able to understand program execution. During the course, we’ll revisit this topic. Some details of executing Python might vary depending on your operating system and your Python installation. Here we explain the process in general terms, and the exercises provide specific instructions for Windows and macOS.</p>
+<section id="the-terminal">
+<h2>The Terminal<a class="headerlink" href="#the-terminal" title="Link to this heading">#</a></h2>
+<p>One way to execute Python code on any computer with Python installed is from the <em>terminal</em>. The terminal, sometimes referred to as the <em>command line</em>, allows you to interact with your computer by typing commands as text. While you are probably more familiar with using a mouse to navigate, the terminal is widely used because it provides access to advanced features. Using the terminal requires caution, as you can accidentally delete or modify important files or settings.</p>
+<p>You can learn Python without the terminal, but it is useful to know, as it is always available regardless of other tools.</p>
+<p>When you start a terminal, it displays some brief information. The last line ends with a symbol, called the <em>prompt</em>, indicating that the terminal is ready for input. The prompt is usually <code class="docutils literal notranslate"><span class="pre">&gt;</span></code> on Windows and <code class="docutils literal notranslate"><span class="pre">%</span></code> on macOS. To run a command in the terminal, you need to type it after the prompt and press Enter when done. We say that you <em>enter</em> the command.</p>
+<p>To start a program from the terminal, type its name, optionally followed by any required arguments, and press Enter. To start the Python interpreter, you enter <code class="docutils literal notranslate"><span class="pre">python</span></code>.</p>
+<p>You can only execute programs that your computer can find in the current folder, or in a special list of folders where the computer looks for programs to execute. This list is updated when you install new programs. For the <code class="docutils literal notranslate"><span class="pre">python</span></code> command to work, Python must be installed, and your computer must know its location. If you have followed the instructions from DTU’s Python Support, the Python interpreter should be installed and ready to use.</p>
+<p>The terminal allows you to execute Python code in either <em>interactive mode</em> or <em>script mode</em>.</p>
+</section>
+<section id="interactive-mode">
+<h2>Interactive Mode<a class="headerlink" href="#interactive-mode" title="Link to this heading">#</a></h2>
+<p>When you start the Python interpreter from the terminal, it will run in the <em>same window</em> as the terminal. To indicate that something has changed, the prompt will change to <code class="docutils literal notranslate"><span class="pre">&gt;&gt;&gt;</span></code>, indicating that Python code is expected. Every valid Python command you enter is executed immediately, and you can enter the next one. If you enter a command that computes or prints something, it appears immediately on the next line. The text printed as a result of a command is called the <em>output</em> of the command. If you define something, it will be remembered as long as the session lasts. To end the session, you enter <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">exit</span><span class="p">()</span></code></span>.</p>
+<p>This method of executing Python code is known as <em>interactive execution</em>.
+ 
+When we want to show you some Python code executed interactively, it will appear as shown in the box below. Here, <code class="docutils literal notranslate"><span class="pre">&gt;&gt;&gt;</span></code> is the prompt of the Python interpreter, followed by the commands entered. The lines without <code class="docutils literal notranslate"><span class="pre">&gt;&gt;&gt;</span></code> or <code class="docutils literal notranslate"><span class="pre">...</span></code> are the outputs of the previous command. Lines starting with <code class="docutils literal notranslate"><span class="pre">...</span></code> indicate that the command is not yet complete, and more input is expected. You do not need to type <code class="docutils literal notranslate"><span class="pre">&gt;&gt;&gt;</span></code> or <code class="docutils literal notranslate"><span class="pre">...</span></code> when you enter commands in the interpreter; they are only shown to indicate the context.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> message = "Hello, world!"
+>>> print(message)
+Hello, world!
+>>> message
+'Hello, world!'
+>>> a = 13
+>>> a
+13
+>>> for i in range(3):
+...     a + i
+13
+14
+15
+</span></pre></div></div></div>
+</div>
+<p>The code block above looks like a dialogue between you and the computer: you enter commands, and the computer responds with output. Learning to program involves understanding why commands produce specific outputs and knowing which commands to use to get the desired output.</p>
+</section>
+<section id="script-mode">
+<h2>Script Mode<a class="headerlink" href="#script-mode" title="Link to this heading">#</a></h2>
+<p>A downside of interactive execution is that the commands you entered are lost when you exit the session. If you want to run the same code again, you must retype it.</p>
+<p>Instead of starting from scratch every time, you can save the Python code in a file. Then, you can make the Python interpreter execute all commands from the file. For this, you need to tell the Python interpreter which file it should execute, which you do by adding the file name after the command <code class="docutils literal notranslate"><span class="pre">python</span></code> in the terminal.</p>
+<p>For example, if your Python code is in a file saved as <code class="docutils literal notranslate"><span class="pre">/Users/username/Documents/my_program.py</span></code>, you can run this file with the following command in the terminal.</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>/Users/username/Documents/my_program.py
+</pre></div>
+</div>
+<p>If you open the terminal in the folder where the file is located, you only need to write the file name. Therefore, if you are in the correct folder, you only need to enter the following command.</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>my_program.py
+</pre></div>
+</div>
+<p>This method of executing Python code is referred to as <em>script execution</em>, and the file containing the code is referred to as a <em>script</em>.</p>
+<p>When the Python script is executed, the Python interpreter reads the commands from the file and executes them one by one. Any output is printed in the terminal. Each time you run a script, you start a new session, and definitions are kept for the duration of the script.</p>
+<p>In this course, we will often show you Python code to be executed in script mode. It will look as shown below.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"Hello, world!"</span><span class="p">)</span>
+<span class="n">a</span> <span class="o">=</span> <span class="mi">13</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="mi">7</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>While less interactive, this also resembles communication: you write a list of commands and the computer responds with the output to all commands.</p>
+</section>
+<section id="output-in-the-interactive-and-script-modes">
+<h2>Output in the Interactive and Script Modes<a class="headerlink" href="#output-in-the-interactive-and-script-modes" title="Link to this heading">#</a></h2>
+<p>There are small differences in how the output is presented depending on whether the Python code is executed interactively or as a script. The key difference is that in the interactive mode, you can ask the Python interpreter to <em>evaluate</em> (compute) something, and it will display the result even if you don’t ask it to print. In the script mode, you always need to ask the program to print; otherwise, it will not display anything. In a way, the interactive mode assumes that you want to see the result, while the script mode assumes that you want the program to move on.</p>
+<p>Look at the example below to see how the output of the same commands looks when executed in the script and interactive modes.</p>
+<p>Interactive mode:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> print(7 + 13)
+20
+>>> 2 + 5
+7
+>>> b = 4 + 3
+>>> print(b)
+7
+</span></pre></div></div></div>
+</div>
+<p>Script mode:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="mi">7</span> <span class="o">+</span> <span class="mi">13</span><span class="p">)</span>
+<span class="mi">2</span> <span class="o">+</span> <span class="mi">5</span>
+<span class="n">b</span> <span class="o">=</span> <span class="mi">4</span> <span class="o">+</span> <span class="mi">3</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">b</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>20
+7
+</pre></div>
+</div>
+</div>
+</div>
+<p>In the interactive mode, the result of the computation <span class=highlight><span></span><code class="docutils literal notranslate"><span class="mi">2</span> <span class="o">+</span> <span class="mi">5</span></code></span> is printed, while in the script mode it is not. Note that executing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">b</span> <span class="o">=</span> <span class="mi">4</span> <span class="o">+</span> <span class="mi">3</span></code></span> never prints anything, because the result (the number 7) is assigned to <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">b</span></code></span> instead of being displayed. We will cover details about this in the weeks to come.</p>
+</section>
+<section id="integrated-development-environments">
+<h2>Integrated Development Environments<a class="headerlink" href="#integrated-development-environments" title="Link to this heading">#</a></h2>
+<p><em>Integrated Development Environments (IDEs)</em> are programs designed to help with writing, executing, and testing the code. IDEs are not needed to write Python code, but they can be extremely helpful. One simple IDE is <em>IDLE</em>, which comes with Python. You can start IDLE from the terminal.</p>
+<p>When you start IDLE, it opens a new window with the <code class="docutils literal notranslate"><span class="pre">&gt;&gt;&gt;</span></code> prompt, allowing you to execute Python code interactively, just like in the terminal. If you prefer to write a script, IDLE lets you open a blank page, write code, and save it as a Python script. You can then run the script by selecting the menu option instead of typing a command.</p>
+<p>Another popular IDE is <em>VS Code</em>, which usually is installed separately, but is installed by the installer from DTU’s Python Support. VS Code is a very powerful and highly customizable IDE. It can be used for many programming languages, not just Python. It has numerous features and has extensions that can add even more features. Because of its complexity, it can be overwhelming for beginners.</p>
+</section>
+<section id="cell-mode">
+<h2>Cell Mode<a class="headerlink" href="#cell-mode" title="Link to this heading">#</a></h2>
+<p>Both interactive and script modes have pros and cons. Script mode requires saving files, and if you want to experiment with the code, you need to execute the entire script each time. Interactive mode allows you to experiment, but only with one line of code at a time.</p>
+<p>To get the best of both worlds, many IDEs (including VS Code, but not IDLE) allow Python scripts to be divided into smaller blocks, called <em>cells</em>. This is done by inserting <span class=highlight><span></span><code class="docutils literal notranslate"><span class="c1">#%%</span></code></span> between the code blocks. Each cell can be executed independently, and the definitions are kept between cell executions. This lets you test parts of the code separately and re-run cells in any order and multiple times. However, you need to remember what has been executed and what has not. Such a script can still be executed using the script mode, making it a very flexible way of writing and testing code.</p>
+<p>For running cells, the IDE starts an interactive session, collects the code from the cell, and sends it to the Python interpreter. The output of the cell is collected and displayed in the IDE. This means that cell mode is built on top of interactive execution. The program providing this functionality is called a <em>kernel</em>, and needs to be installed separately from Python. When using cell mode, starting a new session is done by <em>restarting the kernel</em>.</p>
+<p>The output in cell mode is also a combination of interactive and script mode: the evaluation of the <em>last command</em> in the cell is displayed even if you do not print it.</p>
+</section>
+<section id="jupyter-notebooks">
+<h2>Jupyter Notebooks<a class="headerlink" href="#jupyter-notebooks" title="Link to this heading">#</a></h2>
+<p>A very popular way of running Python code is by using Jupyter Notebooks, which contain both text cells and executable code cells. Jupyter Notebooks are saved in a file with the extension <code class="docutils literal notranslate"><span class="pre">.ipynb</span></code>.</p>
+<p>The programs needed to view and run Jupyter Notebooks can be installed on your computer, and if you have run the installation script from DTU’s Python Support, you should already have them. Additionally, there are many popular online services that let you run Jupyter Notebooks for free. Executing a Jupyter Notebook requires a kernel, similar to cell mode.</p>
+<p>A big advantage of Jupyter Notebooks is that you can include nicely formatted text, images, videos, and mathematical formulae in the same document with the code. This is very useful when preparing reports, tutorials, or teaching material for science classes. In many of the courses at DTU, you will be given Jupyter Notebooks developed by the teachers, and you may be asked to modify or write Jupyter Notebooks for your assignments.</p>
+<p>A disadvantage of Jupyter Notebooks is that it can be hard to keep track of cell execution, similar to cell mode. You need to consider the order in which the cells are executed and how to break the code into cells. Furthermore, with Jupyter Notebooks, you might spend a lot of effort editing the notebook, because the code is in separate cells. Moving between cells and different types of cells can require a lot of editing expertise.</p>
+</section>
+<section id="python-online">
+<h2>Python Online<a class="headerlink" href="#python-online" title="Link to this heading">#</a></h2>
+<p>Many online services allow running Python code in the browser. This is useful when you don’t have Python installed on your computer, for example, if you have installation issues or when working on another computer. We provide the <a class="reference internal" href="run_python.html#run-python"><span class="std std-ref">Run Python</span></a> page, where you can run Python code in <em>script mode</em>, without installing anything.</p>
+</section>
+<section id="executing-python-in-this-course">
+<h2>Executing Python in This Course<a class="headerlink" href="#executing-python-in-this-course" title="Link to this heading">#</a></h2>
+<p>The focus of this course is on writing and running Python code, regardless of how it is executed.</p>
+<p>However, for all assignments and the final exam you need to write a Python file (<code class="docutils literal notranslate"><span class="pre">.py</span></code> file) with your solution, which we test by running it. This requires only the Python interpreter and relies fully on the definitions within the script. You can test your solution on your computer before submitting it, in the same way as we will test it after the submission.</p>
+<p>To prepare for this, you should practice writing and executing Python scripts. You can successfully complete the course using only script execution, so this is the most important execution mode to learn.</p>
+<p>While demonstrating the desired output, we may display it as if the instructions were executed interactively. This is because interactive mode immediately shows the result of each command, making it easier to follow. You should therefore be familiar with how interactive mode <em>looks</em>, but you don’t have to execute the code interactively.</p>
+<p>For development, cell mode can be helpful, but it requires that you know how cell mode works. If you decide to use cell mode, we recommend using cells within a <code class="docutils literal notranslate"><span class="pre">.py</span></code> file rather than Jupyter Notebooks. This approach allows you to test entire scripts easily and minimizes the time spent editing.</p>
+<p>The table below summarizes different ways to execute Python, with the first row showing the primary way we execute Python code in this course.</p>
+<style>
+.highlightfirstrow tbody tr:nth-child(1) {
+  background: var(--pst-color-table-row-hover-bg) !important;
+}
+.highlightfirstrow { /* center all content in the table */
+  text-align: center;
+}
+</style>
+
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Execution mode</p></th>
+<th class="head"><p>File type</p></th>
+<th class="head"><p>What gets executed</p></th>
+<th class="head"><p>What else can be accessed</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Script</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">.py</span></code></p></td>
+<td><p>The entire script</p></td>
+<td><p>Nothing (each run is independent)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Interactive</p></td>
+<td><p><em>N/A</em></p></td>
+<td><p>The entered line</p></td>
+<td><p>Everything defined in the session so far</p></td>
+</tr>
+<tr class="row-even"><td><p>Cell</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">.py</span></code> <br> with <span class=highlight><span></span><code class="docutils literal notranslate"><span class="c1">#%%</span></code></span></p></td>
+<td><p>The selected cell</p></td>
+<td><p>Everything defined in the session so far</p></td>
+</tr>
+<tr class="row-odd"><td><p>Notebook</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">.ipynb</span></code></p></td>
+<td><p>The selected cell</p></td>
+<td><p>Everything defined in the session so far</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./additional"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="syllabus.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Course Syllabus</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="run_python.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Run Python</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-terminal">The Terminal</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interactive-mode">Interactive Mode</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#script-mode">Script Mode</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#output-in-the-interactive-and-script-modes">Output in the Interactive and Script Modes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#integrated-development-environments">Integrated Development Environments</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cell-mode">Cell Mode</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#jupyter-notebooks">Jupyter Notebooks</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#python-online">Python Online</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#executing-python-in-this-course">Executing Python in This Course</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

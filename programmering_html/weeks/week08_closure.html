@@ -1,0 +1,740 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 8: Closure &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week08_closure';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 8: Advanced" href="week08_advanced.html" />
+    <link rel="prev" title="Week 8: In-Class" href="week08_inclass.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 8: Closure</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#syllabus">Syllabus</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#checkpoints">Checkpoints</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#checkpoint-8-1-booklet-layout">Checkpoint 8.1: Booklet Layout <i class="fa-solid fa-check-to-slot"></i></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#checkpoint-8-2-name-frequency">Checkpoint 8.2: Name Frequency <i class="fa-solid fa-check-to-slot"></i></a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 8: Dictionaries and Tuples" src="../_images/w08.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-8-closure">
+<span id="w08-closure"></span><h1>Week 8: Closure<a class="headerlink" href="#week-8-closure" title="Link to this heading">#</a></h1>
+
+<div class="panopto-wrapper">
+<div id="panopto-player-a00bb3bf-8597-4f48-9818-b4ec00c516b8" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; box-sizing: border-box;">
+<div class="panopto-duration", style="display: none;">3:55</div>
+</div>
+</div>
+
+<script>
+initPanoptoPlayer("panopto-player-a00bb3bf-8597-4f48-9818-b4ec00c516b8", "a00bb3bf-8597-4f48-9818-b4ec00c516b8");
+</script>
+<section id="syllabus">
+<h2>Syllabus<a class="headerlink" href="#syllabus" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>Dictionary, a collection of key-value pairs with unique and immutable keys</p></li>
+<li><p>Creating dictionaries: enclosing key-value pairs in curly brackets</p></li>
+<li><p>The keyword <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ow">in</span></code></span> for dictionaries operates on keys, not values</p></li>
+<li><p>Traversing a dictionary</p></li>
+<li><p>Accessing, adding, updating and removing (<span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">del</span></code></span>) key-value pairs</p></li>
+<li><p>Dictionaries are mutable</p></li>
+<li><p>Tuple, an immutable sequence of values</p></li>
+<li><p>Creating a tuple with or without parentheses, including a tuple with one element</p></li>
+<li><p>Indexing, slicing and traversing tuples</p></li>
+<li><p>Unpacking, i.e., <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">my_function</span><span class="p">()</span></code></span></p></li>
+<li><p>Using a tuple as a return value</p></li>
+</ul>
+</section>
+<section id="checkpoints">
+<h2>Checkpoints<a class="headerlink" href="#checkpoints" title="Link to this heading">#</a></h2>
+<section id="checkpoint-8-1-booklet-layout">
+<h3>Checkpoint 8.1: Booklet Layout <i class="fa-solid fa-check-to-slot"></i><a class="headerlink" href="#checkpoint-8-1-booklet-layout" title="Link to this heading">#</a></h3>
+<p>A booklet may be made by folding sheets of paper, as in the illustration below. When only one sheet of paper is used, the booklet has 4 pages. If two sheets are used, the booklet has 8 pages. Every additional sheet contributes 4 pages. Therefore, the number of pages in a booklet is always a multiple of 4.</p>
+<p>If we have a certain number of pages with content, and this number is not a multiple of 4, there will be up to 3 blank pages at the end of the booklet.</p>
+<div class="center responsive-image transparent-background" style="--width-desktop: 40%;">
+<p><img alt="A folded sheet makes a four-page booklet; two folded sheets make an eight-page booklet." src="../_images/w8_booklet_layout_themeaware.svg" /></p>
+</div>
+<p>Given a number of pages with content to be placed in a booklet, we want to know two things:</p>
+<ul class="simple">
+<li><p>the total number of pages in the smallest booklet that can accommodate the content,</p></li>
+<li><p>the number of blank pages in such a booklet.</p></li>
+</ul>
+<p>Write a function that takes as input the number of pages of content. The function should return the total number of pages in the smallest appropriate booklet, and the number of blank pages.</p>
+<p>As an example, consider having 17 pages with content. The number 17 is not a multiple of 4, so pages need to be added. Adding one or two blank pages will not be enough, since neither 18 nor 19 is a multiple of 4. Adding three blank pages will give 20, which is a multiple of 4. Therefore, the booklet has 20 pages, and there will be 3 blank pages. The desired output is shown in the code cell below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> booklet_layout(17)
+(20, 3)
+</span></pre></div></div></div>
+</div>
+<p>The filename and requirements are in the box below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">booklet_layout.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">booklet_layout</span><span class="n">(content_pages)</span></code></span></p>
+<p>Return the number of total and blank pages given content.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">content_pages</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span>, positive</p>
+</td><td>
+<p>The number of pages with content.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The number of total pages and the number of blank pages.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>Use the following script to check your function <a class="reference download internal" download="" href="../_downloads/e79ae55b62ef8ccbef3f1495d2cc0f75/test_booklet_layout.py"><code class="xref download docutils literal notranslate"><span class="pre">test_booklet_layout.py</span></code></a>. If your function fails the test in this script, it <em>will</em> also fail when you hand it in.</p>
+</section>
+<section id="checkpoint-8-2-name-frequency">
+<h3>Checkpoint 8.2: Name Frequency <i class="fa-solid fa-check-to-slot"></i><a class="headerlink" href="#checkpoint-8-2-name-frequency" title="Link to this heading">#</a></h3>
+<p>Given a list of full names, we need to know how many times each first name occurs in the list. Here, the first name is the part of the full name before the first space.</p>
+<p>Write a function that takes a list of full names as input. The function should return a dictionary where the keys are the first names from the list. The value of each key should be the number of times this first name occurs in the list.</p>
+<p>As an example, consider the input below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> names = ['Liv Ea Jensen',
+...         'Mads Oliver',
+...         'Steve Madsen',
+...         'Anna Simon',
+...         'Simon Gade',
+...         'Mads Kai Jensen']
+</span></pre></div></div></div>
+</div>
+<p>The first names are <strong>Liv</strong>, <strong>Mads</strong>, <strong>Steve</strong>, <strong>Anna</strong>, <strong>Simon</strong>, and <strong>Mads</strong>. The first name <strong>Mads</strong> occurs twice, and the other first names occur once. The function should therefore return a dictionary with keys and values as shown below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> name_frequency(names)
+{'Liv': 1, 'Mads': 2, 'Steve': 1, 'Anna': 1, 'Simon': 1}
+</span></pre></div></div></div>
+</div>
+<p>The filename and requirements are in the box below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">name_frequency.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">name_frequency</span><span class="n">(names)</span></code></span></p>
+<p>Return frequency of names in the list.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">names</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span></code></span></p>
+</td><td>
+<p>The names to analyze.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">dict</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The frequency of names.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>Use the following script to check your function <a class="reference download internal" download="" href="../_downloads/d691768330909fad3a63039354664b1e/test_name_frequency.py"><code class="xref download docutils literal notranslate"><span class="pre">test_name_frequency.py</span></code></a>. If your function fails the test in this script, it <em>will</em> also fail when you hand it in.</p>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="week08_inclass.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 8: In-Class</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week08_advanced.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 8: Advanced</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#syllabus">Syllabus</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#checkpoints">Checkpoints</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#checkpoint-8-1-booklet-layout">Checkpoint 8.1: Booklet Layout <i class="fa-solid fa-check-to-slot"></i></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#checkpoint-8-2-name-frequency">Checkpoint 8.2: Name Frequency <i class="fa-solid fa-check-to-slot"></i></a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

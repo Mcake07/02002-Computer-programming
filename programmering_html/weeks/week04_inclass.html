@@ -1,0 +1,1081 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 4: In-Class &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week04_inclass';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 4: Closure" href="week04_closure.html" />
+    <link rel="prev" title="Week 4: Preparation" href="week04_prep.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 4: In-Class</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-4-1-fish-population">Demo 4.1: Fish Population</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-4-2-candy-exchange">Demo 4.2: Candy Exchange</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-4-3-printing-song-lyrics">Code 4.3: Printing Song Lyrics</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-4-4-printing-numbers">Code 4.4: Printing Numbers</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-4-5-sum-of-numbers">Code 4.5: Sum of Numbers</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-4-6-factorial-buddy-exercise">Code 4.6: Factorial (Buddy-Exercise)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-4-7-equivalent-range-n-for-loops">Code 4.7: Equivalent <code class="docutils literal notranslate"><span class="pre">range(n)</span></code> For-Loops</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-4-8-printing-a-pyramid">Code 4.8: Printing a Pyramid</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-4-9-radioactive-decay">Problem 4.9: Radioactive Decay</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-4-10-half-life">Problem 4.10: Half-Life</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-4-11-collatz-conjecture">Problem 4.11: Collatz Conjecture</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-4-12-rabbit-population">Problem 4.12: Rabbit Population</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-4-13-debt">Problem 4.13: Debt</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-4-14-number-of-windows">Problem 4.14: Number of Windows</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-4-15-pythagorean-triples">Problem 4.15: Pythagorean Triples</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 4: Loops" src="../_images/w04.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-4-in-class">
+<h1>Week 4: In-Class<a class="headerlink" href="#week-4-in-class" title="Link to this heading">#</a></h1>
+<section id="demo">
+<h2>Demo<a class="headerlink" href="#demo" title="Link to this heading">#</a></h2>
+<div class="meta-info-style">
+<p><strong>Why do Pen&amp;Paper?</strong>
+Make sure you prioritize the Paper &amp; Pen part of the tasks and complete it before the live demo. Paper &amp; Pen exercises help you grasp the underlying process before turning it into code. At the same time, the result of the calculation provides testing values for validating the code you will write later.</p>
+</div><section id="demo-4-1-fish-population">
+<span id="w04-demo-fish-population"></span><h3>Demo 4.1: Fish Population<a class="headerlink" href="#demo-4-1-fish-population" title="Link to this heading">#</a></h3>
+<p>The fish population in a lake is influenced by two factors: natural growth, which increases the population, and fishing, which decreases it. Natural growth causes the population to increase each year. Fishing is regulated by the local authorities, who issue a number of fishing licenses. Therefore, the population of fish in the lake is modeled as</p>
+<div class="math notranslate nohighlight">
+\[ N_{\text{new}} = N_{\text{old}} + r N_{\text{old}} - l, \]</div>
+<p>where <span class="math notranslate nohighlight">\(r\)</span> is the growth rate, <span class="math notranslate nohighlight">\(l\)</span> is the number of licenses issued, <span class="math notranslate nohighlight">\(N_{\text{old}}\)</span> is the population of fish in the lake last year, and <span class="math notranslate nohighlight">\(N_{\text{new}}\)</span> is the population of fish in the lake this year.</p>
+<p>For an initial fish population of 15000, a growth rate of <span class="math notranslate nohighlight">\(r=0.25\)</span>, and 1000 licenses issued, we want to determine how the population in the lake changes over the following years. For simplicity, ignore the fact that a population of fish cannot be a decimal number in the real world.</p>
+<div class="task admonition">
+<p class="admonition-title">Pen &amp; Paper</p>
+<p>Using the model above, calculate the population for each of the next four years. You may do the calculations with a calculator or use Python as a calculator.</p>
+<p>If you do not have a pen or paper at hand, you can type your answers here:</p>
+<table>
+    <thead><tr><th>Year</th><td>Year 1</td><td>Year 2</td><td>Year 3</td><td>Year 4</td></tr></thead>
+    <tbody>
+        <tr>
+            <th>Population</th>
+            <td><input type="text" placeholder="..." style="width: 80px;"></td>
+            <td><input type="text" placeholder="..." style="width: 80px;"></td>
+            <td><input type="text" placeholder="..." style="width: 80px;"></td>
+            <td><input type="text" placeholder="..." style="width: 80px;"></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div class="demo dropdown admonition">
+<p class="admonition-title">Demo</p>
+<p>Write a script that prints the population of fish in the lake for the next 10 years. Start your script by defining the growth parameter, the initial population, and the number of licenses.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">growth_rate</span> <span class="o">=</span> <span class="mf">0.25</span>
+<span class="n">population</span> <span class="o">=</span> <span class="mi">15000</span>
+<span class="n">licenses</span> <span class="o">=</span> <span class="mi">1000</span>
+</pre></div>
+</div>
+<p>Try increasing the number of licenses to see how many fish can be caught for the population to continue growing each year.</p>
+</div>
+</section>
+<section id="demo-4-2-candy-exchange">
+<h3>Demo 4.2: Candy Exchange<a class="headerlink" href="#demo-4-2-candy-exchange" title="Link to this heading">#</a></h3>
+<p>The owner of a candy shop came up with a plan to reduce littering in front of the shop: <em>Bring back five candy wrappers, and get one candy for free!</em> This raises the question: If you start with a certain number of candies, how many candies can you actually end up eating? Assume that you keep returning wrappers as long as possible.</p>
+<div class="task admonition">
+<p class="admonition-title">Pen &amp; Paper</p>
+<p>You should answer the question above for two different starting amounts of candy. Begin with 14 candies, and then try 103 candies.</p>
+<table>
+    <thead>
+        <tr>
+            <th>Starting with:</th>
+            <td>14</td>
+            <td>103</td>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>Total candies eaten</th>
+            <td><input type="text" placeholder="..." style="width: 80px;"></td>
+            <td><input type="text" placeholder="..." style="width: 80px;"></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div class="demo dropdown admonition">
+<p class="admonition-title">Demo</p>
+<p>Write code that, given the number of candies you have, computes the number of candies you can end up eating.</p>
+</div>
+</section>
+</section>
+<section id="coding-practice">
+<h2>Coding Practice<a class="headerlink" href="#coding-practice" title="Link to this heading">#</a></h2>
+<section id="code-4-3-printing-song-lyrics">
+<h3>Code 4.3: Printing Song Lyrics<a class="headerlink" href="#code-4-3-printing-song-lyrics" title="Link to this heading">#</a></h3>
+<p>The lyrics to the song <em>“Around the World”</em> by Daft Punk consists of the line “Around the world, around the world” repeated 72 times. Write a script to print the lyrics of the song.</p>
+<p>The first two lines of the output should look like this:</p>
+<div class="highlight-markdown notranslate"><div class="highlight"><pre><span></span>Around the world, around the world
+Around the world, around the world
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Start with the for-loop-statement <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">72</span><span class="p">):</span></code></span></p>
+</div>
+</section>
+<section id="code-4-4-printing-numbers">
+<h3>Code 4.4: Printing Numbers<a class="headerlink" href="#code-4-4-printing-numbers" title="Link to this heading">#</a></h3>
+<p>First, write a for-loop that prints all the numbers from 1 to 20, each on its own line. Now, change your code such that it constructs a string with all the numbers up to 20, separated by spaces. After the loop is finished the code should print the string. The output should look like:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+</pre></div>
+</div>
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Look back at <a class="remove-link reference internal" href="week04_prep.html#w04-prep-collecting-values"><span class="std std-ref">Prep 4.5: Collecting Values</span></a>, where we start with the empty string <code class="docutils literal notranslate"><span class="pre">&quot;&quot;</span></code> and keep adding text to it.</p>
+</div>
+<p>Finally, change the for-loop into a while-loop which produces the same output.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>You now need a variable defined before the loop, e.g. <code class="docutils literal notranslate"><span class="pre">n</span></code>, <code class="docutils literal notranslate"><span class="pre">i</span></code> or <code class="docutils literal notranslate"><span class="pre">count</span></code> (or a different name of your choice) that counts up. The counting variable should be defined before the loop and updated inside the loop.</p>
+</div>
+</section>
+<section id="code-4-5-sum-of-numbers">
+<h3>Code 4.5: Sum of Numbers<a class="headerlink" href="#code-4-5-sum-of-numbers" title="Link to this heading">#</a></h3>
+<p>Sum the natural numbers from 1 up to <code class="docutils literal notranslate"><span class="pre">n</span></code> using a for loop. The integer variable <code class="docutils literal notranslate"><span class="pre">n</span></code> should be defined above your loop. For <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">=</span> <span class="pre">5</span></code>, your code should print the following:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>The sum of natural numbers up to 5 is 15
+</pre></div>
+</div>
+</div>
+</div>
+<p>Run the code for <code class="docutils literal notranslate"><span class="pre">n</span></code> set to <code class="docutils literal notranslate"><span class="pre">10</span></code>, <code class="docutils literal notranslate"><span class="pre">15</span></code>, <code class="docutils literal notranslate"><span class="pre">33</span></code>, and <code class="docutils literal notranslate"><span class="pre">42</span></code> and verify that your solution still produces the correct result.</p>
+<p>Now, construct the code which, given the value of <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">=</span> <span class="pre">5</span></code>, creates a and prints the following string:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1 + 2 + 3 + 4 + 5 = 15
+</pre></div>
+</div>
+</div>
+</div>
+<p>The code should work for any value of <code class="docutils literal notranslate"><span class="pre">n</span></code>.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>For this exercise, look back at <a class="remove-link reference internal" href="week04_prep.html#w04-prep-collecting-values"><span class="std std-ref">Prep 4.5: Collecting Values</span></a>. We suggest that you copy the code from the preparation and keep modifying it until you get the desired output:</p>
+<ul class="simple">
+<li><p>First, adjust the range of the for loop such that the string is <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">2</span> <span class="pre">3</span> <span class="pre">4</span> <span class="pre">5</span> </code>.</p></li>
+<li><p>Now, modify the reassignment inside the loop such that the string is <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">+</span> <span class="pre">2</span> <span class="pre">+</span> <span class="pre">3</span> <span class="pre">+</span> <span class="pre">4</span> <span class="pre">+</span> <span class="pre">5</span> <span class="pre">+</span> </code>.</p></li>
+<li><p>Now, modify the stop value in the range such that the string is <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">+</span> <span class="pre">2</span> <span class="pre">+</span> <span class="pre">3</span> <span class="pre">+</span> <span class="pre">4</span> <span class="pre">+</span> </code>.</p></li>
+<li><p>Now, add a line of code <em>after</em> the loop such that the string becomes <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">+</span> <span class="pre">2</span> <span class="pre">+</span> <span class="pre">3</span> <span class="pre">+</span> <span class="pre">4</span> <span class="pre">+</span> <span class="pre">5</span> <span class="pre">=</span> </code>.</p></li>
+<li><p>Finally, add the total sum to the string, which you computed in the first part of the exercise, such that the output is <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">+</span> <span class="pre">2</span> <span class="pre">+</span> <span class="pre">3</span> <span class="pre">+</span> <span class="pre">4</span> <span class="pre">+</span> <span class="pre">5</span> <span class="pre">=</span> <span class="pre">15</span></code>.</p></li>
+<li><p>Optionally, look at your code and see if you can combine some of the reassignments to make your code more compact.</p></li>
+</ul>
+</div>
+</section>
+<section id="code-4-6-factorial-buddy-exercise">
+<h3>Code 4.6: Factorial (Buddy-Exercise)<a class="headerlink" href="#code-4-6-factorial-buddy-exercise" title="Link to this heading">#</a></h3>
+<p>The factorial of a positive integer <span class="math notranslate nohighlight">\(n\)</span>, denoted <span class="math notranslate nohighlight">\(n!\)</span>, is defined as:</p>
+<div class="math notranslate nohighlight">
+\[ n! = 1 \cdot 2 \cdot 3 \cdot \dots \cdot (n-1) \cdot n .\]</div>
+<p>You are preparing educational material for a math class, and you want to show some examples of factorials. For this, you need a script that, given a positive integer <code class="docutils literal notranslate"><span class="pre">n</span></code>, prints all the factorials from <code class="docutils literal notranslate"><span class="pre">1</span></code> to <code class="docutils literal notranslate"><span class="pre">n</span></code>, including both the expression, calculations and the results.</p>
+<p>Below are two scripts attempting to solve the problem. Agree with your buddy which script should each of you focus on.</p>
+<p>Try your script. Does it produce the correct output? Analyze the code and figure out how the code work. Explain the code to your buddy. Discuss the differences between the two scripts.</p>
+<div class="sd-tab-set docutils">
+<input checked="checked" id="sd-tab-item-0" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-0-content" class="sd-tab-label" for="sd-tab-item-0">
+Script A</label><div class="sd-tab-content docutils" id="sd-tab-item-0-content">
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">n</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="n">fact_str</span> <span class="o">=</span> <span class="s2">""</span>
+<span class="n">solution</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">n</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+    <span class="n">fact_str</span> <span class="o">=</span> <span class="n">fact_str</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
+    <span class="n">solution</span> <span class="o">=</span> <span class="n">solution</span> <span class="o">*</span> <span class="n">i</span>
+    <span class="nb">print</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">i</span><span class="p">)</span> <span class="o">+</span> <span class="s2">"! ="</span><span class="p">,</span> <span class="n">fact_str</span><span class="p">,</span> <span class="s2">"="</span><span class="p">,</span> <span class="n">solution</span><span class="p">)</span>
+    <span class="n">fact_str</span> <span class="o">=</span> <span class="n">fact_str</span> <span class="o">+</span> <span class="s2">" * "</span>
+</pre></div>
+</div>
+</div>
+<input id="sd-tab-item-1" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-1-content" class="sd-tab-label" for="sd-tab-item-1">
+Script B</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content">
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">n</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">n</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+    <span class="n">fact_str</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">i</span><span class="p">)</span> <span class="o">+</span> <span class="s2">"! = 1"</span>
+    <span class="n">solution</span> <span class="o">=</span> <span class="mi">1</span>
+    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">i</span> <span class="o">+</span><span class="mi">1</span> <span class="p">):</span>
+        <span class="n">fact_str</span> <span class="o">=</span> <span class="n">fact_str</span> <span class="o">+</span> <span class="s2">" * "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">j</span><span class="p">)</span>
+        <span class="n">solution</span> <span class="o">=</span> <span class="n">solution</span> <span class="o">*</span> <span class="n">j</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">fact_str</span> <span class="o">+</span> <span class="s2">" = "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">solution</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="code-4-7-equivalent-range-n-for-loops">
+<h3>Code 4.7: Equivalent <code class="docutils literal notranslate"><span class="pre">range(n)</span></code> For-Loops<a class="headerlink" href="#code-4-7-equivalent-range-n-for-loops" title="Link to this heading">#</a></h3>
+<p>The for-loop of the form <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">c</span><span class="p">):</span></code></span> can be rewritten as a for-loop of the form <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">):</span></code></span> by selecting the appropriate value of <code class="docutils literal notranslate"><span class="pre">n</span></code> and computing the value of <code class="docutils literal notranslate"><span class="pre">i</span></code> inside the loop.</p>
+<p>For example, the for-loop</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="o">-</span><span class="mi">2</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>may be rewritten as</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">):</span>
+    <span class="n">i</span> <span class="o">=</span> <span class="mi">10</span> <span class="o">-</span> <span class="n">k</span> <span class="o">*</span> <span class="mi">2</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>For each of the following for loops, write a for-loop of the form <code class="docutils literal notranslate"><span class="pre">for</span> <span class="pre">k</span> <span class="pre">in</span> <span class="pre">range(n):</span></code> that produces the same output:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">for</span> <span class="pre">i</span> <span class="pre">in</span> <span class="pre">range(4,</span> <span class="pre">-1,</span> <span class="pre">-1):</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">for</span> <span class="pre">i</span> <span class="pre">in</span> <span class="pre">range(1,</span> <span class="pre">10,</span> <span class="pre">2):</span></code></p></li>
+</ul>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>To figure out the value of <code class="docutils literal notranslate"><span class="pre">n</span></code>, look at the number of iterations in the original for-loop.
+The value of <code class="docutils literal notranslate"><span class="pre">i</span></code> can be computed by multiplying <code class="docutils literal notranslate"><span class="pre">k</span></code> by the step size and adding it to the start value.</p>
+</div>
+</section>
+<section id="code-4-8-printing-a-pyramid">
+<h3>Code 4.8: Printing a Pyramid<a class="headerlink" href="#code-4-8-printing-a-pyramid" title="Link to this heading">#</a></h3>
+<p>In this exercise, you should write a program that prints a pyramid of a desired height using <code class="docutils literal notranslate"><span class="pre">*</span></code>. For example, for <code class="docutils literal notranslate"><span class="pre">height</span> <span class="pre">=</span> <span class="pre">5</span></code>, the output should look like this:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>     *
+    ***
+   *****
+  *******
+ *********
+</pre></div>
+</div>
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Notice that for <code class="docutils literal notranslate"><span class="pre">height</span> <span class="pre">=</span> <span class="pre">5</span></code>, you need to create two sequences. One is the number of empty spaces in front of the stars, which is <span class="math notranslate nohighlight">\(4, 3, 2, 1, 0\)</span>. The other sequence is the number of stars in each row, which is <span class="math notranslate nohighlight">\(1, 3, 5, 7, 9\)</span>. Make the for-loops in the form <code class="docutils literal notranslate"><span class="pre">for</span> <span class="pre">k</span> <span class="pre">in</span> <span class="pre">range(n):</span></code> that print the sequences.</p>
+<p>Now combine the two loops so that the resulting output of the loop looks like this</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>4 1
+3 3
+2 5
+1 7
+0 9
+</pre></div>
+</div>
+<p>Now it is easy to construct the lines with spaces and stars using string repetition and concatenation operators, as we did in the second week of the course.</p>
+<p>For a hint to produce the first sequence, look back at <a class="remove-link reference internal" href="week04_prep.html#w04-prep-using-iter-var"><span class="std std-ref">Prep 4.4: Using the Iteration Variable</span></a>.</p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<p>If you followed the hints above, you should have come up with a solution similar to the following code.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">height</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">height</span><span class="p">):</span>
+    <span class="n">spaces</span> <span class="o">=</span> <span class="p">(</span><span class="n">height</span> <span class="o">-</span> <span class="mi">1</span> <span class="o">-</span> <span class="n">i</span><span class="p">)</span>
+    <span class="n">stars</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">i</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">spaces</span> <span class="o">*</span> <span class="s2">" "</span><span class="p">,</span> <span class="n">stars</span> <span class="o">*</span> <span class="s2">"*"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</section>
+</section>
+<section id="problem-solving">
+<h2>Problem Solving<a class="headerlink" href="#problem-solving" title="Link to this heading">#</a></h2>
+<section id="problem-4-9-radioactive-decay">
+<h3>Problem 4.9: Radioactive Decay<a class="headerlink" href="#problem-4-9-radioactive-decay" title="Link to this heading">#</a></h3>
+<p>You are modeling the decay of a lump of radioactive material. After each hour, 90% of the material remains.</p>
+<p>Write a script that prints the amount of material remaining after <span class="math notranslate nohighlight">\(1, 2, 3, ..., 10\)</span> hours, given an initial amount. Start your script by defining the fraction of material remaining, and the initial amount as shown below.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">R</span> <span class="o">=</span> <span class="mf">0.9</span>  <span class="c1"># remaining fraction after each hour</span>
+<span class="n">amount</span> <span class="o">=</span> <span class="mf">2.5</span>
+</pre></div>
+</div>
+<p>The first three lines of the output should look like the one below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>The amount left after 1 hours is 2.25
+The amount left after 2 hours is 2.025
+The amount left after 3 hours is 1.8225
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="problem-4-10-half-life">
+<h3>Problem 4.10: Half-Life<a class="headerlink" href="#problem-4-10-half-life" title="Link to this heading">#</a></h3>
+<p>Each hour, 90% of the radioactive material remains. You would like to know how long it takes for the amount of material to fall below half of the initial amount.</p>
+<p>Write a script that prints the amount of material remaining each hour until it is less than half of the initial amount. When that happens, the script should also print how many hours it took to reach that point. Your script should work correctly for any initial amount of material and for any valid remaining fraction.</p>
+<p>For example, a script starting with</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">R</span> <span class="o">=</span> <span class="mf">0.75</span>
+<span class="n">amount</span> <span class="o">=</span> <span class="mf">6.5</span>
+</pre></div>
+</div>
+<p>should print the following.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>The amount left after 1 hours is 4.875
+The amount left after 2 hours is 3.65625
+The amount left after 3 hours is 2.7421875
+The amount is below half after 3 hours
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="problem-4-11-collatz-conjecture">
+<h3>Problem 4.11: Collatz Conjecture<a class="headerlink" href="#problem-4-11-collatz-conjecture" title="Link to this heading">#</a></h3>
+<p>The Collatz conjecture is an unsolved problem in mathematics. One step of the Collatz conjecture is defined as:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split} f(n) = \begin{cases}
+    n/2 &amp; \text{if $n$ is even} \\
+    3n+1 &amp; \text{if $n$ is odd}
+\end{cases} \end{split}\]</div>
+<p>The conjecture states that for any positive integer <span class="math notranslate nohighlight">\(n\)</span>, the sequence <span class="math notranslate nohighlight">\(n, \, f(n), \, f(f(n)), \, f(f(f(n))), \, \ldots\)</span> will eventually reach the number 1. However, whether the conjecture is true has not yet been proven or disproven. You should write a script that counts the number of steps required to reach the number 1 from a given positive integer <span class="math notranslate nohighlight">\(n\)</span>.</p>
+<p>Consider starting with <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">=</span> <span class="pre">3</span></code>. Since <span class="math notranslate nohighlight">\(3\)</span> is an odd number, the next number in the sequence is <span class="math notranslate nohighlight">\(3 \cdot 3 + 1=10\)</span>. This is an even number, so the next number in the sequence is  <span class="math notranslate nohighlight">\(10/2=5\)</span>. The full sequence is <span class="math notranslate nohighlight">\(3, 10, 5, 16, 8, 4, 2, 1\)</span>, and it took 7 steps to reach the number 1. You should print a message like the one below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Stopped after 7 steps
+</pre></div>
+</div>
+</div>
+</div>
+<p>Test your code with <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">=</span> <span class="pre">27</span></code>, which should stop after 111 steps, and <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">=</span> <span class="pre">127</span></code>, which should stop after 46 steps.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Remember, that the modulo operator (<code class="docutils literal notranslate"><span class="pre">%</span></code>) gives the remainder after division. This can be used to test whether numbers are odd or even, since even numbers are divisible by 2.</p>
+</div>
+</section>
+<section id="problem-4-12-rabbit-population">
+<h3>Problem 4.12: Rabbit Population<a class="headerlink" href="#problem-4-12-rabbit-population" title="Link to this heading">#</a></h3>
+<p>We assume that a baby rabbit becomes a child after 1 month, and a child rabbit becomes an adult after 1 month. Each adult produces <span class="math notranslate nohighlight">\(k\)</span> baby rabbits every month. (Equivalently, each pair of adults produces <span class="math notranslate nohighlight">\(2k\)</span> baby rabbits.)</p>
+<p>The population changes from one month to the next according to the following rules:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split} \begin{aligned} \nonumber
+A_{t+1} &amp;= A_t + C_t \\ \nonumber
+C_{t+1} &amp;= B_t \\ \nonumber
+B_{t+1} &amp;= k  A_t
+\end{aligned} \end{split}\]</div>
+<p>Here, <span class="math notranslate nohighlight">\(A_t\)</span> is the number of adult rabbits at month <span class="math notranslate nohighlight">\(t\)</span>, <span class="math notranslate nohighlight">\(C_t\)</span> is the number of child rabbits, <span class="math notranslate nohighlight">\(B_t\)</span> is the number of baby rabbits, and <span class="math notranslate nohighlight">\(k\)</span> is the number of babies produced by each adult.</p>
+<p>Write a script that computes the numbers of adult, child, and baby rabbits for 12 months. The script should begin with the code below:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">adult</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="n">child</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="n">baby</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="n">k</span> <span class="o">=</span> <span class="mi">3</span>
+</pre></div>
+</div>
+<p>The script should print the number of adult, child, and baby rabbits for each month. The first lines of the printout should look like this:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Month 1 : 0 baby, 2 child, 0 adult
+Month 2 : 0 baby, 0 child, 2 adult
+Month 3 : 6 baby, 0 child, 2 adult
+Month 4 : 6 baby, 6 child, 2 adult
+Month 5 : 6 baby, 6 child, 8 adult
+</pre></div>
+</div>
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Notice that all the new values depend on the old values. If you overwrite one value, you will not be able to compute the other new values correctly. You can use other variable names to store the new values. Then make a reassignment so that the new values are used as the old values in the next iteration.</p>
+</div>
+</section>
+<section id="problem-4-13-debt">
+<h3>Problem 4.13: Debt<a class="headerlink" href="#problem-4-13-debt" title="Link to this heading">#</a></h3>
+<p>You have taken a loan with a certain monthly interest rate, and you are going to pay it back with a fixed monthly payment. Every month, the debt is computed by first adding the interest to the debt, and then subtracting the monthly payment. For example, if the debt is 20000 kr, the monthly interest rate is 5%, and the monthly payment is 2000 kr, the debt after the first month can be calculated as:</p>
+<div class="math notranslate nohighlight">
+\[ 20000 + \underbrace{0.05 \cdot 20000}_\text{interest} - \underbrace{2000}_\text{payment} = 19000 \]</div>
+<p>If, after interest is added, the debt is smaller than the monthly payment, only the remaining debt should be paid. For example, if at some point the debt becomes 1000 kr after adding interest, we have:</p>
+<div class="math notranslate nohighlight">
+\[ 1000 + 0.05 \cdot 1000 = 1050 \]</div>
+<p>which is smaller than the monthly payment. Then, only the remaining debt is paid, and the debt is paid off.</p>
+<p>We want to compute how long it takes to pay off a debt and how much you will pay in total. Write a script that starts by defining the parameters below.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">debt</span> <span class="o">=</span> <span class="mi">20000</span>                  <span class="c1"># Initial debt amount in kr</span>
+<span class="n">monthly_payment</span> <span class="o">=</span> <span class="mi">2000</span>        <span class="c1"># Fixed monthly payment amount in kr</span>
+<span class="n">interest_rate</span> <span class="o">=</span> <span class="mf">0.05</span>          <span class="c1"># 5% interest rate per month</span>
+</pre></div>
+</div>
+<p>For each month:</p>
+<ul class="simple">
+<li><p>Compute the interest, which is the product of the interest rate and debt. Then, add the interest to the debt.</p></li>
+<li><p>Determine whether the whole debt can be paid off this month. If not, pay the monthly payment. Otherwise, pay the remaining debt.</p></li>
+</ul>
+<p>As you do the calculations, keep track of the total amount paid and the number of months. Finally, you should print the total amount paid and the time it took to pay off the debt. You don’t need to round any values, but you may print the amounts rounded to two decimal places. With the parameters above, the result should look like this:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Debt paid after 15 months.
+Total payment 28421.44 kr.
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="problem-4-14-number-of-windows">
+<h3>Problem 4.14: Number of Windows<a class="headerlink" href="#problem-4-14-number-of-windows" title="Link to this heading">#</a></h3>
+<p>You are now a construction engineer, and you need to order windows for a street of 11 newly built houses. The municipality has designed a peculiar street where all houses are one-story tall and have square ground plans. However, their side lengths increase by one meter for each house further down the street. The first house has a side length of 20 meters, the second 21 meters, and so on until the last house, which has a side length of 30 meters.</p>
+<p>On each side of each house, you want to place as many windows as possible in one horizontal row. Each window is 1.5 meters wide, and windows can start directly at a corner, but there should be at least 1 meter of space between each window. For example, if the side is 8 meters long, you could place the first window in the corner and then have two more windows with 1 meter of space between them. This gives <span class="math notranslate nohighlight">\(1.5 + 1 + 1.5 + 1 + 1.5 + 1 = 7.5\)</span>, leaving no space for another window. If the side is 9 meters long, you could place 4 windows corner to corner.</p>
+<p>Write code that prints the number of windows needed for each building. Finally, the code should print the total number of windows for the entire street.</p>
+<p>You will need the following variables:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">window_width</span> <span class="o">=</span> <span class="mf">1.5</span>
+<span class="n">window_spacing</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="n">minimum_side_length</span> <span class="o">=</span> <span class="mi">20</span>
+<span class="n">maximum_side_length</span> <span class="o">=</span> <span class="mi">30</span>
+</pre></div>
+</div>
+<p>The printed output for a street with only 4 houses (i.e., <code class="docutils literal notranslate"><span class="pre">maximum_side_length</span> <span class="pre">=</span> <span class="pre">23</span></code>) should look like this:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>We need 32 windows for a house with side length 20
+We need 32 windows for a house with side length 21
+We need 36 windows for a house with side length 22
+We need 36 windows for a house with side length 23
+We need 136 windows in total
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="problem-4-15-pythagorean-triples">
+<h3>Problem 4.15: Pythagorean Triples<a class="headerlink" href="#problem-4-15-pythagorean-triples" title="Link to this heading">#</a></h3>
+<div class="center responsive-image transparent-background" style="--width-desktop: 80%;">
+<p><img alt="Pythagorean triples" src="../_images/w4_pythagorean_triples_themeaware.svg" /></p>
+</div><p>A Pythagorean triple is a set of three positive integers <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(b\)</span>, and <span class="math notranslate nohighlight">\(c\)</span> such that <span class="math notranslate nohighlight">\(a^2 + b^2 = c^2\)</span>. For example, <span class="math notranslate nohighlight">\(3^2 + 4^2 = 5^2\)</span>. Given a maximum search variable <code class="docutils literal notranslate"><span class="pre">n_search_max</span></code>, write a script that finds all Pythagorean triples where <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(b\)</span>, and <span class="math notranslate nohighlight">\(c\)</span> are all less than or equal to <code class="docutils literal notranslate"><span class="pre">n_search_max</span></code>. You should avoid printing duplicates, for instance (3, 4, 5) and (4, 3, 5) should be considered the same triple.</p>
+<p>For <code class="docutils literal notranslate"><span class="pre">n_search_max</span> <span class="pre">=</span> <span class="pre">20</span></code>, your output should look like this:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>3 4 5 is a Pythagorean triple
+6 8 10 is a Pythagorean triple
+5 12 13 is a Pythagorean triple
+9 12 15 is a Pythagorean triple
+8 15 17 is a Pythagorean triple
+12 16 20 is a Pythagorean triple
+</pre></div>
+</div>
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>You can use three nested loops to iterate over all possible combinations of <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(b\)</span>, and <span class="math notranslate nohighlight">\(c\)</span>. To avoid duplicates, adjust the range of the inner loops. For example, if the outer loop is iterating over <span class="math notranslate nohighlight">\(c\)</span>, the iteration of <span class="math notranslate nohighlight">\(b\)</span> should not go beyond <span class="math notranslate nohighlight">\(c\)</span>.</p>
+</div>
+<h2>Solutions to Demo Tasks</h2><div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 4.1: Fish Population</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">growth_rate</span> <span class="o">=</span> <span class="mf">0.25</span>
+<span class="n">population</span> <span class="o">=</span> <span class="mi">15000</span>
+<span class="n">licenses</span> <span class="o">=</span> <span class="mi">1000</span>
+<span class="k">for</span> <span class="n">y</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">11</span><span class="p">):</span>
+    <span class="n">population</span> <span class="o">=</span> <span class="n">population</span> <span class="o">+</span> <span class="n">growth_rate</span> <span class="o">*</span> <span class="n">population</span> <span class="o">-</span> <span class="n">licenses</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">'The population after'</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="s1">'years is'</span><span class="p">,</span> <span class="n">population</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 4.2: Candy Exchange</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">candies</span> <span class="o">=</span> <span class="mi">103</span>
+<span class="n">eaten</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="k">while</span> <span class="n">candies</span> <span class="o">&gt;=</span> <span class="mi">5</span><span class="p">:</span>
+    <span class="n">eaten</span> <span class="o">+=</span> <span class="n">candies</span> <span class="o">//</span> <span class="mi">5</span> <span class="o">*</span> <span class="mi">5</span>
+    <span class="n">candies</span> <span class="o">-=</span> <span class="n">candies</span> <span class="o">//</span> <span class="mi">5</span> <span class="o">*</span> <span class="mi">4</span>
+<span class="n">eaten</span> <span class="o">+=</span> <span class="n">candies</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The total number of candies eaten is'</span><span class="p">,</span> <span class="n">eaten</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="week04_prep.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 4: Preparation</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week04_closure.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 4: Closure</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-4-1-fish-population">Demo 4.1: Fish Population</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-4-2-candy-exchange">Demo 4.2: Candy Exchange</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-4-3-printing-song-lyrics">Code 4.3: Printing Song Lyrics</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-4-4-printing-numbers">Code 4.4: Printing Numbers</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-4-5-sum-of-numbers">Code 4.5: Sum of Numbers</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-4-6-factorial-buddy-exercise">Code 4.6: Factorial (Buddy-Exercise)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-4-7-equivalent-range-n-for-loops">Code 4.7: Equivalent <code class="docutils literal notranslate"><span class="pre">range(n)</span></code> For-Loops</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-4-8-printing-a-pyramid">Code 4.8: Printing a Pyramid</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-4-9-radioactive-decay">Problem 4.9: Radioactive Decay</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-4-10-half-life">Problem 4.10: Half-Life</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-4-11-collatz-conjecture">Problem 4.11: Collatz Conjecture</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-4-12-rabbit-population">Problem 4.12: Rabbit Population</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-4-13-debt">Problem 4.13: Debt</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-4-14-number-of-windows">Problem 4.14: Number of Windows</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-4-15-pythagorean-triples">Problem 4.15: Pythagorean Triples</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

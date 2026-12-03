@@ -1,0 +1,63 @@
+.quiz label {
+    display: flex;
+    align-items: center;
+    margin-top: 0.5em;
+}
+
+.quiz input {
+    margin-right: 8px;
+}
+
+#quiz-feedback {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: lightgray;
+}
+
+.feedback.correct {
+    color: green;
+    background-color: #e6ffe6;
+    border: 1px solid green;
+}
+
+.feedback.incorrect {
+    color: red;
+    background-color: #ffe6e6;
+    border: 1px solid red;
+}
+
+.option {
+    display: none;
+    width: 2rem;
+}
+
+label pre {padding: .3rem .4rem;} /* Reduce padding of code blocks in quiz */
+.quiz label div[class*="highlight-"] {margin: 0;} /* No vertical margin around code blocks in answers */
+
+button {
+    border: none;/* Removes the border */
+    background-color: var(--pst-color-primary);/* Sets the background color */
+    color: white;/* Sets the text color */
+    padding: .6rem 1.2rem;/* Adds some padding */
+    font-size: 1rem;/* Sets the font size */    
+    border-radius: .25rem;/* Adds rounded corners */
+    cursor: pointer;/* Changes the cursor to a pointer */
+    outline: none;/* Removes the outline that appears on focus */
+    transition: background-color 0.3s;/* Adds a smooth transition for background color change */
+}
+
+button:disabled {
+    /*background-color: var(--pst-color-secondary);/* Changes the background color when disabled */
+    /*color: var(--pst-color-disabled-text);/* Optionally, change the text color */
+    cursor: not-allowed;/* Changes the cursor to indicate that the button is disabled */
+    opacity: 0.2;    /* Optionally, reduce opacity to make it look inactive */
+}
+
+.quiz h4 {
+    margin-top: 1rem; /* Reduce space above questions */
+}
+
+label p { /* Margin at the bottom makes answers not centered */
+    margin-bottom: 0;
+}

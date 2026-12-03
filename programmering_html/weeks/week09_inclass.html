@@ -1,0 +1,1055 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 9: In-Class &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week09_inclass';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 9: Closure" href="week09_closure.html" />
+    <link rel="prev" title="Week 9: Preparation" href="week09_prep.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 9: In-Class</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-9-1-surname-percentage">Demo 9.1: Surname Percentage</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-9-2-get-texts">Code 9.2: Get Texts</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-9-3-count-a-letter">Code 9.3: Count a Letter</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-9-4-letter-frequency">Code 9.4: Letter Frequency</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-9-5-combining-files">Code 9.5: Combining Files</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-9-6-lix-number">Problem 9.6: Lix Number</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-9-7-number-lines">Problem 9.7: Number Lines</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 9: Files" src="../_images/w09.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-9-in-class">
+<h1>Week 9: In-Class<a class="headerlink" href="#week-9-in-class" title="Link to this heading">#</a></h1>
+<section id="demo">
+<h2>Demo<a class="headerlink" href="#demo" title="Link to this heading">#</a></h2>
+<section id="demo-9-1-surname-percentage">
+<h3>Demo 9.1: Surname Percentage<a class="headerlink" href="#demo-9-1-surname-percentage" title="Link to this heading">#</a></h3>
+<p>Here you will use the file <code class="docutils literal notranslate"><span class="pre">week_09_files/efternavne.csv</span></code>, which you have read in <a class="remove-link reference internal" href="week09_prep.html#prep-csv-files"><span class="std std-ref">Prep 9.8: CSV Files</span></a>.</p>
+<p>This file contains a list of surnames registered in Denmark and the number of people with that surname. The file is a CSV file, which means that each line contains a surname and the number of people with that surname, separated by a comma. Names with letters not in the English alphabet have been removed from the file.</p>
+<p>Using this file, we wish to solve the following problem: For a given surname, what percentage of people in Denmark have that surname? For example, if we look up a certain surname and find that 10 thousand people have that surname, and the total number of people is 5 million, the percentage of people with that surname is <span class="math notranslate nohighlight">\((10\,000 \cdot 100) / 5\,000\,000 = 0.2\)</span> percent. If the name is not in the file, the percentage is 0.</p>
+<div class=" task admonition">
+<p class="admonition-title"> Problem Analysis</p>
+<p>First, inspect the content of the file. You can open a CSV file in any text editor, and since VS Code has a built-in text editor, you can open it directly in VS Code.</p>
+<ol class="arabic simple">
+<li><p>Think of a surname you are interested in, and find it in the file. What is the number of people with that surname?</p></li>
+</ol>
+<input class="poll" type="text" placeholder="..." style="width: 80px;">
+<ol class="arabic simple" start="2">
+<li><p>Next, consider the other number you need to compute the percentage: the total number of people. Could you compute it by hand if you received the entire file printed on paper? Would it be boring or error-prone?</p></li>
+</ol>
+<div class="poll">
+<label><input type="radio" name="w09-by-hand"> Boring</label><br>
+<label><input type="radio" name="w09-by-hand"> Error-prone</label><br>
+<label><input type="radio" name="w09-by-hand"> Both</label><br>
+<label><input type="radio" name="w09-by-hand"> Very easy</label>
+</div>
+<ol class="arabic simple" start="3">
+<li><p>Instead, you will test your solution on an input where you know the correct answer. Create a dummy file <code class="docutils literal notranslate"><span class="pre">dummy_efternavne.csv</span></code> with a few surnames and their counts. Use numbers that are easy to compute with. An example of the file content could be:</p></li>
+</ol>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Adams</span><span class="p">,</span><span class="mi">4000</span>
+<span class="n">Brown</span><span class="p">,</span><span class="mi">1000</span>
+<span class="n">Clark</span><span class="p">,</span><span class="mi">3000</span>
+<span class="n">Davis</span><span class="p">,</span><span class="mi">2000</span>
+</pre></div>
+</div>
+<p>Now calculate by hand what the expected output for <code class="docutils literal notranslate"><span class="pre">Adams</span></code> and <code class="docutils literal notranslate"><span class="pre">Brown</span></code> would be.</p>
+<table class="poll">
+<thead><tr>
+<td style="text-align: center;">
+<p><strong>Surname</strong></p>
+</td>
+<td style="text-align: center;">
+<p><strong>Expected percentage</strong></p>
+</td>
+</tr></thead>
+   <tbody>
+      <tr>
+         <td>Adams</td>
+         <td><input type="text" placeholder="..." style="width: 80px;"></td>
+      </tr>
+      <tr>
+         <td>Brown</td>
+         <td><input type="text" placeholder="..." style="width: 80px;"></td>
+      </tr>
+   </tbody>
+</table></div>
+<div class=" demo  dropdown admonition">
+<p class="admonition-title"> Demo</p>
+<p>Write a function that takes a filename and a surname as input and returns the percentage of people with that surname in the file.</p>
+<p>The expected output for a few surnames is below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> surname_percentage('week_09_files/efternavne.csv', 'Olsen')
+1.048343921554977
+>>> surname_percentage('week_09_files/efternavne.csv', 'Jensen')
+5.655346818803349
+>>> surname_percentage('week_09_files/efternavne.csv', 'Hohoho')
+0.0
+</span></pre></div></div></div>
+</div>
+<p>The filename and requirements are in the box below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">surname_percentage.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">surname_percentage</span><span class="n">(filename, surname)</span></code></span></p>
+<p>Returns the percentage of people with the given surname in the data file.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The name of the data file.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">surname</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The surname to look for.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The percentage of people with the given surname.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>Use the following script to check your function <a class="reference download internal" download="" href="../_downloads/56bcf5f86b39708d8b77e71d911a2735/test_surname_percentage.py"><code class="xref download docutils literal notranslate"><span class="pre">test_surname_percentage.py</span></code></a>. If your function fails the test in this script, it <em>will</em> also fail when you hand it in.</p>
+</div>
+</section>
+</section>
+<section id="coding-practice">
+<h2>Coding Practice<a class="headerlink" href="#coding-practice" title="Link to this heading">#</a></h2>
+<section id="code-9-2-get-texts">
+<h3>Code 9.2: Get Texts<a class="headerlink" href="#code-9-2-get-texts" title="Link to this heading">#</a></h3>
+<p>In this week’s coding practice, we’ll walk you through the process of writing a Python function that reads a text file and counts how many times each letter appears in the text. Writing such a function is a complex task, and we will break it down into smaller steps here. If you follow the steps, you will have a working function by the end of the practice. Before we start, consider how you would approach this problem. You can discuss your ideas with a few classmates.</p>
+<p>We will work on several test files. You should download the zip file <a class="download reference external" href="../zips/texts.zip">texts.zip</a>, place it in your CWD and unzip. Inspect the files to understand their content.</p>
+</section>
+<section id="code-9-3-count-a-letter">
+<h3>Code 9.3: Count a Letter<a class="headerlink" href="#code-9-3-count-a-letter" title="Link to this heading">#</a></h3>
+<p>In this practice, you will write code that counts how many times a certain letter appears in a text file. We will break down the task into smaller steps.</p>
+<p>Define a variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span></code></span> with the value <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'texts/quick_fox.txt'</span></code></span>. Write the code that reads the file and saves its content in a variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">content</span></code></span>. Print the content or its length, just to make sure everything is working.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check</p>
+<p>You should see that the length of <code class="docutils literal notranslate"><span class="pre">texts/quick_fox.txt</span></code> is 44. If you change the filename to <code class="docutils literal notranslate"><span class="pre">texts/alice_large.txt</span></code>, you should see that the length is 31430.</p>
+</div>
+<p>Define a variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">letter</span></code></span> with the value of a letter, for example, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'a'</span></code></span>. Also define a variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">count</span></code></span> with the value 0. You will use <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">count</span></code></span> to store how many times the letter appears in the text.</p>
+<p>Write a loop that goes through each character in the content. If the character is equal to the letter, increment the count by 1. Outside the loop, print the count.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Note</p>
+<p>If we only wanted to count the letter <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'a'</span></code></span>, we could use the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">count</span></code></span> method of the string. By looping and counting, we are preparing the code to count all letters.</p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check</p>
+<p>Confirm that your implementation is correct by comparing your result with a few of the values in the table below.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p><code class="docutils literal notranslate"><span class="pre">a</span></code></p></th>
+<th class="head"><p><code class="docutils literal notranslate"><span class="pre">e</span></code></p></th>
+<th class="head"><p><code class="docutils literal notranslate"><span class="pre">f</span></code></p></th>
+<th class="head"><p><code class="docutils literal notranslate"><span class="pre">x</span></code></p></th>
+<th class="head"><p><code class="docutils literal notranslate"><span class="pre">q</span></code></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">texts/quick_fox.txt</span></code></p></td>
+<td><p>1</p></td>
+<td><p>3</p></td>
+<td><p>1</p></td>
+<td><p>1</p></td>
+<td><p>1</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">texts/lorem_ipsum.txt</span></code></p></td>
+<td><p>79</p></td>
+<td><p>100</p></td>
+<td><p>10</p></td>
+<td><p>2</p></td>
+<td><p>16</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">texts/alice_small.txt</span></code></p></td>
+<td><p>99</p></td>
+<td><p>160</p></td>
+<td><p>26</p></td>
+<td><p>0</p></td>
+<td><p>1</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">texts/alice_large.txt</span></code></p></td>
+<td><p>1829</p></td>
+<td><p>2820</p></td>
+<td><p>454</p></td>
+<td><p>20</p></td>
+<td><p>33</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Make a modification so that your code counts both uppercase and lowercase letters. A way of accomplishing this is to convert each character you read to lowercase just before comparing it to the letter. You should use a string method for this.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check</p>
+<p>Confirm that your implementation is correct by counting a letter which appears in both uppercase and lowercase in the same text. For example, count the letter <code class="docutils literal notranslate"><span class="pre">a</span></code> in <code class="docutils literal notranslate"><span class="pre">texts/alice_small.txt</span></code>. You should see that the count is 105. Also try some other letters from the table above.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p><code class="docutils literal notranslate"><span class="pre">A</span></code> or <code class="docutils literal notranslate"><span class="pre">a</span></code></p></th>
+<th class="head"><p><code class="docutils literal notranslate"><span class="pre">E</span></code> or <code class="docutils literal notranslate"><span class="pre">e</span></code></p></th>
+<th class="head"><p><code class="docutils literal notranslate"><span class="pre">F</span></code> or <code class="docutils literal notranslate"><span class="pre">f</span></code></p></th>
+<th class="head"><p><code class="docutils literal notranslate"><span class="pre">X</span></code> or <code class="docutils literal notranslate"><span class="pre">x</span></code></p></th>
+<th class="head"><p><code class="docutils literal notranslate"><span class="pre">Q</span></code> or <code class="docutils literal notranslate"><span class="pre">q</span></code></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">texts/quick_fox.txt</span></code></p></td>
+<td><p>1</p></td>
+<td><p>3</p></td>
+<td><p>1</p></td>
+<td><p>1</p></td>
+<td><p>1</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">texts/lorem_ipsum.txt</span></code></p></td>
+<td><p>79</p></td>
+<td><p>101</p></td>
+<td><p>10</p></td>
+<td><p>2</p></td>
+<td><p>16</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">texts/alice_small.txt</span></code></p></td>
+<td><p>105</p></td>
+<td><p>160</p></td>
+<td><p>26</p></td>
+<td><p>0</p></td>
+<td><p>1</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">texts/alice_large.txt</span></code></p></td>
+<td><p>1958</p></td>
+<td><p>2855</p></td>
+<td><p>469</p></td>
+<td><p>20</p></td>
+<td><p>34</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Based on the previous code, write a function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">count_letter</span><span class="p">(</span><span class="n">filename</span><span class="p">,</span> <span class="n">letter</span><span class="p">)</span></code></span> that takes two arguments, a filename and a letter to count. The function should return the count of the letter in the file, as shown below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> count_letter("texts/quick_fox.txt", "r")
+2
+</span></pre></div></div></div>
+</div>
+</section>
+<section id="code-9-4-letter-frequency">
+<h3>Code 9.4: Letter Frequency<a class="headerlink" href="#code-9-4-letter-frequency" title="Link to this heading">#</a></h3>
+<p>The goal of this practice is to count how many times each letter of the English alphabet appears in a text file. The final result should be a dictionary where each key is a letter of the English alphabet and the corresponding value is the count of that letter in the text saved in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span></code></span>.
+We will break down the task into smaller steps.</p>
+<p>First, define a string <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">letters</span></code></span> with all the letters of the English alphabet, that is, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'abcdefghijklmnopqrstuvwxyz'</span></code></span>. Then, define a dictionary <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">letter_counts</span></code></span> as an empty dictionary. Now write a loop that goes through each letter in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">letters</span></code></span>, and adds the letter as a key to <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">letter_counts</span></code></span> with the value 0.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check</p>
+<p>At this point, printing the dictionary <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">letter_counts</span></code></span> should give you the following output:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="p">{</span><span class="s1">'a'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'b'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'c'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'d'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'e'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'f'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'g'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'h'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'i'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'j'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'k'</span><span class="p">:</span>
+<span class="mi">0</span><span class="p">,</span> <span class="s1">'l'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'m'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'n'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'o'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'p'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'q'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'r'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'s'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'t'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'u'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span>
+<span class="s1">'v'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'w'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'x'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'y'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'z'</span><span class="p">:</span> <span class="mi">0</span><span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Note</p>
+<p>At this point, you can make a small change in your code and solve the problem. Instead of assigning 0 as the value for each letter, you can use the function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">count_letter</span></code></span> to count the number of times that letter appears in the text, and assign it as the value. However, this would mean going through all the characters in the text for each letter of the alphabet. Let’s instead count all letters in the text in one go.</p>
+</div>
+<p>Read the content of the file <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span></code></span> and save it in a variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">content</span></code></span>, as you did in the previous code. Write a loop that goes through each character in the content. In the body of the loop, check whether the character is a letter by checking whether it is a key in the dictionary <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">letter_counts</span></code></span>. If the character is a letter, access the dictionary value for that letter and increment it by 1.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check</p>
+<p>After counting only lowercase letters from <code class="docutils literal notranslate"><span class="pre">texts/alice_small.txt</span></code>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">letter_counts</span></code></span> should be</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="p">{</span><span class="s1">'a'</span><span class="p">:</span> <span class="mi">99</span><span class="p">,</span> <span class="s1">'b'</span><span class="p">:</span> <span class="mi">29</span><span class="p">,</span> <span class="s1">'c'</span><span class="p">:</span> <span class="mi">32</span><span class="p">,</span> <span class="s1">'d'</span><span class="p">:</span> <span class="mi">59</span><span class="p">,</span> <span class="s1">'e'</span><span class="p">:</span> <span class="mi">160</span><span class="p">,</span> <span class="s1">'f'</span><span class="p">:</span> <span class="mi">26</span><span class="p">,</span> <span class="s1">'g'</span><span class="p">:</span> <span class="mi">25</span><span class="p">,</span> <span class="s1">'h'</span><span class="p">:</span> <span class="mi">87</span><span class="p">,</span> <span class="s1">'i'</span><span class="p">:</span> <span class="mi">91</span><span class="p">,</span>
+<span class="s1">'j'</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">'k'</span><span class="p">:</span> <span class="mi">15</span><span class="p">,</span> <span class="s1">'l'</span><span class="p">:</span> <span class="mi">44</span><span class="p">,</span> <span class="s1">'m'</span><span class="p">:</span> <span class="mi">14</span><span class="p">,</span> <span class="s1">'n'</span><span class="p">:</span> <span class="mi">87</span><span class="p">,</span> <span class="s1">'o'</span><span class="p">:</span> <span class="mi">100</span><span class="p">,</span> <span class="s1">'p'</span><span class="p">:</span> <span class="mi">19</span><span class="p">,</span> <span class="s1">'q'</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">'r'</span><span class="p">:</span> <span class="mi">75</span><span class="p">,</span> <span class="s1">'s'</span><span class="p">:</span>
+<span class="mi">69</span><span class="p">,</span> <span class="s1">'t'</span><span class="p">:</span> <span class="mi">140</span><span class="p">,</span> <span class="s1">'u'</span><span class="p">:</span> <span class="mi">37</span><span class="p">,</span> <span class="s1">'v'</span><span class="p">:</span> <span class="mi">12</span><span class="p">,</span> <span class="s1">'w'</span><span class="p">:</span> <span class="mi">37</span><span class="p">,</span> <span class="s1">'x'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'y'</span><span class="p">:</span> <span class="mi">20</span><span class="p">,</span> <span class="s1">'z'</span><span class="p">:</span> <span class="mi">0</span><span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<p>Finally, modify the code so that both uppercase and lowercase letters are counted.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check</p>
+<p>After counting both lowercase and uppercase letters from <code class="docutils literal notranslate"><span class="pre">texts/alice_small.txt</span></code>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">letter_counts</span></code></span> should be</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="p">{</span><span class="s1">'a'</span><span class="p">:</span> <span class="mi">105</span><span class="p">,</span> <span class="s1">'b'</span><span class="p">:</span> <span class="mi">29</span><span class="p">,</span> <span class="s1">'c'</span><span class="p">:</span> <span class="mi">32</span><span class="p">,</span> <span class="s1">'d'</span><span class="p">:</span> <span class="mi">59</span><span class="p">,</span> <span class="s1">'e'</span><span class="p">:</span> <span class="mi">160</span><span class="p">,</span> <span class="s1">'f'</span><span class="p">:</span> <span class="mi">26</span><span class="p">,</span> <span class="s1">'g'</span><span class="p">:</span> <span class="mi">25</span><span class="p">,</span> <span class="s1">'h'</span><span class="p">:</span> <span class="mi">87</span><span class="p">,</span> <span class="s1">'i'</span><span class="p">:</span> <span class="mi">93</span><span class="p">,</span>
+<span class="s1">'j'</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">'k'</span><span class="p">:</span> <span class="mi">15</span><span class="p">,</span> <span class="s1">'l'</span><span class="p">:</span> <span class="mi">44</span><span class="p">,</span> <span class="s1">'m'</span><span class="p">:</span> <span class="mi">14</span><span class="p">,</span> <span class="s1">'n'</span><span class="p">:</span> <span class="mi">87</span><span class="p">,</span> <span class="s1">'o'</span><span class="p">:</span> <span class="mi">102</span><span class="p">,</span> <span class="s1">'p'</span><span class="p">:</span> <span class="mi">19</span><span class="p">,</span> <span class="s1">'q'</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">'r'</span><span class="p">:</span> <span class="mi">78</span><span class="p">,</span> <span class="s1">'s'</span><span class="p">:</span>
+<span class="mi">70</span><span class="p">,</span> <span class="s1">'t'</span><span class="p">:</span> <span class="mi">142</span><span class="p">,</span> <span class="s1">'u'</span><span class="p">:</span> <span class="mi">37</span><span class="p">,</span> <span class="s1">'v'</span><span class="p">:</span> <span class="mi">12</span><span class="p">,</span> <span class="s1">'w'</span><span class="p">:</span> <span class="mi">38</span><span class="p">,</span> <span class="s1">'x'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'y'</span><span class="p">:</span> <span class="mi">20</span><span class="p">,</span> <span class="s1">'z'</span><span class="p">:</span> <span class="mi">0</span><span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<p>Based on the previous code, write a function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">count_letters</span><span class="p">(</span><span class="n">filename</span><span class="p">)</span></code></span> that takes a filename as input. The function should return the dictionary containing the counts of the letters in the file. You should only count letters from the English alphabet. Both lowercase and uppercase letters should be counted as the same (lowercase) letter.</p>
+</section>
+<section id="code-9-5-combining-files">
+<h3>Code 9.5: Combining Files<a class="headerlink" href="#code-9-5-combining-files" title="Link to this heading">#</a></h3>
+<p>For this practice you should download the zip file <a class="download reference external" href="../zips/number_lines.zip">number_lines.zip</a>, place it in your CWD and unzip. You will use the same files in one of the problem solving exercises.</p>
+<p>The task is to write the code which reads all the <code class="docutils literal notranslate"><span class="pre">.txt</span></code> files in a given folder and combines them into one file. We will use the code to combine the files in the folder <code class="docutils literal notranslate"><span class="pre">number_lines</span></code>.</p>
+<p>First, get the list of all files in the folder <code class="docutils literal notranslate"><span class="pre">number_lines</span></code>. Loop through the list of files and print the name of each file. Probably, all the files in the folder are <code class="docutils literal notranslate"><span class="pre">.txt</span></code> files, but add an if-statement to check that the file ends with <code class="docutils literal notranslate"><span class="pre">.txt</span></code>. Add the code which reads the content of each <code class="docutils literal notranslate"><span class="pre">.txt</span></code> file and prints the length of each file content.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check</p>
+<p>The lengths of the four files are 338, 207, 282, 301, but the order can be different for you.</p>
+</div>
+<p>Initialize an empty list <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">content_list</span></code></span> before the loop. In the loop, add the content of each file as an element to the list.</p>
+<p>Decide what will be printed between the content of each file. For example, you can make a string consisting of 2 newline characters, followed by 15 dashes, followed by 2 newline characters. Save this string in a variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">separator</span></code></span>. Now combine the content of all files into one string, where the content of each file is separated by the separator, and write this to a new file <code class="docutils literal notranslate"><span class="pre">combined.txt</span></code>. Inspect the file to see that the content is as expected.</p>
+</section>
+</section>
+<section id="problem-solving">
+<h2>Problem Solving<a class="headerlink" href="#problem-solving" title="Link to this heading">#</a></h2>
+<section id="problem-9-6-lix-number">
+<h3>Problem 9.6: Lix Number<a class="headerlink" href="#problem-9-6-lix-number" title="Link to this heading">#</a></h3>
+<p><a class="reference external" href="https://en.wikipedia.org/wiki/Lix_(readability_test)">LIX</a> is a readability measure indicating the difficulty of reading a text. It is defined as the sum of two numbers: the average sentence length and the percentage of words with more than six letters.</p>
+<p>Assume words are separated by spaces and sentences end with periods. The only punctuation marks are commas and periods, and they appear at the end of words. Do not count commas or periods when calculating word length. You can assume the text contains no numbers, hyphens, underscores, or other punctuation marks. If there are no sentences, the function should return 0.</p>
+<p>The function specification is shown below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">lix_number.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">lix_number</span><span class="n">(filename)</span></code></span></p>
+<p>Compute the lix number of the text in the given file.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The path of the text file.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The lix number of the text.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>Here are lix numbers for some of the provided files.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> lix_number('texts/text_lix_a.txt')
+3.2
+>>> lix_number('texts/text_lix_g.txt')
+45.52702702702703
+</span></pre></div></div></div>
+</div>
+<p>Test your function using the two test cases given above and the rest of the files in the provided folder <code class="docutils literal notranslate"><span class="pre">texts</span></code> with a filename starting with <code class="docutils literal notranslate"><span class="pre">text_lix</span></code>. You should get lix numbers between 3.2 (the smallest) and 91.4 (the largest).</p>
+</section>
+<section id="problem-9-7-number-lines">
+<h3>Problem 9.7: Number Lines<a class="headerlink" href="#problem-9-7-number-lines" title="Link to this heading">#</a></h3>
+<p>You have a collection of song lyrics in several files. You want to number the lines in each song text. All songs have the same format. In the first line, the title of the song is written, followed by an empty line. Then follows the song text written in lines, with verses separated by empty lines.</p>
+<p>You want to number only the lines with lyrics, not the title of the song or the empty lines. The numbers should take up two characters, i.e., single-digit numbers should have a leading space. After the number, there should be two spaces, and then the text of the line.</p>
+<p>You want to keep the original files and create new files with the numbered lines. The new files should be saved in the same directory with the same name as the original files, but with the suffix <code class="docutils literal notranslate"><span class="pre">_numbered</span></code> added to the name, just before the extension <code class="docutils literal notranslate"><span class="pre">.txt</span></code>.</p>
+<p>For example, consider the file <code class="docutils literal notranslate"><span class="pre">bro_bro_brille.txt</span></code> with the content shown below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Bro bro brille
+
+Bro, bro, brille!
+Klokken ringer el’ve.
+Kejseren står på sit høje hvide slot,
+så hvidt som et kridt,
+så sort som et kul.
+
+Fare, fare, krigsmand,
+døden skal du lide,
+den, som kommer allersidst,
+skal i den sorte gryde.
+
+Første gang så la’r vi ham gå,
+anden gang så lige så,
+tredie gang så ta’r vi ham
+og putter ham i gryden!
+</pre></div>
+</div>
+</div>
+</div>
+<p>After calling <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">number_lines</span><span class="p">(</span><span class="s1">'bro_bro_brille.txt'</span><span class="p">)</span></code></span>, the file <code class="docutils literal notranslate"><span class="pre">bro_bro_brille_numbered.txt</span></code> with the content shown below should be created:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Bro bro brille
+
+ 1  Bro, bro, brille!
+ 2  Klokken ringer el’ve.
+ 3  Kejseren står på sit høje hvide slot,
+ 4  så hvidt som et kridt,
+ 5  så sort som et kul.
+
+ 6  Fare, fare, krigsmand,
+ 7  døden skal du lide,
+ 8  den, som kommer allersidst,
+ 9  skal i den sorte gryde.
+
+10  Første gang så la’r vi ham gå,
+11  anden gang så lige så,
+12  tredie gang så ta’r vi ham
+13  og putter ham i gryden!
+</pre></div>
+</div>
+</div>
+</div>
+<p>The specifications are:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">number_lines.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">number_lines</span><span class="n">(filename)</span></code></span></p>
+<p>Create a new file with numbered song text lines.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>Filename of the original file.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>You can test your code with the files from the folder <code class="docutils literal notranslate"><span class="pre">number_lines</span></code> provided in the coding practice. Look at the created files to confirm that the result is correct.</p>
+<h2>Solutions to Demo Tasks</h2><div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 9.1: Surname Percentage</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">surname_percentage</span><span class="p">(</span><span class="n">filename</span><span class="p">,</span> <span class="n">surname</span><span class="p">):</span>
+    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">filename</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">'utf-8'</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+        <span class="n">content</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+    <span class="n">lines</span> <span class="o">=</span> <span class="n">content</span><span class="o">.</span><span class="n">splitlines</span><span class="p">()</span>
+    <span class="n">surname_count</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">count</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">lines</span><span class="p">:</span>
+        <span class="n">name</span><span class="p">,</span> <span class="n">number</span> <span class="o">=</span> <span class="n">line</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">","</span><span class="p">)</span>
+        <span class="n">count</span> <span class="o">=</span> <span class="n">count</span> <span class="o">+</span> <span class="nb">int</span><span class="p">(</span><span class="n">number</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">name</span> <span class="o">==</span> <span class="n">surname</span><span class="p">:</span>
+            <span class="n">surname_count</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">number</span><span class="p">)</span>  
+    <span class="k">return</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">surname_count</span><span class="o">/</span><span class="n">count</span>
+</pre></div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="week09_prep.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 9: Preparation</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week09_closure.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 9: Closure</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-9-1-surname-percentage">Demo 9.1: Surname Percentage</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-9-2-get-texts">Code 9.2: Get Texts</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-9-3-count-a-letter">Code 9.3: Count a Letter</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-9-4-letter-frequency">Code 9.4: Letter Frequency</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-9-5-combining-files">Code 9.5: Combining Files</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-9-6-lix-number">Problem 9.6: Lix Number</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-9-7-number-lines">Problem 9.7: Number Lines</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,1780 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 5: Preparation &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week05_prep';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 5: In-Class" href="week05_inclass.html" />
+    <link rel="prev" title="Week 5: Functions" href="../_scratch/w05.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 5: Preparation</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reading-material">Reading Material</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#moving-to-using-vs-code">Moving to Using VS Code</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#comparison-of-terminal-idle-and-vs-code">Comparison of Terminal, IDLE and VS Code</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#copy-and-run">Copy-and-Run</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-1-basics-of-functions">Prep 5.1: Basics of Functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-2-functions-that-return-values">Prep 5.2: Functions That Return Values</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-3-function-scope">Prep 5.3: Function Scope</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-4-functions-that-call-other-functions">Prep 5.4: Functions That Call Other Functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-5-tracebacks">Prep 5.5: Tracebacks</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-6-testing-functions">Prep 5.6: Testing Functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-7-functions-in-interactive-mode">Prep 5.7: Functions in Interactive Mode</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-8-function-requirements">Prep 5.8: Function Requirements</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-9-debug-functions">Prep 5.9: Debug Functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-10-predict-the-output">Prep 5.10: Predict the Output</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#self-quiz">Self Quiz</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-1">Question 5.1</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-2">Question 5.2</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-3">Question 5.3</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-4">Question 5.4</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-5">Question 5.5</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-6">Question 5.6</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-7">Question 5.7</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-8">Question 5.8</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-9">Question 5.9</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-10">Question 5.10</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-11">Question 5.11</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-12">Question 5.12</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-13">Question 5.13</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-14">Question 5.14</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-15">Question 5.15</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-16">Question 5.16</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-17">Question 5.17</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-18">Question 5.18</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-19">Question 5.19</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-20">Question 5.20</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-21">Question 5.21</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 5: Functions" src="../_images/w05.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-5-preparation">
+<h1>Week 5: Preparation<a class="headerlink" href="#week-5-preparation" title="Link to this heading">#</a></h1>
+
+<div class="panopto-wrapper">
+<div id="panopto-player-11c74c65-b031-454b-8bf9-b4c9009e5013" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; box-sizing: border-box;">
+<div class="panopto-duration", style="display: none;">2:45</div>
+</div>
+</div>
+
+<script>
+initPanoptoPlayer("panopto-player-11c74c65-b031-454b-8bf9-b4c9009e5013", "11c74c65-b031-454b-8bf9-b4c9009e5013");
+</script>
+<section id="reading-material">
+<h2>Reading Material<a class="headerlink" href="#reading-material" title="Link to this heading">#</a></h2>
+<p>In the Think Python (TP) book, void functions are covered in <a class="reference external" href="https://allendowney.github.io/ThinkPython/chap03.html">Chapter 3 <em>Functions</em></a> (you can skip the section on stack diagrams). Functions with return statements are covered in the first 5 sections of <a class="reference external" href="https://allendowney.github.io/ThinkPython/chap06.html">Chapter 6 <em>Return Values</em></a>.</p>
+<p>In the CS50 course, the concept of functions was introduced already in <a class="reference external" href="https://cs50.harvard.edu/python/2022/notes/0/#def">Lecture 0 <em>Functions, Variables</em></a>, section Def.</p>
+</section>
+<section id="moving-to-using-vs-code">
+<h2>Moving to Using VS Code<a class="headerlink" href="#moving-to-using-vs-code" title="Link to this heading">#</a></h2>
+<p>This week, we will start using Visual Studio Code (VS Code) as our primary development environment. During the live demo session, you will be introduced to basic functionality relevant to the course. As part of the preparation, look at the material provided by the Python Support <a class="reference external" href="https://pythonsupport.dtu.dk/learn-more/vscode/index.html">Python Support VS Code page</a> - the part about running Python files (<code class="docutils literal notranslate"><span class="pre">.py</span></code>) in VS Code. You can also check out the <a class="reference external" href="https://code.visualstudio.com/docs/python/python-tutorial">VS Code documentation</a> which contains very comprehensive information, but is primarily aimed at more experienced users.</p>
+<p>VS code is highly customizable, and if you accidentally change something it can be difficult to figure out what went wrong. Remember that you always have the option to use IDLE or execution from the terminal as a backup. It is a good idea to occasionally practice executing Python scripts from IDLE or terminal, as we did in the first week.</p>
+<p><img alt="Why IDLE" src="../_images/why_idle_EN.png" /></p>
+<section id="comparison-of-terminal-idle-and-vs-code">
+<h3>Comparison of Terminal, IDLE and VS Code<a class="headerlink" href="#comparison-of-terminal-idle-and-vs-code" title="Link to this heading">#</a></h3>
+<p>By now, you should be familiar with how to run Python and understand the difference between interactive execution and script execution. This is a good time to revisit the section <a class="reference internal" href="../additional/executing.html#executing"><span class="std std-ref">Executing Python</span></a> to review these concepts. Below is a quick summary of how to execute Python code using the terminal and IDLE, along with slightly more detailed instructions for executing Python code in Visual Studio Code (VS Code).</p>
+<p><strong>Terminal (command line)</strong></p>
+<ul class="simple">
+<li><p><em>Script execution.</em> The script needs to be saved in a file, e.g., <code class="docutils literal notranslate"><span class="pre">my_script.py</span></code>. Run it by entering <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">my_script.py</span></code> in the terminal.</p></li>
+<li><p><em>Interactive execution.</em> Start it by entering <code class="docutils literal notranslate"><span class="pre">python</span></code>. The prompt changes to <code class="docutils literal notranslate"><span class="pre">&gt;&gt;&gt;</span></code>, indicating that Python is expected. Exit by entering <code class="docutils literal notranslate"><span class="pre">exit()</span></code>.</p></li>
+</ul>
+<p><strong>IDLE (Python’s Integrated Development and Learning Environment)</strong></p>
+<ul class="simple">
+<li><p><em>Script execution.</em> Open a <code class="docutils literal notranslate"><span class="pre">.py</span></code> file in IDLE’s editor. Run it by clicking <code class="docutils literal notranslate"><span class="pre">Run</span></code> &gt; <code class="docutils literal notranslate"><span class="pre">Run</span> <span class="pre">Module</span></code> or press <kbd class="kbd docutils literal notranslate">F5</kbd>.</p></li>
+<li><p><em>Interactive execution.</em> Enter lines directly in IDLE Shell. No setup needed. The prompt <code class="docutils literal notranslate"><span class="pre">&gt;&gt;&gt;</span></code> indicates that Python is expected.</p></li>
+</ul>
+<p><strong>VS Code (Visual Studio Code)</strong></p>
+<ul class="simple">
+<li><p><em>Script execution.</em> To run the currently opened Python script in VS Code, click the <code class="docutils literal notranslate"><span class="pre">Run</span> <span class="pre">Python</span> <span class="pre">File</span></code> play button in the top-right corner of the editor. If you click on the small down-pointing arrow next to the play button, you can see whether a keyboard shortcut is already assigned to this action in the current settings.
+Clicking <code class="docutils literal notranslate"><span class="pre">Run</span> <span class="pre">Python</span> <span class="pre">File</span></code> opens a <em>terminal</em> inside VS Code (if not already open) and sends a command which runs the script. The terminal in VS Code is similar to the terminal you have seen before. Look at the terminal and verify that every click of the play button sends a command to the terminal. This command consists of the path to the Python interpreter and the path to the Python script. It is <em>exactly the same command</em> you can enter in a terminal outside VS Code to run the script.</p></li>
+<li><p><em>Interactive execution.</em>
+To run individual lines of code, place the cursor on a line in a <code class="docutils literal notranslate"><span class="pre">.py</span></code> file, right-click to open the context menu, and click <code class="docutils literal notranslate"><span class="pre">Python</span></code> &gt; <code class="docutils literal notranslate"><span class="pre">Run</span> <span class="pre">Selection/Line</span> <span class="pre">in</span> <span class="pre">Python</span> <span class="pre">Terminal</span></code>. This starts interactive Python in the terminal and runs the line. The prompt changes to <code class="docutils literal notranslate"><span class="pre">&gt;&gt;&gt;</span></code>, indicating that the terminal now expects Python code. This state is called REPL (Read-Eval-Print Loop). To exit REPL, enter <code class="docutils literal notranslate"><span class="pre">exit()</span></code>.
+VS Code uses the same terminal for both script execution and REPL. If you are running REPL and you want to run a script, you have to exit REPL by entering <code class="docutils literal notranslate"><span class="pre">exit()</span></code>. Otherwise, a syntax error will occur because REPL is expecting Python code, not a command to run a script.</p></li>
+<li><p><em>Common mistake to avoid when using VSCode.</em> We often see students entering REPL by accident, which gives them an error when they try to run a script. Students probably enter REPL by accidentally pressing the keyboard shortcut <kbd class="kbd docutils literal notranslate">Shift</kbd> + <kbd class="kbd docutils literal notranslate">Enter</kbd>, which has several functions in VS Code. In <code class="docutils literal notranslate"><span class="pre">.py</span></code> files, it is a shortcut for <code class="docutils literal notranslate"><span class="pre">Run</span> <span class="pre">Selection/Line</span> <span class="pre">in</span> <span class="pre">Python</span> <span class="pre">Terminal</span></code>, but is also used to run a code cell in Jupyter Notebooks. Remember that you can exit REPL by entering <code class="docutils literal notranslate"><span class="pre">exit()</span></code> in the terminal.</p></li>
+<li><p><em>Interactive window and cell execution.</em> VS Code also has an interactive window for running Python code, which works similarly to Jupyter Notebooks. While we do not teach the interactive window in this course, it is a better choice than writing Jupyter Notebooks. You can run selected lines in an interactive window by right-clicking and choosing <code class="docutils literal notranslate"><span class="pre">Run</span> <span class="pre">Selection/Line</span> <span class="pre">in</span> <span class="pre">Interactive</span> <span class="pre">Window</span></code>. In <code class="docutils literal notranslate"><span class="pre">.py</span></code> files, you can create code cells using <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">%%</span></code> at the start of a block. Place the cursor inside a cell and click the <code class="docutils literal notranslate"><span class="pre">Run</span> <span class="pre">Cell</span></code>**` button above it to execute just that cell. You can still run the entire script using the play button.</p></li>
+</ul>
+</section>
+</section>
+<section id="copy-and-run">
+<h2>Copy-and-Run<a class="headerlink" href="#copy-and-run" title="Link to this heading">#</a></h2>
+<div class="meta-info-style">
+<p><strong>Explanation of the Copy-and-Run exercises.</strong>
+In Copy-and-Run (CaR) exercises, you copy the provided code, run it, and observe the output. Try to understand why the code produces that result and, if possible, predict the output before running it.</p>
+</div><section id="prep-5-1-basics-of-functions">
+<h3>Prep 5.1: Basics of Functions<a class="headerlink" href="#prep-5-1-basics-of-functions" title="Link to this heading">#</a></h3>
+<p>Copy and run the following code. Make sure to copy it exactly as it is written. Try to predict what will happen before running it.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">hello_world</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Hello, world!"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"This is my first Python function!"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The reason nothing was printed is that the function <code class="docutils literal notranslate"><span class="pre">hello_world()</span></code> was defined, but never called. Now, run this code:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">hello_world</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Hello, world!"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"This is my first Python function!"</span><span class="p">)</span>
+    
+<span class="n">hello_world</span><span class="p">()</span>
+<span class="n">hello_world</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>Now you have called the function twice, and it was executed twice.</p>
+<p>Looking back at the first code snippet, you might think that nothing happened when you executed the code where the function was defined but not called. However, something did happen. The function was defined, and it was stored in memory. This allows you to call the function later in the code.</p>
+<p>Try running this code:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">hello_world</span><span class="p">()</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">hello_world</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Hello, world!"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"This is my first Python function!"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Read the error message. You saw a similar error message in the first week of the course, when you learned that Python executes code line by line. Here, you see that the function always needs to be defined before it is called.</p>
+<p>Functions are blocks of code that perform a specific task and can be called from other parts of the code. A function definition contains:</p>
+<ol class="arabic simple">
+<li><p>The keyword <code class="docutils literal notranslate"><span class="pre">def</span></code>, which indicates the beginning of the function definition.</p></li>
+<li><p>The function name, chosen by the programmer (in the example above: <code class="docutils literal notranslate"><span class="pre">hello_world</span></code>).</p></li>
+<li><p>Parentheses, which may be empty, though they can contain arguments (we will see this later).</p></li>
+<li><p>A colon, indicating that the function body is about to start.</p></li>
+<li><p>The function body, indicated by indentation.</p></li>
+</ol>
+<p>Run the code below to see how to define and call a function with arguments. Observe what happens.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">fancier_greet</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">day</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Greetings, my good fellow "</span> <span class="o">+</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">"!"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"How are you doing this fine "</span> <span class="o">+</span> <span class="n">day</span> <span class="o">+</span> <span class="s2">"?"</span><span class="p">)</span>
+
+<span class="n">fancier_greet</span><span class="p">(</span><span class="s2">"Anders"</span><span class="p">,</span> <span class="s2">"Thursday"</span><span class="p">)</span>
+<span class="n">fancier_greet</span><span class="p">(</span><span class="s2">"Sandra"</span><span class="p">,</span> <span class="s2">"Monday"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>What do you think will happen if you try executing <code class="docutils literal notranslate"><span class="pre">fancier_greet(&quot;Friday&quot;,</span> <span class="pre">&quot;Isabella&quot;)</span></code> in the same script? Try it.</p>
+<p>Now, try predicting what will happen when you run this code. Run it and see if you were right.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">sum_and_print</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">x</span> <span class="o">+</span> <span class="n">y</span><span class="p">)</span>
+
+<span class="n">a</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="n">b</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="n">sum_and_print</span><span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">b</span><span class="p">,</span> <span class="n">b</span> <span class="o">+</span> <span class="n">a</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Next, try predicting what will happen when you run this code. Run it and see if you were right.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">another_greeting</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">day</span><span class="p">):</span>
+    <span class="n">greeting</span> <span class="o">=</span> <span class="s2">"Hello, "</span> <span class="o">+</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">"! What a lovely "</span> <span class="o">+</span> <span class="n">day</span> <span class="o">+</span> <span class="s2">"!"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">greeting</span><span class="p">)</span>
+
+<span class="n">name</span> <span class="o">=</span> <span class="s2">"Martin"</span>
+<span class="n">day</span> <span class="o">=</span> <span class="s2">"Wednesday"</span>
+<span class="n">another_greeting</span><span class="p">(</span><span class="n">day</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>In the two examples above, you have seen that the function only cares about the order and the values of the arguments, not their names.</p>
+<p>When we write about functions, it is common to write the function name followed by parentheses. For example, we might write <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">another_greeting</span><span class="p">()</span></code></span> to indicate that this is a function.</p>
+</section>
+<section id="prep-5-2-functions-that-return-values">
+<h3>Prep 5.2: Functions That Return Values<a class="headerlink" href="#prep-5-2-functions-that-return-values" title="Link to this heading">#</a></h3>
+<p>Now, run this code, which contains a function and a function call. Try to predict what will happen before running it.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">silly_square</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="n">k</span> <span class="o">=</span> <span class="o">-</span><span class="n">x</span> <span class="o">*</span> <span class="n">x</span>
+    <span class="k">return</span> <span class="n">k</span>
+
+<span class="n">a</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="n">b</span> <span class="o">=</span> <span class="n">silly_square</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">b</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Functions can return values using the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span></code></span> keyword. The <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span></code></span> statement ends the execution of the function and sends the value back to the caller. What is the type of the value returned by the function above? You can check it by using <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">b</span><span class="p">))</span></code></span>. Try also writing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">silly_square</span><span class="p">))</span></code></span> to see what type the function itself is.</p>
+<p>Try running this code to learn more about how <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span></code></span> works.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">my_function</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">):</span>
+    <span class="n">k</span> <span class="o">=</span> <span class="n">x</span> <span class="o">+</span> <span class="n">y</span>
+    <span class="k">if</span> <span class="n">k</span> <span class="o">&gt;</span> <span class="mi">10</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">k</span>
+    <span class="k">return</span> <span class="mi">0</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">my_function</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_function</span><span class="p">(</span><span class="mi">30</span><span class="p">,</span> <span class="mi">40</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>A function can have multiple <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span></code></span> statements, but function execution ends when the first <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span></code></span> statement is reached.</p>
+<p>Try now executing this function, which has multiple <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span></code></span> statements. Which one will be executed?</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">another_function</span><span class="p">(</span><span class="n">hours</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">hours</span> <span class="o">&lt;</span> <span class="mi">12</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">"Good morning!"</span>
+    <span class="k">elif</span> <span class="n">hours</span> <span class="o">&lt;</span> <span class="mi">18</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">"Good afternoon!"</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">"Good evening!"</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">another_function</span><span class="p">(</span><span class="mi">15</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>Next, try running this function that returns something. What does it return?</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">returning_expression</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">*</span> <span class="mi">2</span> <span class="o">+</span> <span class="mi">20</span>
+
+<span class="n">a</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="n">b</span> <span class="o">=</span> <span class="n">returning_expression</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">b</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>As you can see, if there is an expression after the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span></code></span> keyword, it will be evaluated and returned.</p>
+<p>Try now executing this function. Try predicting what will happen. What is the type of the value it returns?</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">is_even</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span>
+    
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Is 5 even?"</span><span class="p">,</span> <span class="n">is_even</span><span class="p">(</span><span class="mi">5</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Is 6 even?"</span><span class="p">,</span> <span class="n">is_even</span><span class="p">(</span><span class="mi">6</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>It is very common to create functions that check some condition and return a Boolean value. In the example above, the expression <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">x</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span></code></span> gets evaluated and returned as <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">True</span></code></span> or <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">False</span></code></span>. This is a common pattern in Python. A less experienced programmer might have written the function like this, which works correctly but is needlessly complicated.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">is_even</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">x</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">True</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">False</span>
+</pre></div>
+</div>
+<p>Now, try running this code. What will get printed, and in which order?</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">doing_two_things</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Hello, "</span> <span class="o">+</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">"!"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="s2">"Your name is "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">name</span><span class="p">))</span> <span class="o">+</span> <span class="s2">" characters long."</span>
+    
+<span class="n">comment</span> <span class="o">=</span> <span class="n">doing_two_things</span><span class="p">(</span><span class="s2">"Michael"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">comment</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Next, try executing this code, which has a function with no return statement. Do you think it will work? Will anything get printed? And if so, how many lines will be printed? Check it out.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">say_hello</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Hello!"</span><span class="p">)</span>
+
+<span class="n">a</span> <span class="o">=</span> <span class="n">say_hello</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>If the function does not have a <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span></code></span> statement, it will return <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">None</span></code></span>. This is why the second line of the printed output is <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">None</span></code></span>.</p>
+<p>Now, look carefully at the two blocks of code. What will be the difference in the printed output when executing them?</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">function_1</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">age</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Hi, "</span> <span class="o">+</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">". When do you turn "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">age</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">+</span> <span class="s2">"?"</span><span class="p">)</span>
+
+<span class="n">function_1</span><span class="p">(</span><span class="s2">"Alice"</span><span class="p">,</span> <span class="mi">25</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">function_2</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">age</span><span class="p">):</span>
+    <span class="k">return</span> <span class="s2">"Hi, "</span> <span class="o">+</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">". When do you turn "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">age</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">+</span> <span class="s2">"?"</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">function_2</span><span class="p">(</span><span class="s2">"Alice"</span><span class="p">,</span> <span class="mi">25</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>While there is no difference in the printed output, the two functions are very different. The first function prints a message and returns <code class="docutils literal notranslate"><span class="pre">None</span></code>. The second function returns the message, which is then printed after the function call.</p>
+<p>It is very important that you understand the difference between printing and returning. In many of the exercises in this course, you will be asked to make a function that returns a value. When testing your function, we will call it and check the returned value. If you print the value instead of returning it, the tests will fail.</p>
+</section>
+<section id="prep-5-3-function-scope">
+<h3>Prep 5.3: Function Scope<a class="headerlink" href="#prep-5-3-function-scope" title="Link to this heading">#</a></h3>
+<p>Try running this code. What do you expect will happen?</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">convert_imperial_to_metric</span><span class="p">(</span><span class="n">feet</span><span class="p">,</span> <span class="n">inches</span><span class="p">):</span>
+    <span class="n">length_in_inches</span> <span class="o">=</span> <span class="n">feet</span> <span class="o">*</span> <span class="mi">12</span> <span class="o">+</span> <span class="n">inches</span>
+    <span class="n">length_in_cm</span> <span class="o">=</span> <span class="n">length_in_inches</span> <span class="o">*</span> <span class="mf">2.54</span>
+    <span class="k">return</span> <span class="n">length_in_cm</span>
+
+<span class="n">feet</span> <span class="o">=</span> <span class="mi">6</span>
+<span class="n">inches</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="n">converted</span> <span class="o">=</span> <span class="n">convert_imperial_to_metric</span><span class="p">(</span><span class="n">feet</span><span class="p">,</span> <span class="n">inches</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">length_in_cm</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Read the error message carefully. You got the error because variables created inside a function are only accessible inside that function. This is called the scope of the variable. The variables defined inside a function are called local variables. When Python stops executing the function, it deletes the local variables as they are no longer needed. Change the argument given to the <code class="docutils literal notranslate"><span class="pre">print</span></code> statement in the example above to correctly print the length in centimeters.</p>
+<p>The variables defined outside of a function are called global variables. Global variables can be accessed from anywhere in the script, including inside functions. The example below shows how a global variable is used in the function.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">inch_per_cm</span> <span class="o">=</span> <span class="mf">2.54</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">convert_imperial_to_metric</span><span class="p">(</span><span class="n">feet</span><span class="p">,</span> <span class="n">inches</span><span class="p">):</span>
+    <span class="n">length_in_inches</span> <span class="o">=</span> <span class="n">feet</span> <span class="o">*</span> <span class="mi">12</span> <span class="o">+</span> <span class="n">inches</span>
+    <span class="n">length_in_cm</span> <span class="o">=</span> <span class="n">length_in_inches</span> <span class="o">*</span> <span class="n">inch_per_cm</span>
+    <span class="k">return</span> <span class="n">length_in_cm</span>
+
+<span class="n">feet</span> <span class="o">=</span> <span class="mi">6</span>
+<span class="n">inches</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="n">my_height_in_cm</span> <span class="o">=</span> <span class="n">convert_imperial_to_metric</span><span class="p">(</span><span class="n">feet</span><span class="p">,</span> <span class="n">inches</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_height_in_cm</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>It is better not to depend on global variables in functions. For example, if the function above gets copied to another script, it will not work because the variable <code class="docutils literal notranslate"><span class="pre">inch_per_cm</span></code> is not defined. In this course, you should always write functions that take all necessary information from arguments.</p>
+<p>What do you think will happen when you run the following code? Try it.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">add_one_to_x</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="n">x</span> <span class="o">=</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">1</span>
+    
+<span class="n">x</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="n">add_one_to_x</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Reassigning a variable inside a function will not change the value of the variable outside the function. You can still use the changed value inside the function. Try this by printing the value of <code class="docutils literal notranslate"><span class="pre">x</span></code> after the reassignment inside the function.</p>
+<p>For the variable types we have worked with so far, functions cannot change the value of a variable and have this change propagate outside the function. Later, you will learn about other data types where this is possible.</p>
+<p>If you want to change the value of a variable based on some calculation in the function, you should return the new value and assign it to the variable outside the function. We have modified the function above to achieve this. Try running the code below.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">add_one_to_x</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="n">x</span> <span class="o">=</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">1</span>
+    <span class="k">return</span> <span class="n">x</span>
+    
+<span class="n">x</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="n">x</span> <span class="o">=</span> <span class="n">add_one_to_x</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="prep-5-4-functions-that-call-other-functions">
+<h3>Prep 5.4: Functions That Call Other Functions<a class="headerlink" href="#prep-5-4-functions-that-call-other-functions" title="Link to this heading">#</a></h3>
+<p>Look at the code below and understand what it does. Test it by running it. The code contains three print statements that have been commented out. After running the code and understanding what it does, figure out how many print statements will be executed and in which order. Uncomment the print statements and run the code again to check if you were right.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">disc_area</span><span class="p">(</span><span class="n">radius</span><span class="p">):</span>
+    <span class="c1"># print("print 1")</span>
+    <span class="k">return</span> <span class="n">math</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="n">radius</span> <span class="o">**</span> <span class="mi">2</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">ring_area</span><span class="p">(</span><span class="n">inner_radius</span><span class="p">,</span> <span class="n">outer_radius</span><span class="p">):</span>
+    <span class="c1"># print("print 2")</span>
+    <span class="k">return</span> <span class="n">disc_area</span><span class="p">(</span><span class="n">outer_radius</span><span class="p">)</span> <span class="o">-</span> <span class="n">disc_area</span><span class="p">(</span><span class="n">inner_radius</span><span class="p">)</span>
+
+<span class="c1"># print("print 3")</span>
+<span class="n">inner_radius</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="n">outer_radius</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="n">area</span> <span class="o">=</span> <span class="n">ring_area</span><span class="p">(</span><span class="n">inner_radius</span><span class="p">,</span> <span class="n">outer_radius</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">area</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>What you’ve seen in the example above is that functions can call other functions. If you are in doubt about why the print statements are executed in the order they are, you can use <a class="reference external" href="https://pythontutor.com/visualize.html">Python Tutor</a> to visualize the execution of the code.</p>
+<p>Usually, functions are written to perform a specific task, and if the task is too complex, it can be divided into smaller tasks which are solved by other functions. Deciding how to divide the code into functions is a skill that develops with experience. In this course, we will always state clearly if you should divide the code into functions and what the functions should do.</p>
+<p>Do you think that the following code will work without any errors? Notice that the function body of <code class="docutils literal notranslate"><span class="pre">ring_area()</span></code> contains a call to <code class="docutils literal notranslate"><span class="pre">disc_area()</span></code>, which is defined later in the code. Try running the code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">ring_area</span><span class="p">(</span><span class="n">inner_radius</span><span class="p">,</span> <span class="n">outer_radius</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">disc_area</span><span class="p">(</span><span class="n">outer_radius</span><span class="p">)</span> <span class="o">-</span> <span class="n">disc_area</span><span class="p">(</span><span class="n">inner_radius</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">disc_area</span><span class="p">(</span><span class="n">radius</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">math</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="n">radius</span> <span class="o">**</span> <span class="mi">2</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">ring_area</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">10</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>As you can see, since the <code class="docutils literal notranslate"><span class="pre">ring_area()</span></code> function is called at the end of the script, the function <code class="docutils literal notranslate"><span class="pre">disc_area()</span></code> is already defined when it is called.</p>
+</section>
+<section id="prep-5-5-tracebacks">
+<h3>Prep 5.5: Tracebacks<a class="headerlink" href="#prep-5-5-tracebacks" title="Link to this heading">#</a></h3>
+<p>Run this code with a function that intentionally contains an error. Read the whole error message. What is Python trying to tell you?</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">function_with_error</span><span class="p">():</span>
+    <span class="n">a</span> <span class="o">=</span> <span class="mi">5</span>
+    <span class="n">b</span> <span class="o">=</span> <span class="s2">"The number is "</span> 
+    <span class="nb">print</span><span class="p">(</span><span class="n">b</span> <span class="o">+</span> <span class="n">a</span><span class="p">)</span>
+
+<span class="n">function_with_error</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>Confirm that the error message mentions two lines: the line with the function call that led to the error, and the line in the function where the error occurred.</p>
+<p>Such error messages are called tracebacks. They trace the error back to the line where it occurred.</p>
+<p>Try running this code, which contains three functions calling each other.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">print_message</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"For"</span><span class="p">,</span>  <span class="n">x</span><span class="p">,</span> <span class="s2">"the value is"</span><span class="p">,</span> <span class="n">compute</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">inverse</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">1</span> <span class="o">/</span> <span class="n">x</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">compute</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">inverse</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+
+<span class="n">print_message</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Answer the following questions about the code you just ran:</p>
+<ol class="arabic simple">
+<li><p>In which order were the functions called?</p></li>
+<li><p>In which function did the error occur?</p></li>
+</ol>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<ol class="arabic simple">
+<li><p>The functions were called in the following order: <code class="docutils literal notranslate"><span class="pre">print_message()</span></code>, <code class="docutils literal notranslate"><span class="pre">compute()</span></code>, <code class="docutils literal notranslate"><span class="pre">inverse()</span></code> (the same as the order of the traceback).</p></li>
+<li><p>The error occurred in the function <code class="docutils literal notranslate"><span class="pre">inverse()</span></code> since <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">/</span> <span class="pre">0</span></code> was executed when evaluating the expression in its return statement.</p></li>
+</ol>
+</div>
+<p>When many functions call each other, the traceback can be long, but it’s always the line at the bottom where the error occurred. However, this does not necessarily mean that there is something wrong with the function where the error occurred. The error might have been caused by passing incorrect arguments to the function.</p>
+<p>In the example above, change the function call to <code class="docutils literal notranslate"><span class="pre">print_message(5)</span></code>. What will happen? Try running the code.</p>
+</section>
+<section id="prep-5-6-testing-functions">
+<h3>Prep 5.6: Testing Functions<a class="headerlink" href="#prep-5-6-testing-functions" title="Link to this heading">#</a></h3>
+<p>When a function runs without errors, it doesn’t mean that it works correctly. Figuring out whether a function works correctly is called <em>testing</em>. To test a function, you need to write a piece of code that calls the function and checks if it does what it is supposed to do.</p>
+<p>Below, we present four different methods for testing a function. In all examples, we test a function <code class="docutils literal notranslate"><span class="pre">square()</span></code> which is intended to return the square of the input number. In all examples, this function was intentionally written incorrectly. Run the test with the faulty function and observe the results. Then correct the function and rerun the test.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">square</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">*</span> <span class="mi">2</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Testing the square function. The result should be correct."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Square of -3:"</span><span class="p">,</span> <span class="n">square</span><span class="p">(</span><span class="o">-</span><span class="mi">3</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Square of 0:"</span><span class="p">,</span> <span class="n">square</span><span class="p">(</span><span class="mi">0</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Square of 5:"</span><span class="p">,</span> <span class="n">square</span><span class="p">(</span><span class="mi">5</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Square of -4:"</span><span class="p">,</span> <span class="n">square</span><span class="p">(</span><span class="o">-</span><span class="mi">4</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>For the test above to be useful, you need to know what the function is supposed to return. If the function is complex, it might be difficult to know what the correct output should be.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">square</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">*</span> <span class="mi">2</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Testing the square function. Returned value should be the same as expected."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Returned"</span><span class="p">,</span> <span class="n">square</span><span class="p">(</span><span class="o">-</span><span class="mi">3</span><span class="p">),</span> <span class="s2">"; Expected"</span><span class="p">,</span> <span class="mi">9</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Returned"</span><span class="p">,</span> <span class="n">square</span><span class="p">(</span><span class="mi">0</span><span class="p">),</span> <span class="s2">"; Expected"</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Returned"</span><span class="p">,</span> <span class="n">square</span><span class="p">(</span><span class="mf">1.5</span><span class="p">),</span> <span class="s2">"; Expected"</span><span class="p">,</span> <span class="mf">2.25</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Returned"</span><span class="p">,</span> <span class="n">square</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="s2">"; Expected"</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Returned"</span><span class="p">,</span> <span class="n">square</span><span class="p">(</span><span class="mi">25</span><span class="p">),</span> <span class="s2">"; Expected"</span><span class="p">,</span> <span class="mi">625</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Here, we have printed the returned values against the expected values. You can see that the incorrect function still returns correct values for some inputs. Furthermore, this type of testing relies on you to look at the printed output, and does not actually check the values. We do that next.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">square</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">*</span> <span class="mi">2</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Testing the square function. These should all be True."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Test 1:"</span><span class="p">,</span> <span class="n">square</span><span class="p">(</span><span class="o">-</span><span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="mi">9</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Test 2:"</span><span class="p">,</span> <span class="n">square</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Test 3:"</span><span class="p">,</span> <span class="n">square</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Test 4:"</span><span class="p">,</span> <span class="n">square</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="mi">4</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Test 5:"</span><span class="p">,</span> <span class="n">square</span><span class="p">(</span><span class="mi">25</span><span class="p">)</span> <span class="o">==</span> <span class="mi">625</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>You can also create another function with the sole purpose of testing the function <code class="docutils literal notranslate"><span class="pre">square()</span></code>. This testing function should return a boolean indicating whether the function passes all the tests.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">square</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">*</span> <span class="mi">2</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">test_square</span><span class="p">():</span>
+    <span class="n">test1</span> <span class="o">=</span> <span class="n">square</span><span class="p">(</span><span class="o">-</span><span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="mi">9</span>
+    <span class="n">test2</span> <span class="o">=</span> <span class="n">square</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span>
+    <span class="n">test3</span> <span class="o">=</span> <span class="n">square</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span>
+    <span class="n">test4</span> <span class="o">=</span> <span class="n">square</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="mi">4</span>
+    <span class="n">test5</span> <span class="o">=</span> <span class="n">square</span><span class="p">(</span><span class="mi">25</span><span class="p">)</span> <span class="o">==</span> <span class="mi">625</span>
+
+    <span class="n">all_tests_passed</span> <span class="o">=</span> <span class="n">test1</span> <span class="ow">and</span> <span class="n">test2</span> <span class="ow">and</span> <span class="n">test3</span> <span class="ow">and</span> <span class="n">test4</span> <span class="ow">and</span> <span class="n">test5</span>
+    <span class="k">return</span> <span class="n">all_tests_passed</span>
+
+<span class="k">if</span> <span class="n">test_square</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Your function passed all tests."</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Your function did not pass all tests."</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="prep-5-7-functions-in-interactive-mode">
+<h3>Prep 5.7: Functions in Interactive Mode<a class="headerlink" href="#prep-5-7-functions-in-interactive-mode" title="Link to this heading">#</a></h3>
+<p>In the first couple of weeks of the course, you have been introduced to two modes of executing Python code: script mode and interactive mode. Until now, we have primarily used script mode. However, the interactive mode is very useful for showing the desired behavior of code, and we will start using it more frequently in the rest of the course.</p>
+<p>For example, we might say that “the desired behavior of the function <code class="docutils literal notranslate"><span class="pre">square</span></code> is below.”</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> square(3.0)
+9.0
+>>> square(-3.0)
+9.0
+>>> square(0.0)
+0.0
+>>> square(3.5)
+12.25
+>>> square(3.0)
+9.0
+>>> square(136.0)
+18496.0
+</span></pre></div></div></div>
+</div>
+<p>Recall that the prompt <code class="docutils literal notranslate"><span class="pre">&gt;&gt;&gt;</span></code> indicates code executed in interactive mode. The lines starting with <code class="docutils literal notranslate"><span class="pre">&gt;&gt;&gt;</span></code> are inputs; lines without it are outputs. If you need a refresher, see section <a class="reference internal" href="../additional/executing.html#executing"><span class="std std-ref">Executing Python</span></a>.</p>
+<p>Try copying and running the code above.</p>
+<p>As you see, you cannot run this code directly in a script: the <code class="docutils literal notranslate"><span class="pre">&gt;&gt;&gt;</span></code> prompts cause syntax errors. Instead, the cell as above is intended to show you the desired behavior of the function. Given the desired behavior, you can check whether your own implementation works correctly.</p>
+<p>Now copy and run the following code where we define and test the function <code class="docutils literal notranslate"><span class="pre">full_name()</span></code>.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">full_name</span><span class="p">(</span><span class="n">first_name</span><span class="p">,</span> <span class="n">last_name</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">first_name</span> <span class="o">+</span> <span class="s2">" "</span> <span class="o">+</span> <span class="n">last_name</span>
+    
+<span class="nb">print</span><span class="p">(</span><span class="n">full_name</span><span class="p">(</span><span class="s2">"John"</span><span class="p">,</span> <span class="s2">"Doe"</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">full_name</span><span class="p">(</span><span class="s2">"Jane"</span><span class="p">,</span> <span class="s2">"Smith"</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">full_name</span><span class="p">(</span><span class="s2">"Alice"</span><span class="p">,</span> <span class="s2">"Johnson"</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>Look carefully at what gets displayed when you run the code. Compare it with the desired behavior shown below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> full_name("John", "Doe")
+'John Doe'
+>>> full_name("Jane", "Smith")
+'Jane Smith'
+>>> full_name("Alice", "Johnson")
+'Alice Johnson'
+</span></pre></div></div></div>
+</div>
+<p>How is the output shown when using the <code class="docutils literal notranslate"><span class="pre">print</span></code> function: with or without quotes? How is the output shown in the interactive mode: with or without quotes?</p>
+<p>As you can see, one advantage of writing the desired behavior in interactive mode is that it makes clear that the function should return the string, not print it.</p>
+</section>
+<section id="prep-5-8-function-requirements">
+<h3>Prep 5.8: Function Requirements<a class="headerlink" href="#prep-5-8-function-requirements" title="Link to this heading">#</a></h3>
+<p>From now on, many tasks will require you to write functions. We always describe what arguments a function should take and what it should return. For some tasks, we also specify the requirements of the function as follows:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">square.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">square</span><span class="n">(x)</span></code></span></p>
+<p>The square of the number.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">x</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p>
+</td><td>
+<p>The number to be squared.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The square of the number.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>Here is a guide for reading such requirements. The box at the top with <code class="docutils literal notranslate"><span class="pre">square.py</span></code> means that it should create a file with that name. In that file, you should write the code for the function <code class="docutils literal notranslate"><span class="pre">square</span></code>. The line under the function name provides a brief explanation of what the function is intended to do. A more detailed description is provided in the task description.</p>
+<p>Next, the requirements specify the arguments and return type. In this case, the function takes one argument <code class="docutils literal notranslate"><span class="pre">x</span></code>. The type of <code class="docutils literal notranslate"><span class="pre">x</span></code> is specified as <code class="docutils literal notranslate"><span class="pre">float</span></code>, which means that the function should be able to take floating-point numbers. The function return type is also specified as <code class="docutils literal notranslate"><span class="pre">float</span></code>.</p>
+<p>In the examples above, we used floating-points with <code class="docutils literal notranslate"><span class="pre">square</span></code>, since this was the specified input type. We do not ask of you that your functions shall handle wrong input, and would not test this function with an integer. If we wrote that the input type is <code class="docutils literal notranslate"><span class="pre">int</span></code>, it would mean that we have no requirement on how the function should behave when given floating-point numbers.</p>
+<p>Another example of requirements is:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">full_name.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">full_name</span><span class="n">(first_name, last_name)</span></code></span></p>
+<p>The full name given the first and last name.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">first_name</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The first name.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">last_name</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The last name.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The full name.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+<section id="prep-5-9-debug-functions">
+<h3>Prep 5.9: Debug Functions<a class="headerlink" href="#prep-5-9-debug-functions" title="Link to this heading">#</a></h3>
+<p>Below we have several examples, where some contain syntax errors, while some code runs but encounters errors. For all the examples below, first try to find the error by reading the code. Then run the code to see what happens, and read the error message. Finally, try to fix the error. We have provided hints for fixing the errors, but you should try to fix the errors without looking at the hints.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">calculate_density</span><span class="p">(</span><span class="n">mass</span><span class="p">,</span> <span class="n">volume</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">mass</span> <span class="o">/</span> <span class="n">volume</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">calculate_density</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span> 
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<p>A colon is missing at the end of the function definition.</p>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">convert_to_celsius</span><span class="p">(</span><span class="n">fahrenheit</span><span class="p">):</span>
+<span class="k">return</span> <span class="p">(</span><span class="n">fahrenheit</span> <span class="o">-</span> <span class="mi">32</span><span class="p">)</span> <span class="o">*</span> <span class="mi">5</span> <span class="o">/</span> <span class="mi">9</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">convert_to_celsius</span><span class="p">(</span><span class="mi">67</span><span class="p">))</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<p>You should use indentation to define the function body.</p>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">calculate_velocity</span><span class="p">(</span><span class="n">distance</span><span class="p">,</span> <span class="n">time</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">distance</span> <span class="o">/</span> <span class="n">time</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">calculate_velocity</span><span class="p">(</span><span class="mi">32</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">calculate_velocity</span><span class="p">(</span><span class="mi">32</span><span class="p">,</span> <span class="mi">17</span><span class="p">,</span> <span class="mi">86</span><span class="p">))</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<p>You have to supply the correct number of arguments when calling the function.</p>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">factorial</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+    <span class="n">output</span> <span class="o">=</span> <span class="mi">1</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">n</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+        <span class="n">output</span> <span class="o">=</span> <span class="n">output</span> <span class="o">*</span> <span class="n">i</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"2 * 5! ="</span><span class="p">,</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">factorial</span><span class="p">(</span><span class="mi">5</span><span class="p">))</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<p>The function is missing a return statement, so it returns <code class="docutils literal notranslate"><span class="pre">None</span></code>, which cannot be multiplied by a number.</p>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">cone_volume</span><span class="p">(</span><span class="n">radius</span><span class="p">,</span> <span class="n">height</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">math</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="p">(</span><span class="n">radius</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)</span> <span class="o">*</span> <span class="n">height</span> <span class="o">/</span> <span class="mi">3</span>
+
+<span class="n">cone_volume</span> <span class="o">=</span> <span class="n">cone_volume</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"The volume of a cone with radius 3 and height 4 is"</span><span class="p">,</span> <span class="n">cone_volume</span><span class="p">)</span>
+<span class="n">cone_volume</span> <span class="o">=</span> <span class="n">cone_volume</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"The volume of a cone with radius 5 and height 6 is"</span><span class="p">,</span> <span class="n">cone_volume</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<p>The variable that stores the result of calling the function has the same name as the function. This means that after the first function call, <code class="docutils literal notranslate"><span class="pre">cone_volume</span></code> is no longer a function but a floating point number. So Python informs you that you can’t call a floating point number. You should change the names of the variables to, for example, <code class="docutils literal notranslate"><span class="pre">cone_volume34</span></code> and <code class="docutils literal notranslate"><span class="pre">cone_volume56</span></code>.</p>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">get_greeting</span><span class="p">():</span>
+    <span class="k">return</span> <span class="s2">"Hello there... "</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">get_greeting</span> <span class="o">+</span> <span class="s2">"Simon"</span><span class="p">)</span> 
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<p>The function has to be called with parentheses, even if it doesn’t take any arguments. Just writing the function name refers to the function itself, and it cannot be concatenated with a string.</p>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">print_message</span><span class="p">(</span><span class="nb">print</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"The message is:"</span><span class="p">,</span> <span class="nb">print</span><span class="p">)</span>
+
+<span class="n">print_message</span><span class="p">(</span><span class="s2">"Don't do this!"</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<p>The name of the function argument is <code class="docutils literal notranslate"><span class="pre">print</span></code>. So the built-in function <code class="docutils literal notranslate"><span class="pre">print()</span></code> gets reassigned to the string value of the argument. As a consequence, you cannot use the function <code class="docutils literal notranslate"><span class="pre">print()</span></code> inside <code class="docutils literal notranslate"><span class="pre">print_message()</span></code>.  To fix the error, change the argument name to something else, like <code class="docutils literal notranslate"><span class="pre">message</span></code>.</p>
+</div>
+</section>
+<section id="prep-5-10-predict-the-output">
+<h3>Prep 5.10: Predict the Output<a class="headerlink" href="#prep-5-10-predict-the-output" title="Link to this heading">#</a></h3>
+<p>For each of the following code snippets, try to predict what will be printed before running the code. Then run the code and observe the output.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">1</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">f</span><span class="p">(</span><span class="mi">5</span><span class="p">))</span>
+</pre></div>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">1</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">f</span><span class="p">(</span><span class="n">f</span><span class="p">(</span><span class="mi">5</span><span class="p">)))</span>
+</pre></div>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">calculate_age</span><span class="p">(</span><span class="n">birth_year</span><span class="p">,</span> <span class="n">had_birthday</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">had_birthday</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">current_year</span> <span class="o">-</span> <span class="n">birth_year</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">current_year</span> <span class="o">-</span> <span class="n">birth_year</span> <span class="o">-</span> <span class="mi">1</span>
+
+<span class="n">current_year</span> <span class="o">=</span> <span class="mi">2024</span>
+<span class="n">my_birth_year</span> <span class="o">=</span> <span class="mi">1997</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"If you have had your birthday this year,"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"then you are"</span><span class="p">,</span> <span class="n">calculate_age</span><span class="p">(</span><span class="n">my_birth_year</span><span class="p">,</span> <span class="kc">True</span><span class="p">),</span> <span class="s2">"years old."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"and if you didn't you are"</span><span class="p">,</span> <span class="n">calculate_age</span><span class="p">(</span><span class="n">my_birth_year</span><span class="p">,</span> <span class="kc">False</span><span class="p">),</span> <span class="s2">"years old."</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">print_favorite_fruit</span><span class="p">(</span><span class="n">fruit</span><span class="p">):</span>
+    <span class="n">favorite_fruit</span> <span class="o">=</span> <span class="n">fruit</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"My favorite fruit is"</span><span class="p">,</span> <span class="n">favorite_fruit</span><span class="p">)</span>
+    
+<span class="n">favorite_fruit</span> <span class="o">=</span> <span class="s2">"apple"</span>
+<span class="n">print_favorite_fruit</span><span class="p">(</span><span class="s2">"banana"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"favorite_fruit ="</span><span class="p">,</span> <span class="n">favorite_fruit</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">count1</span><span class="p">(</span><span class="n">counter</span><span class="p">):</span>
+    <span class="n">counter</span> <span class="o">=</span> <span class="n">counter</span> <span class="o">+</span> <span class="mi">1</span>
+    <span class="n">counter</span> <span class="o">=</span> <span class="n">count2</span><span class="p">(</span><span class="n">counter</span><span class="p">)</span>
+    <span class="n">counter</span> <span class="o">=</span> <span class="n">count2</span><span class="p">(</span><span class="n">counter</span><span class="p">)</span>
+    <span class="n">counter</span> <span class="o">=</span> <span class="n">count2</span><span class="p">(</span><span class="n">counter</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">counter</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">count2</span><span class="p">(</span><span class="n">counter</span><span class="p">):</span>
+    <span class="n">counter</span> <span class="o">=</span> <span class="n">counter</span> <span class="o">+</span> <span class="mi">10</span>
+    <span class="k">return</span> <span class="n">counter</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">count1</span><span class="p">(</span><span class="mi">0</span><span class="p">))</span>
+</pre></div>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">print_message</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"will A be first?"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="s2">"will B be first?"</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">print_message</span><span class="p">())</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="self-quiz">
+<h2>Self Quiz<a class="headerlink" href="#self-quiz" title="Link to this heading">#</a></h2>
+<div class="quiz"><section class="question" id="Question-5-1">
+<h3>Question 5.1<a class="headerlink" href="#Question-5-1" title="Link to this heading">#</a></h3>
+<p>What happens when executing this code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">print_date</span><span class="p">(</span><span class="n">month</span><span class="p">,</span> <span class="n">day</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Month:"</span><span class="p">,</span> <span class="n">month</span><span class="p">,</span> <span class="s2">"Day:"</span><span class="p">,</span> <span class="n">day</span><span class="p">)</span>
+
+<span class="n">month</span> <span class="o">=</span> <span class="s2">"January"</span>
+<span class="n">day</span> <span class="o">=</span> <span class="mi">31</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q0" value="0">
+<b class='option'>a)</b><p>It prints <code class="docutils literal notranslate"><span class="pre">Month:</span> <span class="pre">month</span> <span class="pre">Day:</span> <span class="pre">day</span></code></p>
+</label><label><input type="radio" name="q0" value="1">
+<b class='option'>b)</b><p>It prints <code class="docutils literal notranslate"><span class="pre">Month:</span> <span class="pre">January</span> <span class="pre">Day:</span> <span class="pre">31</span></code></p>
+</label><label><input type="radio" name="q0" value="2">
+<b class='option'>c)</b><p>Nothing gets printed</p>
+</label><label><input type="radio" name="q0" value="3">
+<b class='option'>d)</b><p>A <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">TypeError</span></code></span> occurs</p>
+</label><div class="feedback" id="feedback-q0"></div></section>
+<section class="question" id="Question-5-2">
+<h3>Question 5.2<a class="headerlink" href="#Question-5-2" title="Link to this heading">#</a></h3>
+<p>What happens when executing this code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">compute</span><span class="p">(</span><span class="n">first</span><span class="p">,</span> <span class="n">second</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">first</span> <span class="o">-</span> <span class="n">second</span>
+
+<span class="n">first</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="n">second</span> <span class="o">=</span> <span class="mi">3</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">compute</span><span class="p">(</span><span class="n">second</span><span class="p">,</span> <span class="n">first</span><span class="p">))</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q1" value="0">
+<b class='option'>a)</b><p>It prints <code class="docutils literal notranslate"><span class="pre">2</span></code></p>
+</label><label><input type="radio" name="q1" value="1">
+<b class='option'>b)</b><p>It prints <code class="docutils literal notranslate"><span class="pre">-2</span></code></p>
+</label><label><input type="radio" name="q1" value="2">
+<b class='option'>c)</b><p>Nothing gets printed</p>
+</label><label><input type="radio" name="q1" value="3">
+<b class='option'>d)</b><p>A <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">TypeError</span></code></span> occurs</p>
+</label><div class="feedback" id="feedback-q1"></div></section>
+<section class="question" id="Question-5-3">
+<h3>Question 5.3<a class="headerlink" href="#Question-5-3" title="Link to this heading">#</a></h3>
+<p>What happens when executing this code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">g</span> <span class="o">=</span> <span class="mi">7</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">velocity</span><span class="p">(</span><span class="n">time</span><span class="p">):</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="mf">9.81</span>
+    <span class="k">return</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="n">g</span> <span class="o">*</span> <span class="n">time</span><span class="o">**</span><span class="mi">2</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q2" value="0">
+<b class='option'>a)</b><p>It prints <code class="docutils literal notranslate"><span class="pre">9.81</span></code></p>
+</label><label><input type="radio" name="q2" value="1">
+<b class='option'>b)</b><p>It prints <code class="docutils literal notranslate"><span class="pre">7</span></code></p>
+</label><label><input type="radio" name="q2" value="2">
+<b class='option'>c)</b><p>Nothing gets printed</p>
+</label><label><input type="radio" name="q2" value="3">
+<b class='option'>d)</b><p>A <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">TypeError</span></code></span> occurs</p>
+</label><div class="feedback" id="feedback-q2"></div></section>
+<section class="question" id="Question-5-4">
+<h3>Question 5.4<a class="headerlink" href="#Question-5-4" title="Link to this heading">#</a></h3>
+<p>What happens when executing this code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">day</span> <span class="o">=</span> <span class="s2">"Monday"</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">print_day</span><span class="p">(</span><span class="n">day</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Day:"</span><span class="p">,</span> <span class="n">day</span><span class="p">)</span>
+
+<span class="n">day</span> <span class="o">=</span> <span class="s2">"Tuesday"</span>
+<span class="n">print_day</span><span class="p">()</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q3" value="0">
+<b class='option'>a)</b><p>It prints <code class="docutils literal notranslate"><span class="pre">Day:</span> <span class="pre">Monday</span></code></p>
+</label><label><input type="radio" name="q3" value="1">
+<b class='option'>b)</b><p>It prints <code class="docutils literal notranslate"><span class="pre">Day:</span> <span class="pre">Tuesday</span></code></p>
+</label><label><input type="radio" name="q3" value="2">
+<b class='option'>c)</b><p>Nothing gets printed</p>
+</label><label><input type="radio" name="q3" value="3">
+<b class='option'>d)</b><p>A <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">TypeError</span></code></span> occurs</p>
+</label><div class="feedback" id="feedback-q3"></div></section>
+<section class="question" id="Question-5-5">
+<h3>Question 5.5<a class="headerlink" href="#Question-5-5" title="Link to this heading">#</a></h3>
+<p>In this code, which of the functions <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">f1</span><span class="p">()</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">f2</span><span class="p">()</span></code></span> are executed and in what order?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">f1</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">1</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">f2</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">2</span>
+
+<span class="n">f1</span><span class="p">(</span><span class="n">f2</span><span class="p">(</span><span class="mi">4</span><span class="p">))</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q4" value="0">
+<b class='option'>a)</b><p>First <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">f1</span><span class="p">()</span></code></span>, then <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">f2</span><span class="p">()</span></code></span></p>
+</label><label><input type="radio" name="q4" value="1">
+<b class='option'>b)</b><p>First <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">f2</span><span class="p">()</span></code></span>, then <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">f1</span><span class="p">()</span></code></span></p>
+</label><label><input type="radio" name="q4" value="2">
+<b class='option'>c)</b><p>Only <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">f1</span><span class="p">()</span></code></span></p>
+</label><label><input type="radio" name="q4" value="3">
+<b class='option'>d)</b><p>Only <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">f2</span><span class="p">()</span></code></span></p>
+</label><div class="feedback" id="feedback-q4"></div></section>
+<section class="question" id="Question-5-6">
+<h3>Question 5.6<a class="headerlink" href="#Question-5-6" title="Link to this heading">#</a></h3>
+<p>What code could replace the function body without changing its behavior?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">is_divisible_by_3</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">if</span> <span class="p">(</span><span class="n">x</span> <span class="o">%</span> <span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">True</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">False</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q5" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span> <span class="p">(</span><span class="n">x</span> <span class="o">%</span> <span class="mi">3</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q5" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span> <span class="p">(</span><span class="n">x</span> <span class="o">%</span> <span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span></code></span></p>
+</label><label><input type="radio" name="q5" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span> <span class="p">(</span><span class="n">x</span> <span class="o">%</span> <span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span></code></span></p>
+</label><label><input type="radio" name="q5" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span> <span class="p">(</span><span class="n">x</span> <span class="o">%</span> <span class="mi">3</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span></code></span></p>
+</label><div class="feedback" id="feedback-q5"></div></section>
+<section class="question" id="Question-5-7">
+<h3>Question 5.7<a class="headerlink" href="#Question-5-7" title="Link to this heading">#</a></h3>
+<p>What code could replace the function body without changing its behavior?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">is_weekend</span><span class="p">(</span><span class="n">day</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">day</span> <span class="o">==</span> <span class="s2">"Saturday"</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">True</span>
+    <span class="k">elif</span> <span class="n">day</span> <span class="o">==</span> <span class="s2">"Sunday"</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">True</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">False</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q6" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span> <span class="p">(</span><span class="n">day</span> <span class="o">==</span> <span class="s2">"Saturday"</span><span class="p">)</span> <span class="ow">and</span> <span class="p">(</span><span class="n">day</span> <span class="o">==</span> <span class="s2">"Sunday"</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q6" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span> <span class="p">(</span><span class="n">day</span> <span class="o">==</span> <span class="s2">"Saturday"</span><span class="p">)</span> <span class="ow">or</span> <span class="p">(</span><span class="n">day</span> <span class="o">==</span> <span class="s2">"Sunday"</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q6" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span> <span class="n">day</span> <span class="o">!=</span> <span class="s2">"Monday"</span></code></span></p>
+</label><label><input type="radio" name="q6" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span> <span class="p">(</span><span class="n">day</span> <span class="o">==</span> <span class="s2">"Saturday"</span><span class="p">)</span> <span class="ow">and</span> <span class="p">(</span><span class="n">day</span> <span class="o">!=</span> <span class="s2">"Sunday"</span><span class="p">)</span></code></span></p>
+</label><div class="feedback" id="feedback-q6"></div></section>
+<section class="question" id="Question-5-8">
+<h3>Question 5.8<a class="headerlink" href="#Question-5-8" title="Link to this heading">#</a></h3>
+<p>What value does the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">month</span></code></span> have after the following code is executed?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">month</span> <span class="o">=</span> <span class="s2">"December"</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">new_year</span><span class="p">():</span>
+    <span class="n">month</span> <span class="o">=</span> <span class="s2">"January"</span>
+<span class="n">new_year</span><span class="p">()</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q7" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"January"</span></code></span></p>
+</label><label><input type="radio" name="q7" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"December"</span></code></span></p>
+</label><label><input type="radio" name="q7" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">None</span></code></span></p>
+</label><label><input type="radio" name="q7" value="3">
+<b class='option'>d)</b><p>The variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">month</span></code></span> is not defined because month is a local variable</p>
+</label><div class="feedback" id="feedback-q7"></div></section>
+<section class="question" id="Question-5-9">
+<h3>Question 5.9<a class="headerlink" href="#Question-5-9" title="Link to this heading">#</a></h3>
+<p>What is the value of the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">text</span></code></span> after the following code is executed?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">double</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">n</span>
+
+<span class="n">text</span> <span class="o">=</span> <span class="s1">'one'</span>
+<span class="n">text</span> <span class="o">=</span> <span class="n">double</span><span class="p">(</span><span class="n">text</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q8" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"one"</span></code></span></p>
+</label><label><input type="radio" name="q8" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="mi">2</span></code></span></p>
+</label><label><input type="radio" name="q8" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"oneone"</span></code></span></p>
+</label><label><input type="radio" name="q8" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">None</span></code></span></p>
+</label><div class="feedback" id="feedback-q8"></div></section>
+<section class="question" id="Question-5-10">
+<h3>Question 5.10<a class="headerlink" href="#Question-5-10" title="Link to this heading">#</a></h3>
+<p>What is the value of the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">grade</span></code></span> after the following code is executed?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">grade_from_score</span><span class="p">(</span><span class="n">score</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">score</span> <span class="o">&gt;</span> <span class="mi">90</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">"A"</span>
+    <span class="k">elif</span> <span class="n">score</span> <span class="o">&gt;</span> <span class="mi">80</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">"B"</span>
+    <span class="k">elif</span> <span class="n">score</span> <span class="o">&gt;</span> <span class="mi">70</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">"C"</span>
+
+<span class="n">grade</span> <span class="o">=</span> <span class="n">grade_from_score</span><span class="p">(</span><span class="mi">50</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q9" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"A"</span></code></span></p>
+</label><label><input type="radio" name="q9" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"B"</span></code></span></p>
+</label><label><input type="radio" name="q9" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"C"</span></code></span></p>
+</label><label><input type="radio" name="q9" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">None</span></code></span></p>
+</label><div class="feedback" id="feedback-q9"></div></section>
+<section class="question" id="Question-5-11">
+<h3>Question 5.11<a class="headerlink" href="#Question-5-11" title="Link to this heading">#</a></h3>
+<p>How many lines are printed when the following code is executed?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">important_message</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Attention!"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Attention!"</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">more_important_message</span><span class="p">():</span>
+    <span class="n">important_message</span><span class="p">()</span>
+    <span class="n">important_message</span><span class="p">()</span>
+
+<span class="n">more_important_message</span><span class="p">()</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q10" value="0">
+<b class='option'>a)</b><p>0</p>
+</label><label><input type="radio" name="q10" value="1">
+<b class='option'>b)</b><p>2</p>
+</label><label><input type="radio" name="q10" value="2">
+<b class='option'>c)</b><p>4</p>
+</label><label><input type="radio" name="q10" value="3">
+<b class='option'>d)</b><p>8</p>
+</label><div class="feedback" id="feedback-q10"></div></section>
+<section class="question" id="Question-5-12">
+<h3>Question 5.12<a class="headerlink" href="#Question-5-12" title="Link to this heading">#</a></h3>
+<p>How can you call the following function without encountering an error?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">polynomial</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">c</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">a</span> <span class="o">*</span> <span class="p">(</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span> <span class="o">+</span> <span class="n">b</span> <span class="o">*</span> <span class="n">x</span> <span class="o">+</span> <span class="n">c</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q11" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">polynomial</span><span class="p">(</span><span class="n">x</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q11" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">polynomial</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q11" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">polynomial</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q11" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">polynomial</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span></code></span></p>
+</label><div class="feedback" id="feedback-q11"></div></section>
+<section class="question" id="Question-5-13">
+<h3>Question 5.13<a class="headerlink" href="#Question-5-13" title="Link to this heading">#</a></h3>
+<p>What is the value of the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span></code></span> after the following code is executed?
+Be aware that the code has a mistake.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">sum_numbers</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+    <span class="n">my_sum</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">n</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+        <span class="n">my_sum</span> <span class="o">=</span> <span class="n">my_sum</span> <span class="o">+</span> <span class="n">i</span>
+        <span class="k">return</span> <span class="n">my_sum</span>
+
+<span class="n">a</span> <span class="o">=</span> <span class="n">sum_numbers</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q12" value="0">
+<b class='option'>a)</b><p>0</p>
+</label><label><input type="radio" name="q12" value="1">
+<b class='option'>b)</b><p>1</p>
+</label><label><input type="radio" name="q12" value="2">
+<b class='option'>c)</b><p>3</p>
+</label><label><input type="radio" name="q12" value="3">
+<b class='option'>d)</b><p>6</p>
+</label><div class="feedback" id="feedback-q12"></div></section>
+<section class="question" id="Question-5-14">
+<h3>Question 5.14<a class="headerlink" href="#Question-5-14" title="Link to this heading">#</a></h3>
+<p>What value does the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span></code></span> have after the following code is executed?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+    <span class="n">a</span> <span class="o">=</span> <span class="n">a</span> <span class="o">+</span> <span class="n">x</span>
+    <span class="k">return</span> <span class="n">a</span>
+
+<span class="n">a</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="n">f</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q13" value="0">
+<b class='option'>a)</b><p>1</p>
+</label><label><input type="radio" name="q13" value="1">
+<b class='option'>b)</b><p>2</p>
+</label><label><input type="radio" name="q13" value="2">
+<b class='option'>c)</b><p>3</p>
+</label><label><input type="radio" name="q13" value="3">
+<b class='option'>d)</b><p>4</p>
+</label><div class="feedback" id="feedback-q13"></div></section>
+<section class="question" id="Question-5-15">
+<h3>Question 5.15<a class="headerlink" href="#Question-5-15" title="Link to this heading">#</a></h3>
+<p>What value does the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">good</span></code></span> have after the following code is executed?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">compare_numbers</span><span class="p">(</span><span class="n">temp</span><span class="p">,</span> <span class="n">bigger</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">bigger</span><span class="p">:</span>
+        <span class="n">good</span> <span class="o">=</span> <span class="n">temp</span> <span class="o">&gt;=</span> <span class="mi">100</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">good</span> <span class="o">=</span> <span class="n">temp</span> <span class="o">&gt;=</span> <span class="mi">212</span>
+    <span class="k">return</span> <span class="n">good</span>
+<span class="n">temp</span> <span class="o">=</span> <span class="mi">144</span>
+<span class="n">good</span> <span class="o">=</span> <span class="n">compare_numbers</span><span class="p">(</span><span class="n">temp</span><span class="p">,</span> <span class="kc">True</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q14" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">True</span></code></span></p>
+</label><label><input type="radio" name="q14" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">False</span></code></span></p>
+</label><label><input type="radio" name="q14" value="2">
+<b class='option'>c)</b><p>The variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">good</span></code></span> is not defined outside the function</p>
+</label><label><input type="radio" name="q14" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">None</span></code></span></p>
+</label><div class="feedback" id="feedback-q14"></div></section>
+<section class="question" id="Question-5-16">
+<h3>Question 5.16<a class="headerlink" href="#Question-5-16" title="Link to this heading">#</a></h3>
+<p>Which of the following statements is correct?</p>
+<label><input type="radio" name="q15" value="0">
+<b class='option'>a)</b><p>A function must end with a <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span></code></span> statement</p>
+</label><label><input type="radio" name="q15" value="1">
+<b class='option'>b)</b><p>A function can execute multiple <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span></code></span> statements</p>
+</label><label><input type="radio" name="q15" value="2">
+<b class='option'>c)</b><p>A function can have multiple <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span></code></span> statements, but only one will be executed</p>
+</label><label><input type="radio" name="q15" value="3">
+<b class='option'>d)</b><p>A function can have multiple <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">return</span></code></span> statements, and all will be executed</p>
+</label><div class="feedback" id="feedback-q15"></div></section>
+<section class="question" id="Question-5-17">
+<h3>Question 5.17<a class="headerlink" href="#Question-5-17" title="Link to this heading">#</a></h3>
+<p>What is the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">x</span></code></span> after the following code is executed?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">square</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">**</span> <span class="mi">2</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">add_5</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">5</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">add_5</span><span class="p">(</span><span class="n">square</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span> <span class="o">-</span> <span class="n">square</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q16" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="mi">1</span></code></span></p>
+</label><label><input type="radio" name="q16" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="mi">4</span></code></span></p>
+</label><label><input type="radio" name="q16" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="mi">5</span></code></span></p>
+</label><label><input type="radio" name="q16" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="mi">8</span></code></span></p>
+</label><div class="feedback" id="feedback-q16"></div></section>
+<section class="question" id="Question-5-18">
+<h3>Question 5.18<a class="headerlink" href="#Question-5-18" title="Link to this heading">#</a></h3>
+<p>What is the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">assessment</span></code></span> after the following code is executed?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">assess_level</span><span class="p">(</span><span class="n">level</span><span class="p">):</span>
+    <span class="n">level</span> <span class="o">=</span> <span class="mi">5</span>
+    <span class="k">if</span> <span class="n">level</span> <span class="o">&gt;=</span> <span class="mi">9</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">"Advanced"</span>
+    <span class="k">elif</span> <span class="n">level</span> <span class="o">&gt;=</span> <span class="mi">5</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">"Intermediate"</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">"Beginner"</span>
+
+<span class="n">assessment</span> <span class="o">=</span> <span class="n">assess_level</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q17" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"Advanced"</span></code></span></p>
+</label><label><input type="radio" name="q17" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"Intermediate"</span></code></span></p>
+</label><label><input type="radio" name="q17" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"Beginner"</span></code></span></p>
+</label><label><input type="radio" name="q17" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">None</span></code></span></p>
+</label><div class="feedback" id="feedback-q17"></div></section>
+<section class="question" id="Question-5-19">
+<h3>Question 5.19<a class="headerlink" href="#Question-5-19" title="Link to this heading">#</a></h3>
+<p>What are the values of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">test1</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">test2</span></code></span> after the following code is executed?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">get_level</span><span class="p">(</span><span class="n">level</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">level</span> <span class="o">&gt;</span> <span class="mi">5</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"High"</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Low"</span><span class="p">)</span>
+
+<span class="n">test1</span> <span class="o">=</span> <span class="n">get_level</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"Low"</span>
+<span class="n">test2</span> <span class="o">=</span> <span class="n">get_level</span><span class="p">(</span><span class="mi">7</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"High"</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q18" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">True</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">True</span></code></span></p>
+</label><label><input type="radio" name="q18" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">True</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">False</span></code></span></p>
+</label><label><input type="radio" name="q18" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">False</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">True</span></code></span></p>
+</label><label><input type="radio" name="q18" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">False</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">False</span></code></span></p>
+</label><div class="feedback" id="feedback-q18"></div></section>
+<section class="question" id="Question-5-20">
+<h3>Question 5.20<a class="headerlink" href="#Question-5-20" title="Link to this heading">#</a></h3>
+<p>What is the value of the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">acceleration</span></code></span> after the following code is executed?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">get_acceleration</span><span class="p">(</span><span class="n">planet</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">planet</span> <span class="o">==</span> <span class="s2">"Mars"</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mf">3.71</span>
+    <span class="k">elif</span> <span class="n">planet</span> <span class="o">==</span> <span class="s2">"Earth"</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mf">9.81</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mi">0</span>
+
+<span class="n">acceleration</span> <span class="o">=</span> <span class="n">get_acceleration</span><span class="p">(</span><span class="s2">"Jupiter"</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q19" value="0">
+<b class='option'>a)</b><p>3.71</p>
+</label><label><input type="radio" name="q19" value="1">
+<b class='option'>b)</b><p>9.81</p>
+</label><label><input type="radio" name="q19" value="2">
+<b class='option'>c)</b><p>0</p>
+</label><label><input type="radio" name="q19" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">None</span></code></span></p>
+</label><div class="feedback" id="feedback-q19"></div></section>
+<section class="question" id="Question-5-21">
+<h3>Question 5.21<a class="headerlink" href="#Question-5-21" title="Link to this heading">#</a></h3>
+<p>What happens when executing this code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">k</span> <span class="o">=</span> <span class="mi">3</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">func</span><span class="p">(</span><span class="n">var</span><span class="p">):</span>
+    <span class="n">k</span> <span class="o">=</span> <span class="mi">13</span>
+    <span class="k">return</span> <span class="n">k</span> <span class="o">+</span> <span class="n">var</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">k</span><span class="p">)</span>
+<span class="n">func</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">k</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q20" value="0">
+<b class='option'>a)</b><p>It prints <code class="docutils literal notranslate"><span class="pre">3</span></code>, then <code class="docutils literal notranslate"><span class="pre">3</span></code></p>
+</label><label><input type="radio" name="q20" value="1">
+<b class='option'>b)</b><p>It prints <code class="docutils literal notranslate"><span class="pre">3</span></code>, then <code class="docutils literal notranslate"><span class="pre">12</span></code></p>
+</label><label><input type="radio" name="q20" value="2">
+<b class='option'>c)</b><p>It prints <code class="docutils literal notranslate"><span class="pre">13</span></code> then <code class="docutils literal notranslate"><span class="pre">13</span></code></p>
+</label><label><input type="radio" name="q20" value="3">
+<b class='option'>d)</b><p>It prints <code class="docutils literal notranslate"><span class="pre">12</span></code>, then <code class="docutils literal notranslate"><span class="pre">12</span></code></p>
+</label><label><input type="radio" name="q20" value="4">
+<b class='option'>e)</b><p>A <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">TypeError</span></code></span> occurs</p>
+</label><div class="feedback" id="feedback-q20"></div></section>
+
+        <button class="check-quiz-button" onclick="checkQuiz(this, [2, 4, 4, 1, 4, 4, 4, 4, 2, 1, 2, 2, 4, 8, 8, 2, 1, 4, 1, 2, 16])">Check answers</button> 
+        <button onclick="resetQuiz(this)">Reset</button>
+        <div class="feedback" id="quiz-feedback"></div>
+        </div>    
+        </section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../_scratch/w05.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 5: Functions</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week05_inclass.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 5: In-Class</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reading-material">Reading Material</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#moving-to-using-vs-code">Moving to Using VS Code</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#comparison-of-terminal-idle-and-vs-code">Comparison of Terminal, IDLE and VS Code</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#copy-and-run">Copy-and-Run</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-1-basics-of-functions">Prep 5.1: Basics of Functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-2-functions-that-return-values">Prep 5.2: Functions That Return Values</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-3-function-scope">Prep 5.3: Function Scope</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-4-functions-that-call-other-functions">Prep 5.4: Functions That Call Other Functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-5-tracebacks">Prep 5.5: Tracebacks</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-6-testing-functions">Prep 5.6: Testing Functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-7-functions-in-interactive-mode">Prep 5.7: Functions in Interactive Mode</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-8-function-requirements">Prep 5.8: Function Requirements</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-9-debug-functions">Prep 5.9: Debug Functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-5-10-predict-the-output">Prep 5.10: Predict the Output</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#self-quiz">Self Quiz</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-1">Question 5.1</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-2">Question 5.2</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-3">Question 5.3</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-4">Question 5.4</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-5">Question 5.5</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-6">Question 5.6</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-7">Question 5.7</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-8">Question 5.8</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-9">Question 5.9</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-10">Question 5.10</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-11">Question 5.11</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-12">Question 5.12</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-13">Question 5.13</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-14">Question 5.14</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-15">Question 5.15</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-16">Question 5.16</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-17">Question 5.17</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-18">Question 5.18</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-19">Question 5.19</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-20">Question 5.20</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-5-21">Question 5.21</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,1380 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 10: Preparation &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week10_prep';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 10: In-Class" href="week10_inclass.html" />
+    <link rel="prev" title="Week 10: Classes I" href="../_scratch/w10.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 10: Preparation</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reading-material">Reading Material</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#copy-and-run">Copy-and-Run</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-1-built-in-classes">Prep 10.1: Built-in Classes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-2-defining-classes">Prep 10.2: Defining Classes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-3-class-attributes">Prep 10.3: Class Attributes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-4-more-on-class-attributes">Prep 10.4: More on Class Attributes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-5-class-methods">Prep 10.5: Class Methods</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-6-mutability">Prep 10.6: Mutability</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-7-class-naming">Prep 10.7: Class Naming</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-8-more-on-class-methods">Prep 10.8: More on Class Methods</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#self-quiz">Self Quiz</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-1">Question 10.1</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-2">Question 10.2</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-3">Question 10.3</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-4">Question 10.4</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-5">Question 10.5</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-6">Question 10.6</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-7">Question 10.7</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-8">Question 10.8</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-9">Question 10.9</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-10">Question 10.10</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-11">Question 10.11</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-12">Question 10.12</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-13">Question 10.13</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-14">Question 10.14</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-15">Question 10.15</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-16">Question 10.16</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-17">Question 10.17</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-18">Question 10.18</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-19">Question 10.19</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-20">Question 10.20</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 10: Classes I" src="../_images/w10.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-10-preparation">
+<h1>Week 10: Preparation<a class="headerlink" href="#week-10-preparation" title="Link to this heading">#</a></h1>
+
+<div class="panopto-wrapper">
+<div id="panopto-player-6fc12890-d979-4c71-a0dd-b4f300e800e3" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; box-sizing: border-box;">
+<div class="panopto-duration", style="display: none;">1:24</div>
+</div>
+</div>
+
+<script>
+initPanoptoPlayer("panopto-player-6fc12890-d979-4c71-a0dd-b4f300e800e3", "6fc12890-d979-4c71-a0dd-b4f300e800e3");
+</script>
+<br>
+<p>Before you continue with this week’s preparation, please visit <a class="reference internal" href="week09_closure.html#w09-closure"><span class="std std-ref">Week 9: Closure</span></a> and make sure that you:</p>
+<ul class="simple">
+<li><p>know the concepts listed in the syllabus, and</p></li>
+<li><p>have completed the checkpoint exercises.</p></li>
+</ul>
+<section id="reading-material">
+<h2>Reading Material<a class="headerlink" href="#reading-material" title="Link to this heading">#</a></h2>
+<p>This week roughly corresponds to the sections up to and including “Objects are mutable” of the Think Python (TP) book <a class="reference external" href="https://allendowney.github.io/ThinkPython/chap14.html">Chapter 14 <em>Classes and Functions</em></a>. We also introduce the concept of methods and the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__init__</span></code></span> method, which in the book is covered in <a class="reference external" href="https://allendowney.github.io/ThinkPython/chap15.html">Chapter 15 <em>Classes and Methods</em></a>, sections 1 to 3 and section 6.</p>
+<p>Looking at the lecture notes for the CS50 course, this week corresponds to the first two sections of <a class="reference external" href="https://cs50.harvard.edu/python/2022/notes/8/">Lecture 8 <em>Object-Oriented Programming</em></a>.</p>
+</section>
+<section id="copy-and-run">
+<h2>Copy-and-Run<a class="headerlink" href="#copy-and-run" title="Link to this heading">#</a></h2>
+<p>The next two weeks are about Object-Oriented Programming (OOP): a programming paradigm where objects are instances of classes, and classes are templates for objects. When defining a class, the programmer can specify the properties of the objects, exactly as it suits the problem at hand. The true benefit of OOP is seen in larger programs.</p>
+<p>In the small code snippets that we use for Copy-and-Run exercises, it can be challenging to come up with examples where OOP is needed. It might seem exaggerated to use classes and objects for such simple problems. You should keep in mind that the goal of these exercises is to help you understand the basic concepts and Python syntax.</p>
+<section id="prep-10-1-built-in-classes">
+<h3>Prep 10.1: Built-in Classes<a class="headerlink" href="#prep-10-1-built-in-classes" title="Link to this heading">#</a></h3>
+<p>Everything you define in Python is an object of some class. When we used the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">type</span><span class="p">()</span></code></span> function earlier, we were interested in seeing which class the object belonged to. Run the code below, and confirm that all objects are of some class.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">n</span> <span class="o">=</span> <span class="mi">15</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">n</span><span class="p">))</span>
+
+<span class="n">s</span> <span class="o">=</span> <span class="s1">'Hello'</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">s</span><span class="p">))</span>
+
+<span class="n">d</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'a'</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">'b'</span><span class="p">:</span> <span class="mi">2</span><span class="p">}</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">d</span><span class="p">))</span>
+
+<span class="n">l</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">l</span><span class="p">))</span>
+</pre></div>
+</div>
+</section>
+<section id="prep-10-2-defining-classes">
+<h3>Prep 10.2: Defining Classes<a class="headerlink" href="#prep-10-2-defining-classes" title="Link to this heading">#</a></h3>
+<p>Now run this code and see what class the object <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_object</span></code></span> belongs to.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">MyClass</span><span class="p">:</span>
+    <span class="k">pass</span>
+
+<span class="n">my_object</span> <span class="o">=</span> <span class="n">MyClass</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_object</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_object</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>By writing the keyword <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">class</span></code></span> followed by the class name and an indented body, you have defined a new class.</p>
+<p>The class body cannot be empty. Since our class does not need any content yet, we used the keyword <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">pass</span></code></span>, which does nothing but serve as a placeholder. Try removing the line with <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">pass</span></code></span> and run the code. What error do you get? Now try replacing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">pass</span></code></span> with a comment. Does that work? Put <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">pass</span></code></span> back in the class body.</p>
+<p>The keyword <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">pass</span></code></span> is not specific to classes. It can be used wherever Python expects an indented block, for example in an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span></code></span> statement, a loop, or a function definition, when you want the block to do nothing.</p>
+<p>By writing the class name followed by parentheses, you have created an object of the class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">MyClass</span></code></span>. We also say that you have created <em>an instance</em> of the class.</p>
+<p>Answer the following questions: On which line (or lines) of the code above do you define a new class? On which line (or lines) do you create an object?</p>
+<p>When defining a new class, the programmer specifies how the objects of that class should be printed. In the code above, we did not specify this, so Python uses a default method that prints the class name and the memory address of the object. In the printed output, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">__main__</span></code></span> means that the class definition is in the file you are currently running.</p>
+<p>Now run this code. Look at the print statements in the code, and the order in which they are executed.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">MyClass</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">'When is this printed? What is self?'</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s1">'    This is before I create an object'</span><span class="p">)</span>
+<span class="n">my_object</span> <span class="o">=</span> <span class="n">MyClass</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'    This is after I create an object'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_object</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>When defining a new class, the programmer specifies how the objects of that class should be created. For this, the programmer defines a special method with the name <span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__init__</span></code></span>, also called the <em>constructor method</em>. In general, <em>a method</em> is similar to a function, but it is defined inside a class. The <span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__init__</span></code></span> method is executed when an object of the class is created.</p>
+<p>In the code above, notice that the constructor method does not use the parameter <span class=highlight><span></span><code class="docutils literal notranslate"><span class="bp">self</span></code></span>. Try removing it and see what happens. Put the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="bp">self</span></code></span> parameter back in the constructor method. What does <span class=highlight><span></span><code class="docutils literal notranslate"><span class="bp">self</span></code></span> represent? Try printing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="bp">self</span></code></span> within the constructor method. What gets printed? Try calling the first parameter something other than <span class=highlight><span></span><code class="docutils literal notranslate"><span class="bp">self</span></code></span>. What happens?</p>
+<p>As you can see, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="bp">self</span></code></span> refers to the object itself. In fact, the first parameter of any method always refers to the object itself!</p>
+</section>
+<section id="prep-10-3-class-attributes">
+<h3>Prep 10.3: Class Attributes<a class="headerlink" href="#prep-10-3-class-attributes" title="Link to this heading">#</a></h3>
+<p>Now run this code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Person</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">name</span>
+
+<span class="n">a</span> <span class="o">=</span> <span class="n">Person</span><span class="p">(</span><span class="s1">'Anja'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">a</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">name</span><span class="p">)</span>
+
+<span class="n">b</span> <span class="o">=</span> <span class="n">Person</span><span class="p">(</span><span class="s1">'Birgite'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">b</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">b</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">b</span><span class="o">.</span><span class="n">name</span><span class="p">)</span>
+
+</pre></div>
+</div>
+<p>The constructor method will usually take arguments, which are used to define the object. A value can be assigned to an attribute of the object by using the dot notation.</p>
+<p>In the code above, identify the line where the attributes are assigned. Also identify the line where the attributes are accessed.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>The attribute is assigned in the constructor, in the line <span class=highlight><span></span><code class="docutils literal notranslate"><span class="bp">self</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">name</span></code></span>. It is accessed in the lines <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">name</span><span class="p">)</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">print</span><span class="p">(</span><span class="n">b</span><span class="o">.</span><span class="n">name</span><span class="p">)</span></code></span>.</p>
+</div>
+<p>Now run this code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Person</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">first_name</span><span class="p">,</span> <span class="n">last_name</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">first_name</span> <span class="o">=</span> <span class="n">first_name</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">last_name</span> <span class="o">=</span> <span class="n">last_name</span>
+
+<span class="n">famous_person</span> <span class="o">=</span> <span class="n">Person</span><span class="p">(</span><span class="s1">'Julius'</span><span class="p">,</span> <span class="s1">'Caesar'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">famous_person</span><span class="o">.</span><span class="n">first_name</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">famous_person</span><span class="o">.</span><span class="n">last_name</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>As you can see, the constructor can take multiple arguments.</p>
+<p>Add the following line to the constructor method: <span class=highlight><span></span><code class="docutils literal notranslate"><span class="bp">self</span><span class="o">.</span><span class="n">initials</span> <span class="o">=</span> <span class="n">first_name</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">last_name</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span></code></span>. Try accessing and printing the attribute <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">initials</span></code></span> of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">famous_person</span></code></span>.</p>
+<p>Run the following code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Person</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">first_name</span><span class="p">,</span> <span class="n">last_name</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">first_name</span> <span class="o">=</span> <span class="n">first_name</span>
+        <span class="n">last_name</span> <span class="o">=</span> <span class="n">last_name</span>
+
+<span class="n">famous_person</span> <span class="o">=</span> <span class="n">Person</span><span class="p">(</span><span class="s1">'Julius'</span><span class="p">,</span> <span class="s1">'Caesar'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">famous_person</span><span class="o">.</span><span class="n">first_name</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">famous_person</span><span class="o">.</span><span class="n">last_name</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>If you don’t assign the attributes to the object, you won’t be able to access them! Therefore, remember to assign attributes that you want to access later.</p>
+</section>
+<section id="prep-10-4-more-on-class-attributes">
+<h3>Prep 10.4: More on Class Attributes<a class="headerlink" href="#prep-10-4-more-on-class-attributes" title="Link to this heading">#</a></h3>
+<p>Look at the class definition and the object creation in the code below. Try to predict the output of the code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Dog</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">age</span><span class="p">,</span> <span class="n">breed</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">name</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">age</span> <span class="o">=</span> <span class="n">age</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">breed</span> <span class="o">=</span> <span class="n">breed</span>
+
+<span class="n">my_dog</span> <span class="o">=</span> <span class="n">Dog</span><span class="p">(</span><span class="s1">'Fido'</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="s1">'Border Collie'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The age of my dog is'</span><span class="p">,</span> <span class="n">my_dog</span><span class="o">.</span><span class="n">age</span><span class="p">)</span>
+<span class="n">my_dog</span><span class="o">.</span><span class="n">age</span> <span class="o">=</span> <span class="n">my_dog</span><span class="o">.</span><span class="n">age</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"The age of my dog is now"</span><span class="p">,</span> <span class="n">my_dog</span><span class="o">.</span><span class="n">age</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Based on the output of the code, answer the question: Is it possible to modify the object attributes from the code outside the class definition?</p>
+<p>Now we want to answer the question: Is it possible to add class attributes to an object from the code outside the class definition? To determine this, add the line<br />
+<span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span><span class="o">.</span><span class="n">color</span> <span class="o">=</span> <span class="s2">"brown"</span></code></span> after the last line in the code, and then try to access and print the attribute <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">color</span></code></span> of the object <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span></code></span>.</p>
+</section>
+<section id="prep-10-5-class-methods">
+<h3>Prep 10.5: Class Methods<a class="headerlink" href="#prep-10-5-class-methods" title="Link to this heading">#</a></h3>
+<p>Look at the following code and run it.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Dog</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">age</span><span class="p">,</span> <span class="n">breed</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">name</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">age</span> <span class="o">=</span> <span class="n">age</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">breed</span> <span class="o">=</span> <span class="n">breed</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">make_one_year_older</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">age</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">age</span> <span class="o">+</span> <span class="mi">1</span>
+
+<span class="n">my_dog</span> <span class="o">=</span> <span class="n">Dog</span><span class="p">(</span><span class="s1">'Fido'</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="s1">'Border Collie'</span><span class="p">)</span>
+<span class="n">years_to_pass</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The age of my dog is'</span><span class="p">,</span> <span class="n">my_dog</span><span class="o">.</span><span class="n">age</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">year</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">years_to_pass</span><span class="p">):</span>
+    <span class="n">my_dog</span><span class="o">.</span><span class="n">make_one_year_older</span><span class="p">()</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"The age of my dog is now"</span><span class="p">,</span> <span class="n">my_dog</span><span class="o">.</span><span class="n">age</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>You can define methods in a class, similar to defining functions outside a class. The first parameter of a method is always <span class=highlight><span></span><code class="docutils literal notranslate"><span class="bp">self</span></code></span>, which is the object itself. To invoke (execute) a method, you use the dot notation, as in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span><span class="o">.</span><span class="n">make_one_year_older</span><span class="p">()</span></code></span>. The method operates on the object that is before the dot. This object is passed as the first argument to the method.</p>
+<p>Notice that we do not reassign the object <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span></code></span>, but instead use the method to modify the object. You have seen this behavior when working with lists and dictionaries. This type of operation is called an <em>in-place</em> operation.</p>
+<p>Run the following code to see some other examples of class methods.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Dog</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">age</span><span class="p">,</span> <span class="n">breed</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">name</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">age</span> <span class="o">=</span> <span class="n">age</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">breed</span> <span class="o">=</span> <span class="n">breed</span>
+    
+    <span class="k">def</span><span class="w"> </span><span class="nf">make_n_years_older</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">num_years</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">age</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">age</span> <span class="o">+</span> <span class="n">num_years</span>
+    
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_description</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="n">description</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2"> is a </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">age</span><span class="si">}</span><span class="s2">-year-old </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">breed</span><span class="si">}</span><span class="s2">."</span>
+        <span class="k">return</span> <span class="n">description</span>
+
+<span class="n">my_dog</span> <span class="o">=</span> <span class="n">Dog</span><span class="p">(</span><span class="s1">'Fido'</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="s1">'Border Collie'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_dog</span><span class="o">.</span><span class="n">get_description</span><span class="p">())</span>
+<span class="n">my_dog</span><span class="o">.</span><span class="n">make_n_years_older</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_dog</span><span class="o">.</span><span class="n">get_description</span><span class="p">())</span>
+</pre></div>
+</div>
+<p>For each of the methods from the class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">Dog</span></code></span>, answer the following questions: How many arguments (excluding <span class=highlight><span></span><code class="docutils literal notranslate"><span class="bp">self</span></code></span>) does the method take? What are the types of the arguments passed to the method? What is the data type of the return value of the method?</p>
+<p>Look at the slightly modified code below and try to predict the output. Run the code to check your answer.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Dog</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">age</span><span class="p">,</span> <span class="n">breed</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">name</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">age</span> <span class="o">=</span> <span class="n">age</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">breed</span> <span class="o">=</span> <span class="n">breed</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">description</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2"> is a </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">age</span><span class="si">}</span><span class="s2">-year-old </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">breed</span><span class="si">}</span><span class="s2">."</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">make_n_years_older</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">num_years</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">age</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">age</span> <span class="o">+</span> <span class="n">num_years</span>
+
+<span class="n">my_dog</span> <span class="o">=</span> <span class="n">Dog</span><span class="p">(</span><span class="s1">'Fido'</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="s1">'Border Collie'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_dog</span><span class="o">.</span><span class="n">description</span><span class="p">)</span>
+<span class="n">my_dog</span><span class="o">.</span><span class="n">make_n_years_older</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_dog</span><span class="o">.</span><span class="n">description</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Does the code work as intended? What is wrong with the code?</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>When is the attribute <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">description</span></code></span> assigned to the object? Does it ever change? Add a statement to print the dog’s age in the last line of the code. Does the age in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="bp">self</span><span class="o">.</span><span class="n">age</span></code></span> match the age in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="bp">self</span><span class="o">.</span><span class="n">description</span></code></span>?</p>
+</div>
+</section>
+<section id="prep-10-6-mutability">
+<span id="w10-prep-mutability"></span><h3>Prep 10.6: Mutability<a class="headerlink" href="#prep-10-6-mutability" title="Link to this heading">#</a></h3>
+<p>Recall that an object is mutable if you can modify it after it has been created. The simple data types in Python are not mutable: integers, floats, and strings.</p>
+<p>Let’s be reminded of this by running the following code. You should be able to predict the output before running the code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">add_one</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="n">x</span> <span class="o">=</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">1</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="n">add_one</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Now look at the following code. You should be able to predict the output before running the code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">MyInteger</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="n">value</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">add_one</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="n">x</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="n">x</span><span class="o">.</span><span class="n">value</span> <span class="o">+</span> <span class="mi">1</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">MyInteger</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
+<span class="n">add_one</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">x</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>As you can see, you can write a function which modifies the object. Notice that the function has no return statement (it returns <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">None</span></code></span> by default). When calling the function, no assignment is needed, as the object is modified in place.</p>
+<p>One consequence of mutability is that two variables can refer to the same object. Try to predict the behavior of the following code before running it.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Circle</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">center</span><span class="p">,</span> <span class="n">radius</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">center</span> <span class="o">=</span> <span class="n">center</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">radius</span> <span class="o">=</span> <span class="n">radius</span>
+
+<span class="n">first_circle</span> <span class="o">=</span> <span class="n">Circle</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="mi">5</span><span class="p">)</span>
+<span class="n">second_circle</span> <span class="o">=</span> <span class="n">first_circle</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">second_circle</span><span class="o">.</span><span class="n">radius</span><span class="p">)</span>
+
+<span class="n">first_circle</span><span class="o">.</span><span class="n">radius</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">second_circle</span><span class="o">.</span><span class="n">radius</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="prep-10-7-class-naming">
+<h3>Prep 10.7: Class Naming<a class="headerlink" href="#prep-10-7-class-naming" title="Link to this heading">#</a></h3>
+<p>You may have noticed that we name classes differently from functions and variables. For classes, we use the so-called CapWords (also known as CamelCase) convention. This means that each word in the name starts with a capital letter, and the words are joined without underscores. For class methods and attributes, we use the same naming conventions as for functions and variables. Look at the following examples and figure out which are named according to convention.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">officeChair</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">num_legs</span> <span class="o">=</span> <span class="mi">4</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">HasLostLeg</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">num_legs</span> <span class="o">&lt;</span> <span class="mi">4</span>
+</pre></div>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">EmperorPenguin</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">current_place_of_living</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">current_place_of_living</span> <span class="o">=</span> <span class="n">current_place_of_living</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">natural_place_of_living</span> <span class="o">=</span> <span class="s1">'Antarctica'</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">is_perhaps_in_zoo</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">current_place_of_living</span> <span class="o">!=</span> <span class="bp">self</span><span class="o">.</span><span class="n">natural_place_of_living</span>
+</pre></div>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Person</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">first_name</span><span class="p">,</span> <span class="n">last_name</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">first_name</span> <span class="o">=</span> <span class="n">first_name</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">last_name</span> <span class="o">=</span> <span class="n">last_name</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_full_name</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">first_name</span> <span class="o">+</span> <span class="s2">" "</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">last_name</span>
+</pre></div>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Shipping_Container</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">maximum_capacity</span><span class="p">,</span> <span class="n">current_capacity</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">MaximumCapacity</span> <span class="o">=</span> <span class="n">maximum_capacity</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">CurrentCapacity</span> <span class="o">=</span> <span class="n">current_capacity</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">is_full</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">CurrentCapacity</span> <span class="o">&gt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">MaximumCapacity</span>
+        
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<ol class="arabic simple">
+<li><p>Unconventional naming: the class name starts with a lowercase letter, and the method name doesn’t follow function naming convention.</p></li>
+<li><p>Conventional naming: class name follows CapWords convention, method and attribute names follow function and variable naming conventions.</p></li>
+<li><p>Conventional naming: class name follows CapWords convention, method and attribute names follow function and variable naming conventions.</p></li>
+<li><p>Unconventional naming: class name uses capital letters but words are separated by underscores, and attribute names follow CapWords convention rather than the variable naming convention.</p></li>
+</ol>
+</div>
+</section>
+<section id="prep-10-8-more-on-class-methods">
+<h3>Prep 10.8: More on Class Methods<a class="headerlink" href="#prep-10-8-more-on-class-methods" title="Link to this heading">#</a></h3>
+<p>Just like functions, class methods can take arguments of different types, and return values of different types. Run the following code to see some examples.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Dog</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">age</span><span class="p">,</span> <span class="n">breed</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">name</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">age</span> <span class="o">=</span> <span class="n">age</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">breed</span> <span class="o">=</span> <span class="n">breed</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">description</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"The dog is a </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">breed</span><span class="si">}</span><span class="s2">, its name is </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2"> and it is </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">age</span><span class="si">}</span><span class="s2"> years old"</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">is_same_breed</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">other</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">breed</span> <span class="o">==</span> <span class="n">other</span><span class="o">.</span><span class="n">breed</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_nameless_copy</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">Dog</span><span class="p">(</span><span class="s1">'no name'</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">age</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">breed</span><span class="p">)</span>
+
+<span class="n">my_dog</span> <span class="o">=</span> <span class="n">Dog</span><span class="p">(</span><span class="s1">'Fido'</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="s1">'Border Collie'</span><span class="p">)</span>
+<span class="n">your_dog</span> <span class="o">=</span> <span class="n">Dog</span><span class="p">(</span><span class="s1">'Spike'</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="s1">'Bulldog'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_dog</span><span class="o">.</span><span class="n">is_same_breed</span><span class="p">(</span><span class="n">your_dog</span><span class="p">))</span>
+
+<span class="n">another_dog</span> <span class="o">=</span> <span class="n">my_dog</span><span class="o">.</span><span class="n">get_nameless_copy</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_dog</span><span class="o">.</span><span class="n">is_same_breed</span><span class="p">(</span><span class="n">another_dog</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>As before, answer the following questions for each of the methods from the class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">Dog</span></code></span>. How many arguments (excluding <span class=highlight><span></span><code class="docutils literal notranslate"><span class="bp">self</span></code></span>) does the method take? What are the types of the arguments passed to the method? What is the data type of the return value of the method?</p>
+</section>
+</section>
+<section id="self-quiz">
+<h2>Self Quiz<a class="headerlink" href="#self-quiz" title="Link to this heading">#</a></h2>
+<div class="quiz"><section class="question" id="Question-10-1">
+<h3>Question 10.1<a class="headerlink" href="#Question-10-1" title="Link to this heading">#</a></h3>
+<p>What is the relationship between classes and objects in Python?</p>
+<label><input type="radio" name="q0" value="0">
+<b class='option'>a)</b><p>Objects and classes are the same, and may be used interchangeably.</p>
+</label><label><input type="radio" name="q0" value="1">
+<b class='option'>b)</b><p>A class is a specific instance of an object.</p>
+</label><label><input type="radio" name="q0" value="2">
+<b class='option'>c)</b><p>An object is a specific instance of a class.</p>
+</label><label><input type="radio" name="q0" value="3">
+<b class='option'>d)</b><p>Objects and classes are two unrelated data types in Python.</p>
+</label><div class="feedback" id="feedback-q0"></div></section>
+<section class="question" id="Question-10-2">
+<h3>Question 10.2<a class="headerlink" href="#Question-10-2" title="Link to this heading">#</a></h3>
+<p>Which keyword is used to define a class in Python?</p>
+<label><input type="radio" name="q1" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">def</span></code></span></p>
+</label><label><input type="radio" name="q1" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__init__</span></code></span></p>
+</label><label><input type="radio" name="q1" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">pass</span></code></span></p>
+</label><label><input type="radio" name="q1" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">class</span></code></span></p>
+</label><label><input type="radio" name="q1" value="4">
+<b class='option'>e)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">type</span></code></span></p>
+</label><div class="feedback" id="feedback-q1"></div></section>
+<section class="question" id="Question-10-3">
+<h3>Question 10.3<a class="headerlink" href="#Question-10-3" title="Link to this heading">#</a></h3>
+<p>How could you create an object of a class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">Student</span></code></span>?</p>
+<label><input type="radio" name="q2" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">student</span> <span class="o">=</span> <span class="n">init</span> <span class="n">Student</span><span class="p">()</span></code></span></p>
+</label><label><input type="radio" name="q2" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">student</span> <span class="o">=</span> <span class="n">Student</span><span class="o">.</span><span class="n">init</span><span class="p">()</span></code></span></p>
+</label><label><input type="radio" name="q2" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">student</span> <span class="o">=</span> <span class="n">Student</span><span class="p">()</span></code></span></p>
+</label><label><input type="radio" name="q2" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">student</span> <span class="o">=</span> <span class="n">Student</span></code></span></p>
+</label><label><input type="radio" name="q2" value="4">
+<b class='option'>e)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">student</span> <span class="o">=</span> <span class="n">new</span> <span class="n">Student</span><span class="p">()</span></code></span></p>
+</label><div class="feedback" id="feedback-q2"></div></section>
+<section class="question" id="Question-10-4">
+<h3>Question 10.4<a class="headerlink" href="#Question-10-4" title="Link to this heading">#</a></h3>
+<p>When is the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__init__</span></code></span> method executed?</p>
+<label><input type="radio" name="q3" value="0">
+<b class='option'>a)</b><p>When the object is created.</p>
+</label><label><input type="radio" name="q3" value="1">
+<b class='option'>b)</b><p>When the object is printed.</p>
+</label><label><input type="radio" name="q3" value="2">
+<b class='option'>c)</b><p>When the object is modified.</p>
+</label><label><input type="radio" name="q3" value="3">
+<b class='option'>d)</b><p>When the object is copied.</p>
+</label><label><input type="radio" name="q3" value="4">
+<b class='option'>e)</b><p>When the object is deleted.</p>
+</label><div class="feedback" id="feedback-q3"></div></section>
+<section class="question" id="Question-10-5">
+<h3>Question 10.5<a class="headerlink" href="#Question-10-5" title="Link to this heading">#</a></h3>
+<p>What may get printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">MyClass</span><span class="p">:</span>
+    <span class="k">pass</span>
+<span class="n">my_object</span> <span class="o">=</span> <span class="n">MyClass</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_object</span><span class="p">))</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q4" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">MyClass</span></code></p>
+</label><label><input type="radio" name="q4" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">my_object</span></code></p>
+</label><label><input type="radio" name="q4" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">&lt;class</span> <span class="pre">'__main__.MyClass'&gt;</span></code></p>
+</label><label><input type="radio" name="q4" value="3">
+<b class='option'>d)</b><p><code class="docutils literal notranslate"><span class="pre">&lt;__main__.MyClass</span> <span class="pre">object</span> <span class="pre">at</span> <span class="pre">0x11191a350&gt;</span></code></p>
+</label><label><input type="radio" name="q4" value="4">
+<b class='option'>e)</b><p><code class="docutils literal notranslate"><span class="pre">&lt;user</span> <span class="pre">defined</span> <span class="pre">class&gt;</span></code></p>
+</label><label><input type="radio" name="q4" value="5">
+<b class='option'>f)</b><p><code class="docutils literal notranslate"><span class="pre">&lt;user</span> <span class="pre">defined</span> <span class="pre">object&gt;</span></code></p>
+</label><div class="feedback" id="feedback-q4"></div></section>
+<section class="question" id="Question-10-6">
+<h3>Question 10.6<a class="headerlink" href="#Question-10-6" title="Link to this heading">#</a></h3>
+<p>What may get printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">MyClass</span><span class="p">:</span>
+    <span class="k">pass</span>
+<span class="n">my_object</span> <span class="o">=</span> <span class="n">MyClass</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_object</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q5" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">MyClass</span></code></p>
+</label><label><input type="radio" name="q5" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">my_object</span></code></p>
+</label><label><input type="radio" name="q5" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">&lt;class</span> <span class="pre">'__main__.MyClass'&gt;</span></code></p>
+</label><label><input type="radio" name="q5" value="3">
+<b class='option'>d)</b><p><code class="docutils literal notranslate"><span class="pre">&lt;__main__.MyClass</span> <span class="pre">object</span> <span class="pre">at</span> <span class="pre">0x11191a350&gt;</span></code></p>
+</label><label><input type="radio" name="q5" value="4">
+<b class='option'>e)</b><p><code class="docutils literal notranslate"><span class="pre">&lt;user</span> <span class="pre">defined</span> <span class="pre">class&gt;</span></code></p>
+</label><label><input type="radio" name="q5" value="5">
+<b class='option'>f)</b><p><code class="docutils literal notranslate"><span class="pre">&lt;user</span> <span class="pre">defined</span> <span class="pre">object&gt;</span></code></p>
+</label><div class="feedback" id="feedback-q5"></div></section>
+<section class="question" id="Question-10-7">
+<h3>Question 10.7<a class="headerlink" href="#Question-10-7" title="Link to this heading">#</a></h3>
+<p>In which order are the letters A, B, and C printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">MyClass</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">'A'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'B'</span><span class="p">)</span>
+<span class="n">my_object</span> <span class="o">=</span> <span class="n">MyClass</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'C'</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q6" value="0">
+<b class='option'>a)</b><p>A, B, C</p>
+</label><label><input type="radio" name="q6" value="1">
+<b class='option'>b)</b><p>B, C, A</p>
+</label><label><input type="radio" name="q6" value="2">
+<b class='option'>c)</b><p>B, A, C</p>
+</label><label><input type="radio" name="q6" value="3">
+<b class='option'>d)</b><p>A, C, B</p>
+</label><div class="feedback" id="feedback-q6"></div></section>
+<section class="question" id="Question-10-8">
+<h3>Question 10.8<a class="headerlink" href="#Question-10-8" title="Link to this heading">#</a></h3>
+<p>How do you access the attribute <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">age</span></code></span> of an object <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span></code></span>?</p>
+<label><input type="radio" name="q7" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span><span class="o">.</span><span class="n">age</span><span class="p">()</span></code></span></p>
+</label><label><input type="radio" name="q7" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span><span class="o">.</span><span class="n">age</span></code></span></p>
+</label><label><input type="radio" name="q7" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span><span class="p">[</span><span class="n">age</span><span class="p">]</span></code></span></p>
+</label><label><input type="radio" name="q7" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span><span class="p">[</span><span class="s1">'age'</span><span class="p">]</span></code></span></p>
+</label><div class="feedback" id="feedback-q7"></div></section>
+<section class="question" id="Question-10-9">
+<h3>Question 10.9<a class="headerlink" href="#Question-10-9" title="Link to this heading">#</a></h3>
+<p>Given the following code, how can you change the attribute <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">name</span></code></span> of the object <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span></code></span> to <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Snap'</span></code></span>?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Dog</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">name</span>
+<span class="n">my_dog</span> <span class="o">=</span> <span class="n">Dog</span><span class="p">(</span><span class="s1">'Kvik'</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q8" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span><span class="p">[</span><span class="s1">'name'</span><span class="p">]</span> <span class="o">=</span> <span class="s1">'Snap'</span></code></span></p>
+</label><label><input type="radio" name="q8" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span><span class="o">.</span><span class="n">name</span><span class="p">(</span><span class="s1">'Snap'</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q8" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span><span class="o">.</span><span class="n">Dog</span><span class="p">(</span><span class="s1">'Snap'</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q8" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="s1">'Snap'</span></code></span></p>
+</label><label><input type="radio" name="q8" value="4">
+<b class='option'>e)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_dog</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">Dog</span><span class="p">(</span><span class="s1">'Snap'</span><span class="p">)</span></code></span></p>
+</label><div class="feedback" id="feedback-q8"></div></section>
+<section class="question" id="Question-10-10">
+<h3>Question 10.10<a class="headerlink" href="#Question-10-10" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Box</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">height</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="n">height</span>
+<span class="n">my_box</span> <span class="o">=</span> <span class="n">Box</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<span class="n">my_box</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="mi">20</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_box</span><span class="o">.</span><span class="n">height</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q9" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">10</span></code></p>
+</label><label><input type="radio" name="q9" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">20</span></code></p>
+</label><label><input type="radio" name="q9" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">5</span></code></p>
+</label><label><input type="radio" name="q9" value="3">
+<b class='option'>d)</b><p>Nothing is printed because an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">AttributeError</span></code></span> occurs.</p>
+</label><div class="feedback" id="feedback-q9"></div></section>
+<section class="question" id="Question-10-11">
+<h3>Question 10.11<a class="headerlink" href="#Question-10-11" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Box</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">height</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="n">height</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">half_height</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">//</span> <span class="mi">2</span>
+<span class="n">my_box</span> <span class="o">=</span> <span class="n">Box</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<span class="n">my_box</span> <span class="o">=</span> <span class="n">my_box</span><span class="o">.</span><span class="n">half_height</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_box</span><span class="o">.</span><span class="n">height</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q10" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">10</span></code></p>
+</label><label><input type="radio" name="q10" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">20</span></code></p>
+</label><label><input type="radio" name="q10" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">5</span></code></p>
+</label><label><input type="radio" name="q10" value="3">
+<b class='option'>d)</b><p>Nothing is printed because an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">AttributeError</span></code></span> occurs.</p>
+</label><div class="feedback" id="feedback-q10"></div></section>
+<section class="question" id="Question-10-12">
+<h3>Question 10.12<a class="headerlink" href="#Question-10-12" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Box</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">height</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="n">height</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">half_height</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">//</span> <span class="mi">2</span>
+<span class="n">my_box</span> <span class="o">=</span> <span class="n">Box</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<span class="n">my_box</span><span class="o">.</span><span class="n">half_height</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_box</span><span class="o">.</span><span class="n">height</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q11" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">10</span></code></p>
+</label><label><input type="radio" name="q11" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">20</span></code></p>
+</label><label><input type="radio" name="q11" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">5</span></code></p>
+</label><label><input type="radio" name="q11" value="3">
+<b class='option'>d)</b><p>Nothing is printed because an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">AttributeError</span></code></span> occurs.</p>
+</label><div class="feedback" id="feedback-q11"></div></section>
+<section class="question" id="Question-10-13">
+<h3>Question 10.13<a class="headerlink" href="#Question-10-13" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Paper</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="nb">format</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">format</span> <span class="o">=</span> <span class="nb">format</span>
+<span class="n">my_paper</span> <span class="o">=</span> <span class="n">Paper</span><span class="p">(</span><span class="s1">'A3'</span><span class="p">)</span>
+<span class="n">your_paper</span> <span class="o">=</span> <span class="n">Paper</span><span class="p">(</span><span class="s1">'A5'</span><span class="p">)</span>
+<span class="n">my_paper</span><span class="o">.</span><span class="n">format</span> <span class="o">=</span> <span class="s1">'A4'</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">your_paper</span><span class="o">.</span><span class="n">format</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q12" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">A3</span></code></p>
+</label><label><input type="radio" name="q12" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">A4</span></code></p>
+</label><label><input type="radio" name="q12" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">A5</span></code></p>
+</label><label><input type="radio" name="q12" value="3">
+<b class='option'>d)</b><p>Nothing is printed because an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">AttributeError</span></code></span> occurs.</p>
+</label><div class="feedback" id="feedback-q12"></div></section>
+<section class="question" id="Question-10-14">
+<h3>Question 10.14<a class="headerlink" href="#Question-10-14" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Paper</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="nb">format</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">format</span> <span class="o">=</span> <span class="nb">format</span>
+<span class="n">my_paper</span> <span class="o">=</span> <span class="n">Paper</span><span class="p">(</span><span class="s1">'A3'</span><span class="p">)</span>
+<span class="n">your_paper</span> <span class="o">=</span> <span class="n">my_paper</span>
+<span class="n">your_paper</span><span class="o">.</span><span class="n">format</span> <span class="o">=</span> <span class="s1">'A4'</span>
+<span class="n">my_paper</span><span class="o">.</span><span class="n">format</span> <span class="o">=</span> <span class="s1">'A5'</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">your_paper</span><span class="o">.</span><span class="n">format</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q13" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">A3</span></code></p>
+</label><label><input type="radio" name="q13" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">A4</span></code></p>
+</label><label><input type="radio" name="q13" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">A5</span></code></p>
+</label><label><input type="radio" name="q13" value="3">
+<b class='option'>d)</b><p>Nothing is printed because an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">AttributeError</span></code></span> occurs.</p>
+</label><div class="feedback" id="feedback-q13"></div></section>
+<section class="question" id="Question-10-15">
+<h3>Question 10.15<a class="headerlink" href="#Question-10-15" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Box</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">height</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="n">height</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">increment_height</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">+</span> <span class="n">value</span>
+<span class="n">my_box</span> <span class="o">=</span> <span class="n">Box</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_box</span><span class="o">.</span><span class="n">increment_height</span><span class="p">(</span><span class="mi">8</span><span class="p">))</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q14" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">10</span></code></p>
+</label><label><input type="radio" name="q14" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">8</span></code></p>
+</label><label><input type="radio" name="q14" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">18</span></code></p>
+</label><label><input type="radio" name="q14" value="3">
+<b class='option'>d)</b><p><code class="docutils literal notranslate"><span class="pre">None</span></code></p>
+</label><label><input type="radio" name="q14" value="4">
+<b class='option'>e)</b><p>Nothing is printed because an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">AttributeError</span></code></span> occurs.</p>
+</label><div class="feedback" id="feedback-q14"></div></section>
+<section class="question" id="Question-10-16">
+<h3>Question 10.16<a class="headerlink" href="#Question-10-16" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Box</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">height</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="n">height</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">increment_height</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">+</span> <span class="n">value</span>
+<span class="n">my_box</span> <span class="o">=</span> <span class="n">Box</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<span class="n">my_box</span><span class="o">.</span><span class="n">increment_height</span><span class="p">(</span><span class="mi">8</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_box</span><span class="o">.</span><span class="n">height</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q15" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">10</span></code></p>
+</label><label><input type="radio" name="q15" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">8</span></code></p>
+</label><label><input type="radio" name="q15" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">18</span></code></p>
+</label><label><input type="radio" name="q15" value="3">
+<b class='option'>d)</b><p><code class="docutils literal notranslate"><span class="pre">None</span></code></p>
+</label><label><input type="radio" name="q15" value="4">
+<b class='option'>e)</b><p>Nothing is printed because an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">AttributeError</span></code></span> occurs.</p>
+</label><div class="feedback" id="feedback-q15"></div></section>
+<section class="question" id="Question-10-17">
+<h3>Question 10.17<a class="headerlink" href="#Question-10-17" title="Link to this heading">#</a></h3>
+<p>What is the type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">nc</span></code></span> in the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Course</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">number</span><span class="p">,</span> <span class="n">year</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">number</span> <span class="o">=</span> <span class="n">number</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">year</span> <span class="o">=</span> <span class="n">year</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">clone</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">year</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">Course</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">number</span><span class="p">,</span> <span class="n">year</span><span class="p">)</span>
+<span class="n">my_course</span> <span class="o">=</span> <span class="n">Course</span><span class="p">(</span><span class="s1">'02002'</span><span class="p">,</span> <span class="mi">2024</span><span class="p">)</span>
+<span class="n">nc</span> <span class="o">=</span> <span class="n">my_course</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span><span class="mi">2025</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q16" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</label><label><input type="radio" name="q16" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</label><label><input type="radio" name="q16" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">bool</span></code></span></p>
+</label><label><input type="radio" name="q16" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">Course</span></code></span></p>
+</label><label><input type="radio" name="q16" value="4">
+<b class='option'>e)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">None</span></code></span></p>
+</label><div class="feedback" id="feedback-q16"></div></section>
+<section class="question" id="Question-10-18">
+<h3>Question 10.18<a class="headerlink" href="#Question-10-18" title="Link to this heading">#</a></h3>
+<p>What is the type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">x</span></code></span> in the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Course</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">number</span><span class="p">,</span> <span class="n">year</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">number</span> <span class="o">=</span> <span class="n">number</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">year</span> <span class="o">=</span> <span class="n">year</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">is_clone</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">other</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">number</span> <span class="o">==</span> <span class="n">other</span><span class="o">.</span><span class="n">number</span>
+<span class="n">this_course</span> <span class="o">=</span> <span class="n">Course</span><span class="p">(</span><span class="s1">'02002'</span><span class="p">,</span> <span class="mi">2024</span><span class="p">)</span>
+<span class="n">next_course</span> <span class="o">=</span> <span class="n">Course</span><span class="p">(</span><span class="s1">'02002'</span><span class="p">,</span> <span class="mi">2025</span><span class="p">)</span>
+<span class="n">x</span> <span class="o">=</span> <span class="n">this_course</span><span class="o">.</span><span class="n">is_clone</span><span class="p">(</span><span class="n">next_course</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q17" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</label><label><input type="radio" name="q17" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</label><label><input type="radio" name="q17" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">bool</span></code></span></p>
+</label><label><input type="radio" name="q17" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">Course</span></code></span></p>
+</label><label><input type="radio" name="q17" value="4">
+<b class='option'>e)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">None</span></code></span></p>
+</label><div class="feedback" id="feedback-q17"></div></section>
+<section class="question" id="Question-10-19">
+<h3>Question 10.19<a class="headerlink" href="#Question-10-19" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Course</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">number</span><span class="p">,</span> <span class="n">semester</span><span class="p">,</span> <span class="n">year</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">description</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">number</span><span class="si">}</span><span class="s1"> </span><span class="si">{</span><span class="n">semester</span><span class="si">}</span><span class="s1"> </span><span class="si">{</span><span class="n">year</span><span class="si">}</span><span class="s1">'</span>
+<span class="n">this_course</span> <span class="o">=</span> <span class="n">Course</span><span class="p">(</span><span class="s1">'02002'</span><span class="p">,</span> <span class="s1">'Fall'</span><span class="p">,</span> <span class="mi">2024</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">this_course</span><span class="o">.</span><span class="n">description</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q18" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">Course('02002',</span> <span class="pre">'Fall',</span> <span class="pre">2024)</span></code></p>
+</label><label><input type="radio" name="q18" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">02002,</span> <span class="pre">Fall,</span> <span class="pre">2024</span></code></p>
+</label><label><input type="radio" name="q18" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">02002</span> <span class="pre">Fall</span> <span class="pre">2024</span></code></p>
+</label><label><input type="radio" name="q18" value="3">
+<b class='option'>d)</b><p><code class="docutils literal notranslate"><span class="pre">02002Fall2024</span></code></p>
+</label><label><input type="radio" name="q18" value="4">
+<b class='option'>e)</b><p>Nothing is printed because an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">AttributeError</span></code></span> occurs.</p>
+</label><div class="feedback" id="feedback-q18"></div></section>
+<section class="question" id="Question-10-20">
+<h3>Question 10.20<a class="headerlink" href="#Question-10-20" title="Link to this heading">#</a></h3>
+<p>You want to create a class to represent a shopping list. Which class name would be the most appropriate?</p>
+<label><input type="radio" name="q19" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">shopping_list</span></code></span></p>
+</label><label><input type="radio" name="q19" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">shoppingList</span></code></span></p>
+</label><label><input type="radio" name="q19" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ShoppingList</span></code></span></p>
+</label><label><input type="radio" name="q19" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">Shopping_List</span></code></span></p>
+</label><label><input type="radio" name="q19" value="4">
+<b class='option'>e)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">shoppinglist</span></code></span></p>
+</label><div class="feedback" id="feedback-q19"></div></section>
+
+        <button class="check-quiz-button" onclick="checkQuiz(this, [2, 2, 4, 16, 8, 4, 2, 4, 2, 4, 1, 2, 2, 2, 2, 4, 2, 4, 4, 4])">Check answers</button> 
+        <button onclick="resetQuiz(this)">Reset</button>
+        <div class="feedback" id="quiz-feedback"></div>
+        </div>    
+        </section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../_scratch/w10.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 10: Classes I</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week10_inclass.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 10: In-Class</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reading-material">Reading Material</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#copy-and-run">Copy-and-Run</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-1-built-in-classes">Prep 10.1: Built-in Classes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-2-defining-classes">Prep 10.2: Defining Classes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-3-class-attributes">Prep 10.3: Class Attributes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-4-more-on-class-attributes">Prep 10.4: More on Class Attributes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-5-class-methods">Prep 10.5: Class Methods</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-6-mutability">Prep 10.6: Mutability</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-7-class-naming">Prep 10.7: Class Naming</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-10-8-more-on-class-methods">Prep 10.8: More on Class Methods</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#self-quiz">Self Quiz</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-1">Question 10.1</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-2">Question 10.2</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-3">Question 10.3</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-4">Question 10.4</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-5">Question 10.5</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-6">Question 10.6</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-7">Question 10.7</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-8">Question 10.8</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-9">Question 10.9</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-10">Question 10.10</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-11">Question 10.11</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-12">Question 10.12</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-13">Question 10.13</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-14">Question 10.14</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-15">Question 10.15</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-16">Question 10.16</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-17">Question 10.17</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-18">Question 10.18</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-19">Question 10.19</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-10-20">Question 10.20</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

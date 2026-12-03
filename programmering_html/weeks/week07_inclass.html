@@ -1,0 +1,1157 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 7: In-Class &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week07_inclass';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 7: Closure" href="week07_closure.html" />
+    <link rel="prev" title="Week 7: Preparation" href="week07_prep.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 7: In-Class</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-7-1-most-vowels">Demo 7.1: Most Vowels</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-7-2-standardize-address">Demo 7.2: Standardize Address</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-7-3-framed-sign">Code 7.3: Framed Sign</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-7-4-framed-sign-function">Code 7.4: Framed Sign Function</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-7-5-count-vowels">Code 7.5: Count Vowels</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-7-6-count-vowels-function">Code 7.6: Count Vowels Function</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-7-7-format-dates">Code 7.7: Format Dates</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-7-8-format-dates-function">Code 7.8: Format Dates Function</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-7-9-dna-complement">Problem 7.9: DNA Complement</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-7-10-change-case">Problem 7.10: Change Case</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-7-11-generalized-palindrome">Problem 7.11: Generalized Palindrome</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-7-12-punctuation-check">Problem 7.12: Punctuation Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-7-13-code-shift">Problem 7.13: Code Shift</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 7: Strings" src="../_images/w07.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-7-in-class">
+<h1>Week 7: In-Class<a class="headerlink" href="#week-7-in-class" title="Link to this heading">#</a></h1>
+<section id="demo">
+<h2>Demo<a class="headerlink" href="#demo" title="Link to this heading">#</a></h2>
+<section id="demo-7-1-most-vowels">
+<h3>Demo 7.1: Most Vowels<a class="headerlink" href="#demo-7-1-most-vowels" title="Link to this heading">#</a></h3>
+<p>Each word in a sentence might contain several vowels. We would like to find the word with the highest vowel count in a sentence.</p>
+<p>Here, vowels are <code class="docutils literal notranslate"><span class="pre">aeiou</span></code> in either upper or lower case. If multiple words have the same highest number of vowels, we are interested in the first one. You can assume that at least one word contains a vowel.</p>
+<div class="task admonition">
+<p class="admonition-title">Pen &amp; Paper</p>
+<p>Come up with two sentences to test a function solving this problem. The sentences should cover different cases. For each sentence, write down which word should be returned, and which case the sentence covers.</p>
+<p>If you do not have a pen or paper at hand, you can type your answers here:</p>
+<table>
+    <thead><tr><th>Sentence</th><th>Returned word</th><th>Case covered</th></tr></thead>
+    <tbody>
+        <tr>
+            <td><input type="text" placeholder="..." style="width: 300px;"></td>
+            <td><input type="text" placeholder="..." style="width: 120px;"></td>
+            <td><input type="text" placeholder="..." style="width: 200px;"></td>
+        </tr>
+        <tr>
+            <td><input type="text" placeholder="..." style="width: 300px;"></td>
+            <td><input type="text" placeholder="..." style="width: 120px;"></td>
+            <td><input type="text" placeholder="..." style="width: 200px;"></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div class=" demo  dropdown admonition">
+<p class="admonition-title"> Demo</p>
+<p>Implement a function which, as input, takes a string with words separated by space. The function should return the word that has the highest number of vowels. Return the word with the same capitalization as in the sentence, and if the word is followed by punctuation, return the word together with the punctuation.</p>
+<p>The expected behavior of the function is shown below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> most_vowels("Programming requires patience and dedication.")
+'dedication.'
+</span></pre></div></div></div>
+</div>
+<p>The filename and requirements are in the box below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">most_vowels.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">most_vowels</span><span class="n">(sentence)</span></code></span></p>
+<p>Returns the word with the highest number of vowels in a sentence.
+If multiple words have the same highest number of vowels, returns the first one.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">sentence</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>A string containing words separated by spaces.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The word with the highest number of vowels.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>Use the following script to check your function <a class="reference download internal" download="" href="../_downloads/99561beb49a80cd4ed343f4feefc096d/test_most_vowels.py"><code class="xref download docutils literal notranslate"><span class="pre">test_most_vowels.py</span></code></a>.</p>
+</div>
+</section>
+<section id="demo-7-2-standardize-address">
+<h3>Demo 7.2: Standardize Address<a class="headerlink" href="#demo-7-2-standardize-address" title="Link to this heading">#</a></h3>
+<p>We need to combine addresses from multiple sources, which write the postal code and city name in different ways. The differences are:</p>
+<ul class="simple">
+<li><p>Some write the postal code first (e.g. <code class="docutils literal notranslate"><span class="pre">2840</span> <span class="pre">Holte</span></code>), while others write the city first (e.g. <code class="docutils literal notranslate"><span class="pre">Holte</span> <span class="pre">2840</span></code>).</p></li>
+<li><p>Some use spaces to separate the words (as above), while others use underscores (e.g. <code class="docutils literal notranslate"><span class="pre">2840_Holte</span></code>).</p></li>
+</ul>
+<p>We want to standardize the addresses such that the postal code always comes first, and a space is always used for separating the parts of the address. The city name may consist of multiple words, but you may assume that it only consists of letters and word separators (space or underscore). The postal code can have any length, but it consists only of digits.</p>
+<div class="task admonition">
+<p class="admonition-title">Pen &amp; Paper</p>
+<p>Come up with four addresses to test a function solving this problem. The addresses should together cover different cases. For each address, write down which case it covers.</p>
+<p>If you do not have a pen or paper at hand, you can type your answers here:</p>
+<table>
+    <thead><tr><th>Address</th><th>Case covered</th></tr></thead>
+    <tbody>
+        <tr>
+            <td><input type="text" placeholder="..." style="width: 250px;"></td>
+            <td><input type="text" placeholder="..." style="width: 200px;"></td>
+        </tr>
+        <tr>
+            <td><input type="text" placeholder="..." style="width: 250px;"></td>
+            <td><input type="text" placeholder="..." style="width: 200px;"></td>
+        </tr>
+        <tr>
+            <td><input type="text" placeholder="..." style="width: 250px;"></td>
+            <td><input type="text" placeholder="..." style="width: 200px;"></td>
+        </tr>
+        <tr>
+            <td><input type="text" placeholder="..." style="width: 250px;"></td>
+            <td><input type="text" placeholder="..." style="width: 200px;"></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div class=" demo  dropdown admonition">
+<p class="admonition-title"> Demo</p>
+<p>Implement a function which, as input, takes a string with an address in one of the formats described above. The function should return the standardized address.</p>
+<p>The expected behavior of the function is shown below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> standardize_address("Kongens_Lyngby_2800")
+'2800 Kongens Lyngby'
+</span></pre></div></div></div>
+</div>
+<p>The filename and requirements are in the box below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">standardize_address.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">standardize_address</span><span class="n">(address)</span></code></span></p>
+<p>Returns the address with the postal code first and parts separated by spaces.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">address</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>An address with a postal code and a city name, in either order, separated by spaces or underscores.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The standardized address.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>Use the following script to check your function <a class="reference download internal" download="" href="../_downloads/8dc6261efdf026d5012836f107900fb3/test_standardize_address.py"><code class="xref download docutils literal notranslate"><span class="pre">test_standardize_address.py</span></code></a>.</p>
+</div>
+</section>
+</section>
+<section id="coding-practice">
+<h2>Coding Practice<a class="headerlink" href="#coding-practice" title="Link to this heading">#</a></h2>
+<section id="code-7-3-framed-sign">
+<h3>Code 7.3: Framed Sign<a class="headerlink" href="#code-7-3-framed-sign" title="Link to this heading">#</a></h3>
+<p>Define a variable and assign it a string value which is not longer than a line, for example <code class="docutils literal notranslate"><span class="pre">This</span> <span class="pre">is</span> <span class="pre">my</span> <span class="pre">important</span> <span class="pre">message!</span></code>. Write Python code to print the message between two border lines as shown below. Your code should work for any string value assigned to the variable.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>-----------------------------
+This is my important message!
+-----------------------------
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>You should use the <code class="docutils literal notranslate"><span class="pre">len()</span></code> function to determine the length of the message and then print the horizontal borders by repeating the character <code class="docutils literal notranslate"><span class="pre">-</span></code>.</p>
+</div>
+<p>Modify your code such that it also prints the vertical bars on the left and right side of the message as shown below.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>---------------------------------
+| This is my important message! |
+---------------------------------
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>You can first make the middle line of text, and then proceed as you did before to print the horizontal borders.</p>
+</div>
+<p>Make another modification to your code where you define a variable to store a character, for example <code class="docutils literal notranslate"><span class="pre">*</span></code>. This character will be used for the horizontal borders, such that the code now prints the message below.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>*********************************
+| This is my important message! |
+*********************************
+</pre></div>
+</div>
+</section>
+<section id="code-7-4-framed-sign-function">
+<h3>Code 7.4: Framed Sign Function<a class="headerlink" href="#code-7-4-framed-sign-function" title="Link to this heading">#</a></h3>
+<p>Based on the previous code, write a function <code class="docutils literal notranslate"><span class="pre">print_framed_sign(message,</span> <span class="pre">border_char)</span></code> that takes two arguments, a message and a character to be used for the border. The function should print the message between two border lines as shown below. Your function should work for any string value assigned to the variable.</p>
+<p>Test your function with several different messages.</p>
+<p>Add yet another argument to the function, <code class="docutils literal notranslate"><span class="pre">is_important</span></code>, which is a boolean value. If <code class="docutils literal notranslate"><span class="pre">is_important</span></code> is <code class="docutils literal notranslate"><span class="pre">True</span></code>, the function should print the message in uppercase letters. If <code class="docutils literal notranslate"><span class="pre">is_important</span></code> is <code class="docutils literal notranslate"><span class="pre">False</span></code>, the function should print the message as it is.</p>
+<p>Now, your function should work as shown below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> print_framed_sign("Harry, did you put your name in the goblet of fire?", "~", True)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+| HARRY, DID YOU PUT YOUR NAME IN THE GOBLET OF FIRE? |
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+</span></pre></div></div></div>
+</div>
+<p>Lastly, apart from having a function which prints the framed message, we also want to have a function which returns a string instead of printing it. Make another function <code class="docutils literal notranslate"><span class="pre">framed_sign(message,</span> <span class="pre">border_char,</span> <span class="pre">is_important)</span></code> which returns the framed message instead of printing it. Start by copying the code from the previous function and modify it to return the framed message instead of printing it. The returned string value should contain the framed message in three lines of text.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Instead of printing the lines, make a variable which contains the lines separated by a newline character <code class="docutils literal notranslate"><span class="pre">\n</span></code>. Then return this variable.</p>
+</div>
+<p>Test your function with several different messages. Make sure that the <code class="docutils literal notranslate"><span class="pre">framed_sign()</span></code> function does not print anything when called.
+It should work as shown below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> sign = framed_sign("Harry, did you put your name in the goblet of fire?", "X", True)
+>>> print(sign)
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+| HARRY, DID YOU PUT YOUR NAME IN THE GOBLET OF FIRE? |
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+</span></pre></div></div></div>
+</div>
+</section>
+<section id="code-7-5-count-vowels">
+<h3>Code 7.5: Count Vowels<a class="headerlink" href="#code-7-5-count-vowels" title="Link to this heading">#</a></h3>
+<p>Define a variable and assign it a string value, for example <code class="docutils literal notranslate"><span class="pre">Hello,</span> <span class="pre">what</span> <span class="pre">a</span> <span class="pre">beautiful</span> <span class="pre">day!</span></code>. Write Python code to traverse the string, and print every character in the string.</p>
+<p>Now change your code so that it for every character prints whether this character is a vowel or not. We consider the vowels to be <code class="docutils literal notranslate"><span class="pre">a</span></code>, <code class="docutils literal notranslate"><span class="pre">e</span></code>, <code class="docutils literal notranslate"><span class="pre">i</span></code>, <code class="docutils literal notranslate"><span class="pre">o</span></code>, and <code class="docutils literal notranslate"><span class="pre">u</span></code>.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>You can make a string containing all the vowels, and then check if each character in the string is in the vowels string. To handle both uppercase and lowercase letters, you can convert the character to lowercase before checking.</p>
+</div>
+<p>Modify your code such that it also counts the number of vowels in the string and prints the total number of vowels at the end.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Before starting to traverse the string, you should define a variable with the value 0 to store the count of vowels. Then, for every character which is a vowel, you should increment this variable by one.</p>
+</div>
+</section>
+<section id="code-7-6-count-vowels-function">
+<h3>Code 7.6: Count Vowels Function<a class="headerlink" href="#code-7-6-count-vowels-function" title="Link to this heading">#</a></h3>
+<p>Based on the previous code, write a function <code class="docutils literal notranslate"><span class="pre">vowel_count(message)</span></code> that takes a message as an argument and returns the number of vowels in the message. This function should not print anything, only return the number of vowels. It should work as shown below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> vowel_count("Hello, what's up?")
+4
+>>> vowel_count("OMG, I can't believe it!")
+8
+>>> vowel_count("This is a day when I'm feeling good")
+11
+</span></pre></div></div></div>
+</div>
+</section>
+<section id="code-7-7-format-dates">
+<h3>Code 7.7: Format Dates<a class="headerlink" href="#code-7-7-format-dates" title="Link to this heading">#</a></h3>
+<p>Define a string variable with your birth date formatted as <code class="docutils literal notranslate"><span class="pre">dd/mm/yyyy</span></code> for example <code class="docutils literal notranslate"><span class="pre">13/01/1982</span></code>. Write Python code to split the string into three strings, the day, the month, and the year. Now define a string variable with the date formatted as <code class="docutils literal notranslate"><span class="pre">yyyy-mm-dd</span></code>.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>You know the length of the fields for day, month, and year, so you can use slicing to extract the parts of the date. Alternatively, you can use the <code class="docutils literal notranslate"><span class="pre">split()</span></code> method to split the string into a list of strings, and then index the list to get the parts.</p>
+</div>
+<p>Now we want to format the date as <code class="docutils literal notranslate"><span class="pre">dd-Mon-yy</span></code>, for example <code class="docutils literal notranslate"><span class="pre">13-Jan-82</span></code>. To accomplish this make a list of strings with the 3-letter abbreviation for each month. You need to appropriately manipulate the month part of the date to get the abbreviation.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>You need to cast the month part of the date to an integer to get the month number. And since the list of month abbreviations is zero-indexed, you need to subtract 1 from the month number to get the correct index in the list of month abbreviations.</p>
+</div>
+</section>
+<section id="code-7-8-format-dates-function">
+<h3>Code 7.8: Format Dates Function<a class="headerlink" href="#code-7-8-format-dates-function" title="Link to this heading">#</a></h3>
+<p>Based on the previous code, write a function <code class="docutils literal notranslate"><span class="pre">format_date(date)</span></code> that takes a date string in <code class="docutils literal notranslate"><span class="pre">dd/mm/yyyy</span></code> format, and returns the date in <code class="docutils literal notranslate"><span class="pre">dd-Mon-yy</span></code> format. The function should work as shown below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> format_date("01/08/2020")
+'01-Aug-20'
+</span></pre></div></div></div>
+</div>
+</section>
+</section>
+<section id="problem-solving">
+<h2>Problem Solving<a class="headerlink" href="#problem-solving" title="Link to this heading">#</a></h2>
+<section id="problem-7-9-dna-complement">
+<h3>Problem 7.9: DNA Complement<a class="headerlink" href="#problem-7-9-dna-complement" title="Link to this heading">#</a></h3>
+<p>A strand of DNA may be represented as text consisting of letters <code class="docutils literal notranslate"><span class="pre">A</span></code>, <code class="docutils literal notranslate"><span class="pre">T</span></code>, <code class="docutils literal notranslate"><span class="pre">C</span></code>, and <code class="docutils literal notranslate"><span class="pre">G</span></code>. The complement of a DNA string is formed by replacing each nucleotide with its complement: <code class="docutils literal notranslate"><span class="pre">A</span></code> with <code class="docutils literal notranslate"><span class="pre">T</span></code>, <code class="docutils literal notranslate"><span class="pre">T</span></code> with <code class="docutils literal notranslate"><span class="pre">A</span></code>, <code class="docutils literal notranslate"><span class="pre">C</span></code> with <code class="docutils literal notranslate"><span class="pre">G</span></code>, and <code class="docutils literal notranslate"><span class="pre">G</span></code> with <code class="docutils literal notranslate"><span class="pre">C</span></code>. For example, the complement of <code class="docutils literal notranslate"><span class="pre">AATTCG</span></code> is <code class="docutils literal notranslate"><span class="pre">TTAAGC</span></code>. The reverse complement of a DNA string is the complement of the string read in reverse. For example, the reverse complement of <code class="docutils literal notranslate"><span class="pre">AATTCG</span></code> is <code class="docutils literal notranslate"><span class="pre">CGAATT</span></code>.</p>
+<p>Write a function <code class="docutils literal notranslate"><span class="pre">dna_complement</span></code> which takes two inputs: a string <code class="docutils literal notranslate"><span class="pre">dna</span></code> representing a DNA strand, and a boolean <code class="docutils literal notranslate"><span class="pre">reverse</span></code>. The function should return the complement of the DNA strand. If <code class="docutils literal notranslate"><span class="pre">reverse</span></code> is <code class="docutils literal notranslate"><span class="pre">True</span></code>, the function should return the reverse complement.</p>
+</section>
+<section id="problem-7-10-change-case">
+<h3>Problem 7.10: Change Case<a class="headerlink" href="#problem-7-10-change-case" title="Link to this heading">#</a></h3>
+<p>Two naming conventions for multi-word variable names are snake case and camel case. Snake case uses underscores instead of spaces. Camel case separates words with a single capitalized letter (here, the first letter is lowercase). An example of snake case is <code class="docutils literal notranslate"><span class="pre">circle_radius</span></code>, and the corresponding camel case is <code class="docutils literal notranslate"><span class="pre">circleRadius</span></code>. Single-word variable names are the same in both conventions.</p>
+<p>Create a function that takes as input a string with the variable name in either snake case or camel case, and returns a string with the variable name in the other case. The variable name may be a single word or a multi-word name.</p>
+<p>For example, consider the variable name <code class="docutils literal notranslate"><span class="pre">thisIsAnIdentifierName</span></code>. The presence of capital letters indicates that this is camel case. The individual words are: this is an identifier name. Written using snake case, this would be <code class="docutils literal notranslate"><span class="pre">this_is_an_identifier_name</span></code>.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">change_case.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">change_case</span><span class="n">(name)</span></code></span></p>
+<p>Changes camel case to snake case and vice versa.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">name</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>A variable name in either camel case or snake case.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The variable name in the other case.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>You can test your function with the following inputs.</p>
+<div class="cell tag_remove-output tag_hide-input docutils container">
+<details class="admonition hide above-input">
+<summary aria-label="Toggle hidden content">
+<p class="collapsed admonition-title">Show tests</p>
+<p class="expanded admonition-title">Hide tests</p>
+</summary>
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">tests</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">change_case</span><span class="p">(</span><span class="s1">'thisIsIdentifierName'</span><span class="p">)</span> <span class="o">==</span> <span class="s1">'this_is_identifier_name'</span><span class="p">)</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">change_case</span><span class="p">(</span><span class="s1">'this_is_an_identifier_name'</span><span class="p">)</span> <span class="o">==</span> <span class="s1">'thisIsAnIdentifierName'</span><span class="p">)</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">change_case</span><span class="p">(</span><span class="s1">'justChecking'</span><span class="p">)</span> <span class="o">==</span> <span class="s1">'just_checking'</span><span class="p">)</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">change_case</span><span class="p">(</span><span class="s1">'just_checking'</span><span class="p">)</span> <span class="o">==</span> <span class="s1">'justChecking'</span><span class="p">)</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">change_case</span><span class="p">(</span><span class="s1">'one_two_three_words'</span><span class="p">)</span> <span class="o">==</span> <span class="s1">'oneTwoThreeWords'</span><span class="p">)</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">change_case</span><span class="p">(</span><span class="s1">'oneTwoThreeWords'</span><span class="p">)</span> <span class="o">==</span> <span class="s1">'one_two_three_words'</span><span class="p">)</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">change_case</span><span class="p">(</span><span class="s1">'singleword'</span><span class="p">)</span> <span class="o">==</span> <span class="s1">'singleword'</span><span class="p">)</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">change_case</span><span class="p">(</span><span class="s1">'this_is_a_valid_name'</span><span class="p">)</span> <span class="o">==</span> <span class="s1">'thisIsAValidName'</span><span class="p">)</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">change_case</span><span class="p">(</span><span class="s1">'thisIsAlsoValidName'</span><span class="p">)</span> <span class="o">==</span> <span class="s1">'this_is_also_valid_name'</span><span class="p">)</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">change_case</span><span class="p">(</span><span class="s1">'nowWhat'</span><span class="p">)</span> <span class="o">==</span> <span class="s1">'now_what'</span><span class="p">)</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">change_case</span><span class="p">(</span><span class="s1">'we_are_done'</span><span class="p">)</span> <span class="o">==</span> <span class="s1">'weAreDone'</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"All tests passed:"</span><span class="p">,</span> <span class="nb">all</span><span class="p">(</span><span class="n">tests</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</details>
+</div>
+</section>
+<section id="problem-7-11-generalized-palindrome">
+<h3>Problem 7.11: Generalized Palindrome<a class="headerlink" href="#problem-7-11-generalized-palindrome" title="Link to this heading">#</a></h3>
+<p>A palindrome is a word that reads the same forwards and backwards. For example, <code class="docutils literal notranslate"><span class="pre">racecar</span></code> is a palindrome. A sentence or phrase can also be a palindrome, where punctuation and spaces are ignored. For example, <code class="docutils literal notranslate"><span class="pre">A</span> <span class="pre">man,</span> <span class="pre">a</span> <span class="pre">plan,</span> <span class="pre">a</span> <span class="pre">canal:</span> <span class="pre">Panama!</span></code> is a palindrome, and so is <code class="docutils literal notranslate"><span class="pre">Was</span> <span class="pre">it</span> <span class="pre">a</span> <span class="pre">car</span> <span class="pre">or</span> <span class="pre">a</span> <span class="pre">cat</span> <span class="pre">I</span> <span class="pre">saw?</span></code>.</p>
+<p>Write a function <code class="docutils literal notranslate"><span class="pre">is_palindrome</span></code> that takes as input a string containing a word or a sentence. The function should return <code class="docutils literal notranslate"><span class="pre">True</span></code> if the string is a palindrome and <code class="docutils literal notranslate"><span class="pre">False</span></code> otherwise. The function should ignore punctuation, spaces, and capitalization. You can consider punctuation to be any of the following characters: <code class="docutils literal notranslate"><span class="pre">,.?!:;</span></code>.</p>
+<p>Test your function on the following inputs.</p>
+<div class="cell tag_remove-output tag_hide-input docutils container">
+<details class="admonition hide above-input">
+<summary aria-label="Toggle hidden content">
+<p class="collapsed admonition-title">Show tests</p>
+<p class="expanded admonition-title">Hide tests</p>
+</summary>
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">tests</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">is_palindrome</span><span class="p">(</span><span class="s1">'racecar'</span><span class="p">))</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">is_palindrome</span><span class="p">(</span><span class="s1">'A man, a plan, a canal: Panama!'</span><span class="p">))</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">is_palindrome</span><span class="p">(</span><span class="s1">'Was it a car or a cat I saw?'</span><span class="p">))</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">is_palindrome</span><span class="p">(</span><span class="s1">'Damejer nis berg greb sin rejemad.'</span><span class="p">))</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">is_palindrome</span><span class="p">(</span><span class="s1">'A Santa at NASA.'</span><span class="p">))</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="ow">not</span> <span class="n">is_palindrome</span><span class="p">(</span><span class="s1">'Morten'</span><span class="p">))</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="ow">not</span> <span class="n">is_palindrome</span><span class="p">(</span><span class="s1">'Not a palindrome'</span><span class="p">))</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">is_palindrome</span><span class="p">(</span><span class="s1">'Madam'</span><span class="p">))</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="ow">not</span> <span class="n">is_palindrome</span><span class="p">(</span><span class="s1">'Palindromes are cool'</span><span class="p">))</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="ow">not</span> <span class="n">is_palindrome</span><span class="p">(</span><span class="s1">'Level and level'</span><span class="p">))</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="ow">not</span> <span class="n">is_palindrome</span><span class="p">(</span><span class="s1">'Sequence of letters.'</span><span class="p">))</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"All tests passed:"</span><span class="p">,</span> <span class="nb">all</span><span class="p">(</span><span class="n">tests</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</details>
+</div>
+</section>
+<section id="problem-7-12-punctuation-check">
+<h3>Problem 7.12: Punctuation Check<a class="headerlink" href="#problem-7-12-punctuation-check" title="Link to this heading">#</a></h3>
+<p>In typed text, some punctuation marks should always be followed by a space. These include:</p>
+<ul class="simple">
+<li><p>Punctuation used for ending a sentence: period (.), question mark (?), and exclamation mark (!).</p></li>
+<li><p>Punctuation indicating a pause: comma (,), colon (:), and semicolon (;).</p></li>
+</ul>
+<p>For an automatic text evaluation, we need to count the number of punctuation errors, where punctuation marks (.), (?), (!), (,), (:), and (;) are <em>not</em> followed by a space. If the last character in the text is a punctuation mark, it should not be counted as an error.</p>
+<p>Write a function <code class="docutils literal notranslate"><span class="pre">punctuation_check</span></code> that takes as input a string representing a typed text and returns the number of punctuation errors.</p>
+<p>Consider the string <code class="docutils literal notranslate"><span class="pre">'This</span> <span class="pre">is:a</span> <span class="pre">text,</span> <span class="pre">a</span> <span class="pre">text</span> <span class="pre">with</span> <span class="pre">many,many</span> <span class="pre">errors!</span> <span class="pre">But,who</span> <span class="pre">cares?'</span></code> which has the following punctuation errors: <code class="docutils literal notranslate"><span class="pre">:a</span></code>, <code class="docutils literal notranslate"><span class="pre">,m</span></code>, and <code class="docutils literal notranslate"><span class="pre">,w</span></code>. So the function should return 3 for this string.</p>
+<p>The function should have the following specifications:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">punctuation_check.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">punctuation_check</span><span class="n">(text)</span></code></span></p>
+<p>Counts the number of punctuation marks that are not followed by a space.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">text</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>Input text to check.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p></li>
+</ul>
+</td><td>
+<p>Number of punctuation marks not followed by a space.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>Try to run the following code to test your function on ten different strings. The expected output is: 3, 2, 1, 0, 0, 2, 1, 8, 0, 5.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">punctuation_check</span><span class="p">(</span><span class="s2">"This is:a text, a text with many,many errors! But,who cares?"</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">punctuation_check</span><span class="p">(</span><span class="s2">"Here we have no errors.Or do we?!"</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">punctuation_check</span><span class="p">(</span><span class="s2">"No,I am sure this is error-free!"</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">punctuation_check</span><span class="p">(</span><span class="s2">"Whataboutonlyasingleword? "</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">punctuation_check</span><span class="p">(</span><span class="s2">"       almost   empty    ?     "</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">punctuation_check</span><span class="p">(</span><span class="s2">"3 times.is.not enough"</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">punctuation_check</span><span class="p">(</span><span class="s2">"!Whou, this is strange!"</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">punctuation_check</span><span class="p">(</span><span class="s2">"A,B,C,D,E,F,G,H,I"</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">punctuation_check</span><span class="p">(</span><span class="s2">"Number nine is a good example, almost no problems there-I think."</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">punctuation_check</span><span class="p">(</span><span class="s2">"But!The last text is bad.Really,really bad.No space at all.Squeezed!"</span><span class="p">))</span>
+</pre></div>
+</div>
+</section>
+<section id="problem-7-13-code-shift">
+<h3>Problem 7.13: Code Shift<a class="headerlink" href="#problem-7-13-code-shift" title="Link to this heading">#</a></h3>
+<p>A bike lock has 4 dials each with the digits from 0 to 9. The code is set by turning the dials in discrete steps. Turning a dial for one step will increment the digits from 0 to 9, but digit 9 will be set to 0. The dials can be turned in both directions, and we define the positive direction as the direction where digits smaller than 9 increase. If all dials of the lock are turned at once, all code digits will change.</p>
+<p>Write a function <code class="docutils literal notranslate"><span class="pre">code_shift</span></code> which as an input takes a string representing the 4-digit code, and an integer representing a turn of all dials for a number of steps in a positive or a negative direction. The function should return the string with the new code after the turn.</p>
+<p>For example, consider the code <code class="docutils literal notranslate"><span class="pre">'2638'</span></code> and the shift <code class="docutils literal notranslate"><span class="pre">3</span></code>. The code consists of digits 2, 6, 3, and 8. Turning the dials for three steps in a positive direction will change the first digit into 2+3=5, the second digit will become 9, the third digit will become 6. The last digit will become 1, as it changes from 8 over 9 and 0 to 1. So the function should return <code class="docutils literal notranslate"><span class="pre">'5961'</span></code>.</p>
+<p>The function should have the following specifications:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">code_shift.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">code_shift</span><span class="n">(code, turn)</span></code></span></p>
+<p>Shifts the code by a given number of steps.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">code</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>A 4-digit code.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">turn</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>A number of steps to turn all lock dials.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The code after turning all lock dials.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>You can test your function with the following inputs.</p>
+<div class="cell tag_remove-output tag_hide-input docutils container">
+<details class="admonition hide above-input">
+<summary aria-label="Toggle hidden content">
+<p class="collapsed admonition-title">Show tests</p>
+<p class="expanded admonition-title">Hide tests</p>
+</summary>
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">tests</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">code_shift</span><span class="p">(</span><span class="s1">'2638'</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="s1">'5961'</span><span class="p">)</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">code_shift</span><span class="p">(</span><span class="s1">'0120'</span><span class="p">,</span> <span class="o">-</span><span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="s1">'7897'</span><span class="p">)</span>
+<span class="n">tests</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">code_shift</span><span class="p">(</span><span class="s1">'9165'</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="s1">'0276'</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"All tests passed:"</span><span class="p">,</span> <span class="nb">all</span><span class="p">(</span><span class="n">tests</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</details>
+</div>
+<h2>Solutions to Demo Tasks</h2><div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 7.1: Most Vowels</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">most_vowels</span><span class="p">(</span><span class="n">sentence</span><span class="p">):</span>
+    <span class="n">vowels</span> <span class="o">=</span> <span class="s1">'aeiou'</span>
+    <span class="n">highest_count</span> <span class="o">=</span> <span class="o">-</span><span class="mi">1</span>
+    <span class="k">for</span> <span class="n">word</span> <span class="ow">in</span> <span class="n">sentence</span><span class="o">.</span><span class="n">split</span><span class="p">():</span>
+        <span class="n">count</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="k">for</span> <span class="n">character</span> <span class="ow">in</span> <span class="n">word</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
+            <span class="n">count</span> <span class="o">+=</span> <span class="n">character</span> <span class="ow">in</span> <span class="n">vowels</span>
+        <span class="k">if</span> <span class="n">count</span> <span class="o">&gt;</span> <span class="n">highest_count</span><span class="p">:</span>
+            <span class="n">highest_count</span> <span class="o">=</span> <span class="n">count</span>
+            <span class="n">word_to_return</span> <span class="o">=</span> <span class="n">word</span>
+    <span class="k">return</span> <span class="n">word_to_return</span>
+</pre></div>
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 7.2: Standardize Address</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">standardize_address</span><span class="p">(</span><span class="n">address</span><span class="p">):</span>
+    <span class="n">address</span> <span class="o">=</span> <span class="n">address</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"_"</span><span class="p">,</span> <span class="s2">" "</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">address</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="ow">in</span> <span class="s2">"0123456789"</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">address</span>
+    <span class="n">words</span> <span class="o">=</span> <span class="n">address</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">" "</span><span class="p">)</span>
+    <span class="n">postal_code</span> <span class="o">=</span> <span class="n">words</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
+    <span class="n">city</span> <span class="o">=</span> <span class="s2">" "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">words</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
+    <span class="k">return</span> <span class="n">postal_code</span> <span class="o">+</span> <span class="s2">" "</span> <span class="o">+</span> <span class="n">city</span>
+</pre></div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="week07_prep.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 7: Preparation</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week07_closure.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 7: Closure</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-7-1-most-vowels">Demo 7.1: Most Vowels</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-7-2-standardize-address">Demo 7.2: Standardize Address</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-7-3-framed-sign">Code 7.3: Framed Sign</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-7-4-framed-sign-function">Code 7.4: Framed Sign Function</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-7-5-count-vowels">Code 7.5: Count Vowels</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-7-6-count-vowels-function">Code 7.6: Count Vowels Function</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-7-7-format-dates">Code 7.7: Format Dates</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-7-8-format-dates-function">Code 7.8: Format Dates Function</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-7-9-dna-complement">Problem 7.9: DNA Complement</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-7-10-change-case">Problem 7.10: Change Case</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-7-11-generalized-palindrome">Problem 7.11: Generalized Palindrome</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-7-12-punctuation-check">Problem 7.12: Punctuation Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-7-13-code-shift">Problem 7.13: Code Shift</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

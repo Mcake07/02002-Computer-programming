@@ -1,0 +1,126 @@
+#code-input {
+    width: var(--pyodide-input-width, 100%);
+    height: var(--pyodide-input-height, 200px);
+    padding: var(--pyodide-input-padding, 1rem);
+    border: var(--pyodide-input-border, 1px solid var(--pst-color-border));
+    border-radius: var(--pyodide-input-radius, .25rem);
+    font-family: var(--pst-font-family-monospace);
+    display: block;
+    font-size: var(--pyodide-input-font-size, .875em);
+    color: var(--pyodide-input-color, var(--pst-color-text-base));
+    background-color: var(
+        --pyodide-input-background,
+        color-mix(in srgb, var(--pst-color-background) 25%, var(--pst-color-surface) 75%)
+    );
+    line-height: 1.2em;
+    overflow: auto;
+    white-space: pre;
+    outline: none;
+    box-shadow: var(--pyodide-input-shadow, 0 0 5px rgba(0, 0, 0, 0.1));
+}
+
+#run-button {
+    display: block;
+    margin: .75rem 0;
+}
+
+.pyodide-buttons #run-button {
+    display: inline-block;
+    margin: 0;
+}
+
+.pyodide-buttons {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    margin: .75rem 0;
+}
+
+#hide-code-button {
+    margin-left: auto;
+    background: #fff;
+    color: var(--pst-color-primary, #0a58ca);
+    border: 1px solid var(--pst-color-primary, #0a58ca);
+}
+
+.pyodide-runner {
+    position: relative;
+}
+
+#code-input.code-hidden {
+    color: transparent;
+    caret-color: transparent;
+    overflow: hidden;
+    user-select: none;
+    pointer-events: none;
+}
+
+#code-hidden-message {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    color: var(--pyodide-output-placeholder-color, gray);
+    font-family: var(--pst-font-family-base);
+    font-size: 1rem;
+    font-style: italic;
+    pointer-events: none;
+}
+
+#code-hidden-message[hidden] {
+    display: none;
+}
+
+.pyodide-output {
+    position: relative;
+}
+
+#output {
+    height: var(--pyodide-output-height, 200px);
+    margin: 0;
+}
+
+#code-input::placeholder {
+    color: var(--pyodide-output-placeholder-color, gray);
+    font-family: var(--pst-font-family-base);
+    font-size: 1rem;
+    font-style: italic;
+    opacity: 1;
+}
+
+.pyodide-output-placeholder {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    color: var(--pyodide-output-placeholder-color, gray);
+    font-style: italic;
+    pointer-events: none;
+}
+
+.pyodide-output-placeholder[hidden] {
+    display: none;
+}
+
+.code-error {
+    color: red;
+}
+
+/* Inline input shown inside the output while Python waits for input() */
+#output input.pyodide-inline-input {
+    font: inherit;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    outline: 0;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    min-width: 1ch;
+    caret-color: currentColor;
+}
+
+#output input.pyodide-inline-input:focus,
+#output input.pyodide-inline-input:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+    border: 0 !important;
+}

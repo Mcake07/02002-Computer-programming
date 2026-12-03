@@ -1,0 +1,1159 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 5: In-Class &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week05_inclass';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 5: Closure" href="week05_closure.html" />
+    <link rel="prev" title="Week 5: Preparation" href="week05_prep.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 5: In-Class</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-5-1-fall-duration">Demo 5.1: Fall Duration</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-5-2-customized-greeting">Demo 5.2: Customized Greeting</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-5-3-function-testing-buddy-exercise">Code 5.3: Function Testing (Buddy-Exercise)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-5-4-number-digits">Code 5.4: Number Digits</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-5-5-next-even">Code 5.5: Next Even</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-5-6-cylinder-volume">Code 5.6: Cylinder Volume</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-5-7-parts-to-ratio">Problem 5.7: Parts to Ratio</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-5-8-dilute-solution">Problem 5.8: Dilute Solution</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-5-9-profit-margin">Problem 5.9: Profit Margin</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-5-10-beam-deflection">Problem 5.10: Beam Deflection</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-5-11-wind-chill">Problem 5.11: Wind Chill</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-5-12-bacterial-growth">Problem 5.12: Bacterial Growth</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-5-13-which-fibonacci">Problem 5.13: Which Fibonacci?</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 5: Functions" src="../_images/w05.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-5-in-class">
+<h1>Week 5: In-Class<a class="headerlink" href="#week-5-in-class" title="Link to this heading">#</a></h1>
+<section id="demo">
+<h2>Demo<a class="headerlink" href="#demo" title="Link to this heading">#</a></h2>
+<section id="demo-5-1-fall-duration">
+<h3>Demo 5.1: Fall Duration<a class="headerlink" href="#demo-5-1-fall-duration" title="Link to this heading">#</a></h3>
+<p>The distance traveled by an object falling from rest is given by the formula</p>
+<div class="math notranslate nohighlight">
+\[s = \frac{1}{2}g t^2\, , \]</div>
+<p>where <span class="math notranslate nohighlight">\(s\)</span> is the distance traveled (in meters), <span class="math notranslate nohighlight">\(t\)</span> is the duration of the fall (in seconds), and <span class="math notranslate nohighlight">\(g\)</span> is the gravitational acceleration on Earth, equal to <span class="math notranslate nohighlight">\(9.81\mathrm{m}/\mathrm{s}^2\)</span>.</p>
+<div class="task admonition">
+<p class="admonition-title">Pen &amp; Paper</p>
+<p>For heights of 100 m and 24 m, calculate the fall duration.</p>
+<p>If you do not have a pen or paper at hand, you can type your answers here:</p>
+<table>
+    <thead><tr><th>Height</th><td>100 meters</td><td>24 meters</td></tr></thead>
+    <tbody>
+        <tr>
+            <th>Fall duration</th>
+            <td><input type="text" placeholder="..." style="width: 80px;"></td>
+            <td><input type="text" placeholder="..." style="width: 80px;"></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div class="demo dropdown admonition">
+<p class="admonition-title">Demo</p>
+<p>Write a function <code class="docutils literal notranslate"><span class="pre">fall_duration</span></code> that takes as input the fall distance traveled (in meters) and returns the fall duration (in seconds).</p>
+</div>
+</section>
+<section id="demo-5-2-customized-greeting">
+<h3>Demo 5.2: Customized Greeting<a class="headerlink" href="#demo-5-2-customized-greeting" title="Link to this heading">#</a></h3>
+<p>It is a custom to greet people differently depending on the time of day. We use a convention that morning starts at 4:30, and lasts until 12:00 when afternoon begins. At 17:30 evening starts, and night starts at 23:00. Morning, afternoon, evening, and night are marked with green, red, light blue, and dark blue colors, respectively, in the figure below.</p>
+<div class="center responsive-image transparent-background" style="--width-desktop: 50%;">
+<p><img alt="Drawing of time periods" src="../_images/w5_customized_greeting_themeaware.svg" /></p>
+</div>
+<p>We want to determine a suitable greeting based on the time of day: <em>Good morning!</em>, <em>Good afternoon!</em>, <em>Good evening!</em>, or <em>Good night!</em>. Each time period includes its starting time but excludes its ending time. For example, 4:30 is morning, but 12:00 is afternoon.</p>
+<div class="task admonition">
+<p class="admonition-title">Pen &amp; Paper</p>
+<p>According to the convention above, write down what the greeting should be for the following times of day: 7:00, 12:30, 18:15, 23:45, and 3:15. Also, determine the correct greeting for times just before and just after each boundary. Finally, notice that night includes times before midnight and after midnight. Write down the time for both these periods.</p>
+</div>
+<div class="demo dropdown admonition">
+<p class="admonition-title">Demo</p>
+<p>Write a function <code class="docutils literal notranslate"><span class="pre">customized_greeting</span></code> that returns a polite greeting based on the time of day. The function should take two arguments: <code class="docutils literal notranslate"><span class="pre">hours</span></code> and <code class="docutils literal notranslate"><span class="pre">minutes</span></code>.</p>
+<p>The argument <code class="docutils literal notranslate"><span class="pre">hours</span></code> is the hour of the day given in 24-hour format, so it is an integer between 0 and 23. The argument <code class="docutils literal notranslate"><span class="pre">minutes</span></code> is the minutes of the hour, given as an integer between 0 and 59. The function should return the correct greeting as a string, for example, <code class="docutils literal notranslate"><span class="pre">&quot;Good</span> <span class="pre">morning!&quot;</span></code>.</p>
+</div>
+</section>
+</section>
+<section id="coding-practice">
+<h2>Coding Practice<a class="headerlink" href="#coding-practice" title="Link to this heading">#</a></h2>
+<section id="code-5-3-function-testing-buddy-exercise">
+<h3>Code 5.3: Function Testing (Buddy-Exercise)<a class="headerlink" href="#code-5-3-function-testing-buddy-exercise" title="Link to this heading">#</a></h3>
+<p>Writing tests for functions often involves just as much work as writing the functions themselves and is just as important. You can write tests <em>before</em> writing the function. You can even write tests for a function that you do not yet know how to write. For example, suppose a function <code class="docutils literal notranslate"><span class="pre">count_a</span></code> should count how many times the lowercase letter <strong>a</strong> appears in a string. You have not yet learned how to write such a function, but you can already write tests which check, whether the function works as intended.</p>
+<p>For this, you can create a dummy version of the function that always returns the same value, for example, <code class="docutils literal notranslate"><span class="pre">0</span></code>. Then, you can write and run tests. Since the dummy version does not do what it is supposed to, the tests will fail. Once you have the correct function, it should pass the tests.</p>
+<p>Below you can see a dummy version of the function <code class="docutils literal notranslate"><span class="pre">count_a</span></code> and some tests. Run it to see whether all tests pass or not.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">count_a</span><span class="p">(</span><span class="n">s</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">0</span>
+
+<span class="n">test1</span> <span class="o">=</span> <span class="n">count_a</span><span class="p">(</span><span class="s2">"banana"</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span>
+<span class="n">test2</span> <span class="o">=</span> <span class="n">count_a</span><span class="p">(</span><span class="s2">"apple"</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span>  <span class="c1"># starting with 'a'</span>
+<span class="n">test3</span> <span class="o">=</span> <span class="n">count_a</span><span class="p">(</span><span class="s2">"drape"</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span>  <span class="c1"># containing 'a' </span>
+<span class="n">test4</span> <span class="o">=</span> <span class="n">count_a</span><span class="p">(</span><span class="s2">"milla"</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span>  <span class="c1"># ending with 'a'</span>
+<span class="n">test5</span> <span class="o">=</span> <span class="n">count_a</span><span class="p">(</span><span class="s2">"cherry"</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span>  <span class="c1"># no 'a'</span>
+<span class="n">test6</span> <span class="o">=</span> <span class="n">count_a</span><span class="p">(</span><span class="s2">""</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span>  <span class="c1"># empty string</span>
+<span class="n">test7</span> <span class="o">=</span> <span class="n">count_a</span><span class="p">(</span><span class="s2">"Aardvark"</span><span class="p">)</span> <span class="o">==</span> <span class="mi">2</span>  <span class="c1"># case sensitivity</span>
+<span class="n">test8</span> <span class="o">=</span> <span class="n">count_a</span><span class="p">(</span><span class="s2">"aaaaaa"</span><span class="p">)</span> <span class="o">==</span> <span class="mi">6</span>  <span class="c1"># all 'a'</span>
+<span class="n">all_tests_passed</span> <span class="o">=</span> <span class="p">(</span><span class="n">test1</span> <span class="ow">and</span> <span class="n">test2</span> <span class="ow">and</span> <span class="n">test3</span> <span class="ow">and</span> <span class="n">test4</span> <span class="ow">and</span> <span class="n">test5</span> <span class="ow">and</span> <span class="n">test6</span> 
+        <span class="ow">and</span> <span class="n">test7</span> <span class="ow">and</span> <span class="n">test8</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"All tests passed:"</span><span class="p">,</span> <span class="n">all_tests_passed</span><span class="p">)</span>
+<span class="k">if</span> <span class="ow">not</span> <span class="n">all_tests_passed</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Individual test results:"</span><span class="p">,</span> <span class="n">test1</span><span class="p">,</span> <span class="n">test2</span><span class="p">,</span> <span class="n">test3</span><span class="p">,</span> <span class="n">test4</span><span class="p">,</span> <span class="n">test5</span><span class="p">,</span> <span class="n">test6</span><span class="p">,</span> 
+            <span class="n">test7</span><span class="p">,</span> <span class="n">test8</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>As you can see, a dummy version may pass some tests by chance, but it will fail others. This is why it is useful to test a function with several inputs that cover different situations. If a function passes all the tests, this is evidence that it may work correctly, but additional tests can give you more confidence.</p>
+<p>For this buddy exercise, we will practice writing functions and tests using Code 5.4 (Number Digits) and Code 5.5 (Next Even). Read both exercises first. Then follow the instructions below with your buddy.</p>
+<div class="sd-tab-set docutils">
+<input checked="checked" id="sd-tab-item-0" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-0-content" class="sd-tab-label" for="sd-tab-item-0">
+Student A</label><div class="sd-tab-content docutils" id="sd-tab-item-0-content">
+<ol class="arabic simple">
+<li><p>Look at Code 5.4 and write the <code class="docutils literal notranslate"><span class="pre">number_digits</span></code> function in the <code class="docutils literal notranslate"><span class="pre">number_digits.py</span></code> file.</p></li>
+<li><p>Create the <code class="docutils literal notranslate"><span class="pre">next_even_test.py</span></code> file and write a dummy version of the <code class="docutils literal notranslate"><span class="pre">next_even</span></code> function in it. The dummy function should always return <code class="docutils literal notranslate"><span class="pre">0</span></code>.</p></li>
+<li><p>Look at Code 5.5 and write tests for the <code class="docutils literal notranslate"><span class="pre">next_even</span></code> function in the <code class="docutils literal notranslate"><span class="pre">next_even_test.py</span></code> file.</p></li>
+</ol>
+</div>
+<input id="sd-tab-item-1" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-1-content" class="sd-tab-label" for="sd-tab-item-1">
+Student B</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content">
+<ol class="arabic simple">
+<li><p>Look at Code 5.5 and write the <code class="docutils literal notranslate"><span class="pre">next_even</span></code> function in the <code class="docutils literal notranslate"><span class="pre">next_even.py</span></code> file.</p></li>
+<li><p>Create the <code class="docutils literal notranslate"><span class="pre">number_digits_test.py</span></code> file and write a dummy version of the <code class="docutils literal notranslate"><span class="pre">number_digits</span></code> function in it. The dummy function should always return an empty string.</p></li>
+<li><p>Look at Code 5.4 and write tests for the <code class="docutils literal notranslate"><span class="pre">number_digits</span></code> function in the <code class="docutils literal notranslate"><span class="pre">number_digits_test.py</span></code> file.</p></li>
+</ol>
+</div>
+</div>
+<p>Now send the files to each other, so that you both have all four files, and place the four files in the same folder. Together, test both functions using the following two strategies.</p>
+<p><strong>Strategy 1: Put the function and its test in the same file</strong></p>
+<p>For each function, put the function and its test in the same file. You can either add the tests below the real function or copy the real function over the dummy function in the test file. Then run the file containing the function and its tests.</p>
+<p><strong>Strategy 2: Import the function into the test file</strong></p>
+<p>Instead of copying the real function into the test file, you can import it. This works because the function file and the test file are in the same folder. For example, to test <code class="docutils literal notranslate"><span class="pre">next_even</span></code>, add this line to <code class="docutils literal notranslate"><span class="pre">next_even_test.py</span></code>:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">next_even</span><span class="w"> </span><span class="kn">import</span> <span class="n">next_even</span>
+</pre></div>
+</div>
+<p>Delete the dummy <code class="docutils literal notranslate"><span class="pre">next_even</span></code> function from the test file after adding the import, and then run the test file.</p>
+<p>Use both strategies to test both functions. If a function does not pass the tests, debug the function and the tests together.</p>
+</section>
+<section id="code-5-4-number-digits">
+<h3>Code 5.4: Number Digits<a class="headerlink" href="#code-5-4-number-digits" title="Link to this heading">#</a></h3>
+<p>Write a function <code class="docutils literal notranslate"><span class="pre">number_digits</span></code> that takes a positive integer as input and returns the number of digits in the number.</p>
+<p>The test for this function should contain at least six different positive integers with varying numbers of digits.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>You can convert the integer to a string and then use the <code class="docutils literal notranslate"><span class="pre">len</span></code> function.</p>
+</div>
+</section>
+<section id="code-5-5-next-even">
+<h3>Code 5.5: Next Even<a class="headerlink" href="#code-5-5-next-even" title="Link to this heading">#</a></h3>
+<p>You should write a function <code class="docutils literal notranslate"><span class="pre">next_even</span></code> that takes an integer <code class="docutils literal notranslate"><span class="pre">n</span></code> as input and returns the next even number. That is, if <code class="docutils literal notranslate"><span class="pre">n</span></code> is even, the function should return the even number that is <code class="docutils literal notranslate"><span class="pre">2</span></code> greater than <code class="docutils literal notranslate"><span class="pre">n</span></code>. If <code class="docutils literal notranslate"><span class="pre">n</span></code> is odd, the function should return the even number that is <code class="docutils literal notranslate"><span class="pre">1</span></code> greater than <code class="docutils literal notranslate"><span class="pre">n</span></code>. The function should work for both positive and negative integers.</p>
+<p>The test for this function should contain numbers that are positive, negative, even, and odd. Also include a test for the number <code class="docutils literal notranslate"><span class="pre">0</span></code>.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>You can test whether a number is even or odd using the modulus operator <code class="docutils literal notranslate"><span class="pre">%</span></code>. For example, <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">%</span> <span class="pre">2</span></code> is <code class="docutils literal notranslate"><span class="pre">0</span></code> if <code class="docutils literal notranslate"><span class="pre">n</span></code> is even, and <code class="docutils literal notranslate"><span class="pre">1</span></code> if <code class="docutils literal notranslate"><span class="pre">n</span></code> is odd. Then, you can decide whether to add <code class="docutils literal notranslate"><span class="pre">1</span></code> or <code class="docutils literal notranslate"><span class="pre">2</span></code> to <code class="docutils literal notranslate"><span class="pre">n</span></code> to get the next even number.</p>
+</div>
+</section>
+<section id="code-5-6-cylinder-volume">
+<h3>Code 5.6: Cylinder Volume<a class="headerlink" href="#code-5-6-cylinder-volume" title="Link to this heading">#</a></h3>
+<p>The volume of a cylinder is given by the formula <span class="math notranslate nohighlight">\(V = A h\)</span>, where <span class="math notranslate nohighlight">\(A\)</span> is the area of the base of the cylinder, and <span class="math notranslate nohighlight">\(h\)</span> is the height of the cylinder. The area of the base is given by the formula <span class="math notranslate nohighlight">\(A = \pi r^2\)</span>, where <span class="math notranslate nohighlight">\(r\)</span> is the radius of the base.</p>
+<p>Write first the function <code class="docutils literal notranslate"><span class="pre">disc_area</span></code> that takes the radius of a disc as input and returns the area of the disc. Use <code class="docutils literal notranslate"><span class="pre">math.pi</span></code> as the value of <span class="math notranslate nohighlight">\(\pi\)</span>, and remember to import the <code class="docutils literal notranslate"><span class="pre">math</span></code> module. Test your function.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>You can use the following code to test your solution by comparing the expected output with the output of your function. This is only an indication (but not a guarantee!) that your solution is correct. For example, if you made a mistake and returned a string instead of a number, you would not notice this mistake by looking at the output.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"Radius 1, expected disc area: 3.1415926535898, got:"</span><span class="p">,</span> <span class="n">disc_area</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Radius 2.8, expected disc area: 24.6300864041440, got:"</span><span class="p">,</span> <span class="n">disc_area</span><span class="p">(</span><span class="mf">2.8</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Radius 14.5, expected disc area: 660.5198554173, got:"</span><span class="p">,</span> <span class="n">disc_area</span><span class="p">(</span><span class="mf">14.5</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>The following code provides better tests, as it compares the output of the function with the expected output. When comparing floating-point numbers, instead of using <code class="docutils literal notranslate"><span class="pre">==</span></code> it is better to check whether the two numbers are very close. This is because two correct solutions can be slightly different due to the way floating-point numbers are stored in the computer.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">test1</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">disc_area</span><span class="p">(</span><span class="mi">1</span><span class="p">),</span> <span class="mf">3.1415926535898</span><span class="p">)</span>
+<span class="n">test2</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">disc_area</span><span class="p">(</span><span class="mf">2.8</span><span class="p">),</span> <span class="mf">24.6300864041440</span><span class="p">)</span>
+<span class="n">test3</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">disc_area</span><span class="p">(</span><span class="mf">14.5</span><span class="p">),</span> <span class="mf">660.5198554173</span><span class="p">)</span>
+
+<span class="n">all_tests_passed</span> <span class="o">=</span> <span class="n">test1</span> <span class="ow">and</span> <span class="n">test2</span> <span class="ow">and</span> <span class="n">test3</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"All tests passed:"</span><span class="p">,</span> <span class="n">all_tests_passed</span><span class="p">)</span>
+<span class="k">if</span> <span class="ow">not</span> <span class="n">all_tests_passed</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Individual test results:"</span><span class="p">,</span> <span class="n">test1</span><span class="p">,</span> <span class="n">test2</span><span class="p">,</span> <span class="n">test3</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<p>Now, in the same file, write the function <code class="docutils literal notranslate"><span class="pre">cylinder_volume</span></code> that takes the radius and height of a cylinder as input and returns the volume of the cylinder. Can you write <code class="docutils literal notranslate"><span class="pre">cylinder_volume</span></code> in a way such that it uses (calls) <code class="docutils literal notranslate"><span class="pre">disc_area</span></code>?</p>
+<p>Here, <code class="docutils literal notranslate"><span class="pre">disc_area</span></code> is a helper function for <code class="docutils literal notranslate"><span class="pre">cylinder_volume</span></code>. A helper function may be placed in the same file as the main function, or in a separate file that is imported similar to how you imported tests earlier today.</p>
+</section>
+</section>
+<section id="problem-solving">
+<h2>Problem Solving<a class="headerlink" href="#problem-solving" title="Link to this heading">#</a></h2>
+<section id="problem-5-7-parts-to-ratio">
+<h3>Problem 5.7: Parts to Ratio<a class="headerlink" href="#problem-5-7-parts-to-ratio" title="Link to this heading">#</a></h3>
+<p>When mixing liquids, the mixing instructions are often given in parts. For example, instructions to mix elderflower syrup with water might say 1 + 4, which means that you should mix one part elderflower syrup with four parts water. Given such instructions, we are interested in knowing the ratio of the one part in relation to the total liquid. Again looking at the example 1+4, the obtained mixture has <span class="math notranslate nohighlight">\(1 + 4 = 5\)</span> parts in total, and the elderflower syrup is one part of this. Therefore, the ratio of elderflower syrup to the total liquid is <span class="math notranslate nohighlight">\(\frac{1}{5} = 0.2\)</span>.</p>
+<p>Write a function <code class="docutils literal notranslate"><span class="pre">parts_to_ratio</span></code> that takes two arguments, <code class="docutils literal notranslate"><span class="pre">part</span></code> and <code class="docutils literal notranslate"><span class="pre">part_other</span></code>, and returns the ratio of <code class="docutils literal notranslate"><span class="pre">part</span></code> in relation to the total liquid.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>You can use the following code to test your solution by comparing the expected output with the output of your function.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+
+<span class="n">test1</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">parts_to_ratio</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="mi">1</span><span class="o">/</span><span class="mi">3</span><span class="p">)</span>
+<span class="n">test2</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">parts_to_ratio</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="mi">3</span><span class="o">/</span><span class="mi">5</span><span class="p">)</span>
+<span class="n">test3</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">parts_to_ratio</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="mi">5</span><span class="o">/</span><span class="mi">9</span><span class="p">)</span>
+<span class="n">test4</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">parts_to_ratio</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">test5</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">parts_to_ratio</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="mi">7</span><span class="o">/</span><span class="mi">10</span><span class="p">)</span>
+<span class="n">test6</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">parts_to_ratio</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="mi">2</span><span class="o">/</span><span class="mi">5</span><span class="p">)</span>
+<span class="n">test7</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">parts_to_ratio</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="mi">4</span><span class="o">/</span><span class="mi">8</span><span class="p">)</span>
+
+<span class="n">all_tests_passed</span> <span class="o">=</span> <span class="p">(</span><span class="n">test1</span> <span class="ow">and</span> <span class="n">test2</span> <span class="ow">and</span> <span class="n">test3</span> <span class="ow">and</span> <span class="n">test4</span> <span class="ow">and</span> <span class="n">test5</span> <span class="ow">and</span> <span class="n">test6</span> 
+        <span class="ow">and</span> <span class="n">test7</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"All tests passed:"</span><span class="p">,</span> <span class="n">all_tests_passed</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</section>
+<section id="problem-5-8-dilute-solution">
+<h3>Problem 5.8: Dilute Solution<a class="headerlink" href="#problem-5-8-dilute-solution" title="Link to this heading">#</a></h3>
+<p>We want to dilute a solution by mixing it with a solvent. The mixing proportions are given in parts. The solution has a certain concentration, and after mixing it with the solvent, the concentration will be lowered.  We want to compute the new concentration of the solution after it is mixed.</p>
+<p>For example, consider having a solution that has a concentration of <span class="math notranslate nohighlight">\(0.5\)</span> g/L and mixing 2 parts of solution with  3 parts solvent. The resulting solution has <span class="math notranslate nohighlight">\( 2 + 3 = 5 \)</span> parts, of which 2 parts are the original solution. Therefore, the resulting concentration after dilution is <span class="math notranslate nohighlight">\(\frac{2}{5}\cdot 0.5 = 0.2\)</span> g/L.</p>
+<p>Write a function <code class="docutils literal notranslate"><span class="pre">dilute</span></code> with arguments <code class="docutils literal notranslate"><span class="pre">concentration</span></code>, <code class="docutils literal notranslate"><span class="pre">part_solution</span></code>, and <code class="docutils literal notranslate"><span class="pre">part_solvent</span></code> that returns the concentration of the diluted solution.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check</p>
+<p>Check your solution by following the instructions below and comparing your result with ours.</p>
+<ul class="simple">
+<li><p>Make a solution with 50 g/L of NaCl in water.</p></li>
+<li><p>Dilute 2 parts of the solution with 3 parts of water.</p></li>
+<li><p>Dilute it again by mixing 1 part of the previous solution with 4 parts of water.</p></li>
+<li><p>Dilute it again by mixing 9 parts of the previous solution with 1 part of water.</p></li>
+<li><p>The final concentration of the solution should be 3.6 g/L.</p></li>
+</ul>
+</div>
+</section>
+<section id="problem-5-9-profit-margin">
+<h3>Problem 5.9: Profit Margin<a class="headerlink" href="#problem-5-9-profit-margin" title="Link to this heading">#</a></h3>
+<p>Profit margin measures the percentage of revenue that remains as profit after costs. The profit margin is calculated as</p>
+<div class="math notranslate nohighlight">
+\[ \frac{r - c}{r} \]</div>
+<p>where <span class="math notranslate nohighlight">\(r\)</span> is the revenue and <span class="math notranslate nohighlight">\(c\)</span> is the cost.</p>
+<p>Create a function called <code class="docutils literal notranslate"><span class="pre">profit_margin</span></code> that receives two parameters, <code class="docutils literal notranslate"><span class="pre">cost</span></code> and <code class="docutils literal notranslate"><span class="pre">revenue</span></code>, and returns the profit margin as a percentage. The following companies would like to know how much profit margin they have made in the last year. Use the function to calculate the profit margin for each company. We use <code class="docutils literal notranslate"><span class="pre">10**9</span></code> for a billion.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Company</p></th>
+<th class="head"><p>Cost ($)</p></th>
+<th class="head"><p>Revenue ($)</p></th>
+<th class="head"><p>Profit Margin (%)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Lemonade stand inc.</p></td>
+<td><p>20</p></td>
+<td><p>40</p></td>
+<td><p>50</p></td>
+</tr>
+<tr class="row-odd"><td><p>Floormart</p></td>
+<td><p>30 billion</p></td>
+<td><p>31 billion</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p>Ztartup</p></td>
+<td><p>200000</p></td>
+<td><p>144000</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p>Orange Inc.</p></td>
+<td><p>60 billion</p></td>
+<td><p>83 billion</p></td>
+<td><p></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="problem-5-10-beam-deflection">
+<h3>Problem 5.10: Beam Deflection<a class="headerlink" href="#problem-5-10-beam-deflection" title="Link to this heading">#</a></h3>
+<p>The deflection of a beam is given by</p>
+<div class="math notranslate nohighlight">
+\[ D = \frac{M L^3}{3 \lambda I} \]</div>
+<p>where <span class="math notranslate nohighlight">\(D\)</span> is the deflection, <span class="math notranslate nohighlight">\(M\)</span> is the load, <span class="math notranslate nohighlight">\(L\)</span> is the length of the beam, <span class="math notranslate nohighlight">\(\lambda\)</span> is the modulus of elasticity, and <span class="math notranslate nohighlight">\(I\)</span> is the moment of inertia. The illustration below shows an unloaded and a loaded beam.</p>
+<div class="center responsive-image transparent-background" style="--width-desktop: 60%;">
+<p><img alt="Beam deflection drawing" src="../_images/w5_beam_deflection_themeaware.svg" /></p>
+</div>
+<p>Write a function that calculates the deflection of a beam. The function requirements are:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">beam_deflection.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">beam_deflection</span><span class="n">(length, load, modulus_of_elasticity, moment_of_inertia)</span></code></span></p>
+<p>Calculate the deflection of a beam under a load.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">length</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p>
+</td><td>
+<p>The length of the beam (m).</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">load</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p>
+</td><td>
+<p>The load applied to the beam (N).</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">modulus_of_elasticity</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p>
+</td><td>
+<p>The modulus of elasticity of the beam material (Pa).</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">moment_of_inertia</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p>
+</td><td>
+<p>The moment of inertia of the beam’s cross-section (m<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mi /><mn>4</mn></msup></mrow></math>).</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The deflection of the beam (m).</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>How to test this function? Consider first setting all parameters to 1 and calculate the expected result by hand. See if your function returns the same result.</p>
+<p>Now try some more realistic values: a load of 500 N (approximately 51 kg applied) applied to a 2 m long steel beam with a rectangular 5 cm x 10 cm cross section. Steel has a modulus of elasticity of <span class="math notranslate nohighlight">\(200 \times 10^9\)</span> Pa, and the moment of inertia for this profile is <span class="math notranslate nohighlight">\(I = \frac{bh^3}{12} = \frac{0.05 \cdot 0.1^3}{12} \approx 4.1667 \cdot 10^{-6}\ \mathrm{m}^4\)</span>.</p>
+<p>Your function should give a deflection of approximately 1.6 mm.</p>
+<div class="tip admonition">
+<p class="admonition-title">Tip</p>
+<p>To avoid spelling mistakes or errors in capitalization and punctuation, copy the text from this page and paste it into your code.</p>
+</div>
+</section>
+<section id="problem-5-11-wind-chill">
+<h3>Problem 5.11: Wind Chill<a class="headerlink" href="#problem-5-11-wind-chill" title="Link to this heading">#</a></h3>
+<p>Wind chill is the lowering of body temperature due to the flow of cool air. The perceived temperature is the <a class="reference external" href="https://en.wikipedia.org/wiki/Wind_chill">wind chill temperature</a> <span class="math notranslate nohighlight">\(T_{WC}\)</span>. The cooling effect depends on air temperature <span class="math notranslate nohighlight">\(T\)</span> and wind speed <span class="math notranslate nohighlight">\(v\)</span> with the formula:</p>
+<div class="math notranslate nohighlight">
+\[ T_{WC} = 13.12 + 0.6215 T - 11.37 v^{0.16} + 0.3965 T v^{0.16} \]</div>
+<p>where <span class="math notranslate nohighlight">\(T\)</span> is the temperature in degrees Celsius and <span class="math notranslate nohighlight">\(v\)</span> is the wind speed in km/h.</p>
+<p>Write a function that takes as input the actual temperature (in degrees Celsius) and the wind speed (in km/h).
+The function should return a string in the format
+<code class="docutils literal notranslate"><span class="pre">X</span> <span class="pre">degrees</span> <span class="pre">with</span> <span class="pre">Y</span> <span class="pre">km/h</span> <span class="pre">wind</span> <span class="pre">feels</span> <span class="pre">like</span> <span class="pre">Z</span> <span class="pre">degrees.</span></code>, where <code class="docutils literal notranslate"><span class="pre">X</span></code> is the actual temperature rounded to the nearest integer, <code class="docutils literal notranslate"><span class="pre">Y</span></code> is the wind speed rounded to the nearest integer, and <code class="docutils literal notranslate"><span class="pre">Z</span></code> is the perceived temperature rounded to the nearest integer.</p>
+<p>The expected behavior of the function is shown below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> wind_chill(-3.6, 25.6)
+'-4 degrees with 26 km/h wind feels like -11 degrees.'
+</span></pre></div></div></div>
+</div>
+<p>The function requirements are:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">wind_chill.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">wind_chill</span><span class="n">(temperature, windspeed)</span></code></span></p>
+<p>Calculate the wind chill index based on the temperature and wind speed.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">temperature</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p>
+</td><td>
+<p>The actual temperature in degrees Celsius.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">windspeed</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p>
+</td><td>
+<p>The wind speed in km/h.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p></li>
+</ul>
+</td><td>
+<p>A string describing the wind chill effect.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>Above, you can see how we specify the requirements for functions in this course. As explained in preparation, we show expected behavior in interactive mode, which you can recognize by the <code class="docutils literal notranslate"><span class="pre">&gt;&gt;&gt;</span></code> prompt. Function requirements are shown in a box with the name of the file in the frame above the box.</p>
+<p>To test your <code class="docutils literal notranslate"><span class="pre">wind_chill</span></code> function, we have provided test code in the file <a class="reference download internal" download="" href="../_downloads/26890590bea104e062fea0665b50fd78/test_wind_chill.py"><code class="xref download docutils literal notranslate"><span class="pre">test_wind_chill.py</span></code></a>. The test code imports your function and checks whether it works as expected, just as you practiced in the Buddy Exercise in Code 5.3. Download the file and place it in the same folder as your function file; otherwise, the import will not work.</p>
+<p>Run the test file to check your function. It runs four tests and reports the expected output and your function’s output when a test fails.</p>
+</section>
+<section id="problem-5-12-bacterial-growth">
+<h3>Problem 5.12: Bacterial Growth<a class="headerlink" href="#problem-5-12-bacterial-growth" title="Link to this heading">#</a></h3>
+<p>We grow bacteria in a closed container that can sustain a certain number of bacteria. To investigate bacterial growth, we use the model</p>
+<div class="math notranslate nohighlight">
+\[ \Delta N = r N \left(\frac{K - N}{K}\right) \]</div>
+<p>where <span class="math notranslate nohighlight">\(\Delta N\)</span> is the change in the number of bacteria from one hour to another, <span class="math notranslate nohighlight">\(r\)</span> is the hourly growth rate, <span class="math notranslate nohighlight">\(N\)</span> is the number of bacteria, and <span class="math notranslate nohighlight">\(K\)</span> is the maximum number of bacteria that can be in the container. The expression in the parentheses is the fraction of the container that is empty. So if no space is empty and <span class="math notranslate nohighlight">\(N = K\)</span> the number of bacteria will not increase further.</p>
+<p>Starting from an initial population, we want to know how many hours it will take for the bacteria to fill more than 90% of the container.</p>
+<p>Consider <span class="math notranslate nohighlight">\(N=100\)</span>, <span class="math notranslate nohighlight">\(r=0.1\)</span>, and <span class="math notranslate nohighlight">\(K=1000\)</span>. After one hour, the population will be 109, then approximately 118.7, 129.2, 140.4, and so on. The population will reach 90% of the maximum population after 44 hours.</p>
+<p>Create a file called <code class="docutils literal notranslate"><span class="pre">bacterial_growth.py</span></code>. In this file create a function with the following specifications:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">bacterial_growth.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">bacterial_growth</span><span class="n">(initial, growth_rate, max_bact)</span></code></span></p>
+<p>Simulates bacterial growth and returns the time taken to reach 90% of the maximum population.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">initial</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p>
+</td><td>
+<p>The initial number of bacteria.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">growth_rate</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p>
+</td><td>
+<p>The growth rate of the bacteria.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">max_bact</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p>
+</td><td>
+<p>The maximum population of the bacteria.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The number of hours for the bacteria to reach 90% of the maximum population.</p>
+<p>Returns -1 if the population does not reach 90% within one week.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>One expected output is shown below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> bacterial_growth(100.0, 0.1, 1000.0)
+44
+</span></pre></div></div></div>
+</div>
+<p>To test your function, we have provided test code in the file <a class="reference download internal" download="" href="../_downloads/fcc5189b3c3633326c72f3e3de38a79d/test_bacterial_growth.py"><code class="xref download docutils literal notranslate"><span class="pre">test_bacterial_growth.py</span></code></a>. This file contains only one test, so you may wonder whether it is worth using. However, it can catch simple mistakes such as misspelling the filename or the function name, so there is still value in using it.</p>
+</section>
+<section id="problem-5-13-which-fibonacci">
+<h3>Problem 5.13: Which Fibonacci?<a class="headerlink" href="#problem-5-13-which-fibonacci" title="Link to this heading">#</a></h3>
+<p>The Fibonacci sequence is a series of numbers where each number is the sum of the two preceding ones. The sequence starts as follows:</p>
+<div class="math notranslate nohighlight">
+\[ 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, \ldots \]</div>
+<p>Create a function <code class="docutils literal notranslate"><span class="pre">which_fibonacci</span></code> that takes an integer as input, and returns which position this integer has in the list of fibonacci numbers. If the number is not in the list, the function should return <code class="docutils literal notranslate"><span class="pre">-1</span></code>.</p>
+<p>To avoid ambiguities, you can assume the input is 2 or greater.</p>
+<p>For example, the number 5 is the 6<sup>th</sup> fibonacci number, so <code class="docutils literal notranslate"><span class="pre">which_fibonacci(5)</span></code> should return 6.
+Here are some additional examples:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> which_fibonacci(5)
+6
+>>> which_fibonacci(14)
+-1
+>>> which_fibonacci(14930352)
+37
+</span></pre></div></div></div>
+</div>
+<p>The function specifications are:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">which_fibonacci.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">which_fibonacci</span><span class="n">(n)</span></code></span></p>
+<p>Determines which Fibonacci number the input is.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">n</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span>, positive</p>
+</td><td>
+<p>The number we wish to test.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The position in the list of Fibonacci numbers. If it is not in the list, return <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">-</span><span class="mi">1</span></code></span>.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<h2>Solutions to Demo Tasks</h2><div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 5.1: Fall Duration</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">fall_duration</span><span class="p">(</span><span class="n">s</span><span class="p">):</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="mf">9.81</span>
+    <span class="n">t</span> <span class="o">=</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">s</span> <span class="o">/</span> <span class="n">g</span><span class="p">)</span> <span class="o">**</span> <span class="mf">0.5</span>
+    <span class="k">return</span> <span class="n">t</span>
+</pre></div>
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 5.2: Customized Greeting</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">customized_greeting</span><span class="p">(</span><span class="n">hours</span><span class="p">,</span> <span class="n">minutes</span><span class="p">):</span>
+    <span class="k">if</span> <span class="p">(</span><span class="n">hours</span> <span class="o">&lt;</span> <span class="mi">4</span><span class="p">)</span> <span class="ow">or</span> <span class="p">((</span><span class="n">hours</span> <span class="o">==</span> <span class="mi">4</span><span class="p">)</span> <span class="ow">and</span> <span class="p">(</span><span class="n">minutes</span> <span class="o">&lt;</span> <span class="mi">30</span><span class="p">)):</span>
+        <span class="n">greeting</span> <span class="o">=</span> <span class="s1">'Good night!'</span>
+    <span class="k">elif</span> <span class="p">(</span><span class="n">hours</span> <span class="o">&lt;</span> <span class="mi">12</span><span class="p">):</span>
+        <span class="n">greeting</span> <span class="o">=</span> <span class="s1">'Good morning!'</span>
+    <span class="k">elif</span> <span class="p">(</span><span class="n">hours</span> <span class="o">&lt;</span> <span class="mi">17</span><span class="p">)</span> <span class="ow">or</span> <span class="p">((</span><span class="n">hours</span> <span class="o">==</span> <span class="mi">17</span><span class="p">)</span> <span class="ow">and</span> <span class="p">(</span><span class="n">minutes</span> <span class="o">&lt;</span> <span class="mi">30</span><span class="p">)):</span>
+        <span class="n">greeting</span> <span class="o">=</span> <span class="s1">'Good afternoon!'</span>
+    <span class="k">elif</span> <span class="n">hours</span> <span class="o">&lt;</span> <span class="mi">23</span><span class="p">:</span>
+        <span class="n">greeting</span> <span class="o">=</span> <span class="s1">'Good evening!'</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">greeting</span> <span class="o">=</span> <span class="s1">'Good night!'</span>
+    <span class="k">return</span> <span class="n">greeting</span>
+</pre></div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="week05_prep.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 5: Preparation</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week05_closure.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 5: Closure</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-5-1-fall-duration">Demo 5.1: Fall Duration</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-5-2-customized-greeting">Demo 5.2: Customized Greeting</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-5-3-function-testing-buddy-exercise">Code 5.3: Function Testing (Buddy-Exercise)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-5-4-number-digits">Code 5.4: Number Digits</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-5-5-next-even">Code 5.5: Next Even</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-5-6-cylinder-volume">Code 5.6: Cylinder Volume</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-5-7-parts-to-ratio">Problem 5.7: Parts to Ratio</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-5-8-dilute-solution">Problem 5.8: Dilute Solution</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-5-9-profit-margin">Problem 5.9: Profit Margin</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-5-10-beam-deflection">Problem 5.10: Beam Deflection</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-5-11-wind-chill">Problem 5.11: Wind Chill</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-5-12-bacterial-growth">Problem 5.12: Bacterial Growth</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-5-13-which-fibonacci">Problem 5.13: Which Fibonacci?</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

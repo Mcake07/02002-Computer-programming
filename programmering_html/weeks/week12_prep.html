@@ -1,0 +1,1400 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 12: Preparation &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week12_prep';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 12: In-Class" href="week12_inclass.html" />
+    <link rel="prev" title="Week 12: Numpy and Matplotlib" href="../_scratch/w12.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 12: Preparation</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reading-material">Reading Material</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#copy-and-run">Copy-and-Run</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-1-numpy-array">Prep 12.1: NumPy Array</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-2-element-wise-operations">Prep 12.2: Element-Wise Operations</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-3-mathematical-operations">Prep 12.3: Mathematical Operations</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-4-boolean-operators">Prep 12.4: Boolean Operators</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-5-indexing">Prep 12.5: Indexing</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-6-mutability-and-preallocation">Prep 12.6: Mutability and Preallocation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-7-2d-arrays">Prep 12.7: 2D Arrays</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-8-matplotlib">Prep 12.8: Matplotlib</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#self-quiz">Self Quiz</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-1">Question 12.1</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-2">Question 12.2</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-3">Question 12.3</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-4">Question 12.4</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-5">Question 12.5</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-6">Question 12.6</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-7">Question 12.7</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-8">Question 12.8</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-9">Question 12.9</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-10">Question 12.10</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-11">Question 12.11</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-12">Question 12.12</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-13">Question 12.13</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-14">Question 12.14</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-15">Question 12.15</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-16">Question 12.16</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-17">Question 12.17</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-18">Question 12.18</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-19">Question 12.19</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-20">Question 12.20</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 12: Numpy and Matplotlib" src="../_images/w12.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-12-preparation">
+<h1>Week 12: Preparation<a class="headerlink" href="#week-12-preparation" title="Link to this heading">#</a></h1>
+
+<div class="panopto-wrapper">
+<div id="panopto-player-fe2df24e-ed02-4a14-9460-b50100c88fe8" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; box-sizing: border-box;">
+<div class="panopto-duration", style="display: none;">1:00</div>
+</div>
+</div>
+
+<script>
+initPanoptoPlayer("panopto-player-fe2df24e-ed02-4a14-9460-b50100c88fe8", "fe2df24e-ed02-4a14-9460-b50100c88fe8");
+</script>
+<br>
+<p>Before you continue with this week’s preparation, please visit <a class="reference internal" href="week11_closure.html#w11-closure"><span class="std std-ref">Week 11: Closure</span></a> and make sure that you:</p>
+<ul class="simple">
+<li><p>know the concepts listed in the syllabus, and</p></li>
+<li><p>have completed the checkpoint exercises.</p></li>
+</ul>
+<section id="reading-material">
+<h2>Reading Material<a class="headerlink" href="#reading-material" title="Link to this heading">#</a></h2>
+<p>In this course, we cover the very basics of NumPy and Matplotlib, and each of these libraries might require a course of its own.</p>
+<p>A good place to start is the <a class="reference external" href="https://numpy.org/doc/stable/user/absolute_beginners.html">NumPy <em>Absolute Beginners Tutorial</em></a>. Another good introduction to NumPy is provided by <a class="reference external" href="https://www.w3schools.com/python/numpy/numpy_intro.asp">W3Schools <em>Introduction to NumPy</em></a>.</p>
+<p>At W3Schools, you can also find a good <a class="reference external" href="https://www.w3schools.com/python/matplotlib_intro.asp"><em>Matplotlib Tutorial</em></a>. To get started with Matplotlib, you can also check the <a class="reference external" href="https://matplotlib.org/stable/users/explain/quick_start.html#quick-start">Matplotlib <em>Quick Start</em></a>. And to see what Matplotlib can do, check the <a class="reference external" href="https://matplotlib.org/stable/plot_types/index.html">Matplotlib <em>Plot Types</em></a>.</p>
+</section>
+<section id="copy-and-run">
+<h2>Copy-and-Run<a class="headerlink" href="#copy-and-run" title="Link to this heading">#</a></h2>
+<section id="prep-12-1-numpy-array">
+<h3>Prep 12.1: NumPy Array<a class="headerlink" href="#prep-12-1-numpy-array" title="Link to this heading">#</a></h3>
+<p>NumPy is a library for data analysis, and you will need to import it using <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span></code></span>. This week, we focus on the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">numpy</span><span class="o">.</span><span class="n">ndarray</span></code></span> class, which is designed for storing and manipulating numerical data in vectors (1D), matrices (2D) and higher-dimensional (ND) arrays. We call such arrays NumPy arrays.</p>
+<p>Try running the code below.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="n">a_list</span> <span class="o">=</span> <span class="p">[</span><span class="mf">13.5</span><span class="p">,</span> <span class="mf">0.6</span><span class="p">,</span> <span class="mf">40.1</span><span class="p">,</span> <span class="mf">20.2</span><span class="p">,</span> <span class="mf">15.8</span><span class="p">]</span>
+<span class="n">a_array</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">a_list</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">a_list</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">a_list</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a_array</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">a_array</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>The function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">()</span></code></span> creates a NumPy array from a list. Try to pass a tuple to <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">()</span></code></span> and see whether it will create a NumPy array.</p>
+<p>Now try creating this NumPy array.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">a_list</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]]</span>
+<span class="n">a_array</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">a_list</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>As you can see, not all lists can be converted to NumPy arrays. NumPy arrays have to be <em>homogeneous</em>. This means that all elements in the array have to be of the same type.</p>
+<p>Now try to create this NumPy array. Do you think it will work?</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">a_list</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'age'</span><span class="p">,</span> <span class="mf">15.5</span><span class="p">,</span> <span class="kc">True</span><span class="p">]</span>
+<span class="n">a_array</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">a_list</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a_array</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Notice that NumPy converted all elements to strings, just because one of the elements was a string.</p>
+<p>Now try predicting the output of the following code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">a_list</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mf">1.2</span><span class="p">,</span> <span class="kc">True</span><span class="p">]</span>
+<span class="n">a_array</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">a_list</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a_array</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>You can check the type of data stored in the NumPy array by accessing its <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">dtype</span></code></span> (data type) attribute. Try also printing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">type</span><span class="p">(</span><span class="n">a_array</span><span class="p">)</span></code></span> to see the difference between the type of the object and the data type of the array’s elements.</p>
+<p>NumPy arrays are designed to store numerical data. The most common data types are <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">int64</span></code></span> for integers, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">float64</span></code></span> for floating-point numbers, and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">bool</span></code></span> for boolean values.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">6</span><span class="p">])</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">3.0</span><span class="p">,</span> <span class="mf">6.1</span><span class="p">])</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="kc">True</span><span class="p">])</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>It is sometimes necessary to change the data type of the array. Try running this code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">array0</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">4.87</span><span class="p">,</span> <span class="mf">3.25</span><span class="p">,</span> <span class="mf">6.15</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">])</span>
+<span class="n">array1</span> <span class="o">=</span> <span class="n">array0</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+<span class="n">array2</span> <span class="o">=</span> <span class="n">array0</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">bool</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">array0</span><span class="p">,</span> <span class="n">array0</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">array1</span><span class="p">,</span> <span class="n">array1</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">array2</span><span class="p">,</span> <span class="n">array2</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
+
+</pre></div>
+</div>
+<p>As you can see, the method <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">astype</span><span class="p">()</span></code></span> returns a new array with the specified data type. The original array remains unchanged.</p>
+<p>Another important property of NumPy arrays is their size. You can check the size of the array by accessing its <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">size</span></code></span> attribute. Try running the following code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">8</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">12</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">size</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>For 1D arrays, the size is the same as the length. This will be different when working with 2D and ND arrays.</p>
+</section>
+<section id="prep-12-2-element-wise-operations">
+<h3>Prep 12.2: Element-Wise Operations<a class="headerlink" href="#prep-12-2-element-wise-operations" title="Link to this heading">#</a></h3>
+<p>Now try this code to compare the behavior of NumPy arrays and lists.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">a_list</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">15</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">25</span><span class="p">,</span> <span class="mi">20</span><span class="p">]</span>
+<span class="n">a_array</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">a_list</span><span class="p">)</span>
+
+<span class="n">b_list</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]</span>
+<span class="n">b_array</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">b_list</span><span class="p">)</span>
+
+<span class="n">c_list</span> <span class="o">=</span> <span class="n">a_list</span> <span class="o">+</span> <span class="n">b_list</span>
+<span class="n">c_array</span> <span class="o">=</span> <span class="n">a_array</span> <span class="o">+</span> <span class="n">b_array</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">c_list</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">c_array</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>As you can see, NumPy arrays overload the arithmetic operator <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">+</span></code></span> to perform element-wise addition. If you wanted to do the same with lists, you would have to use a for-loop.</p>
+<p>Write code where you try element-wise subtraction <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">-</span></code></span>, multiplication <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">*</span></code></span>, and division <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">/</span></code></span> on arrays <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a_array</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">b_array</span></code></span>. Also try integer division <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">//</span></code></span> and power <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">**</span></code></span>.</p>
+<p>Now run this code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">v</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">])</span>
+<span class="n">k</span> <span class="o">=</span> <span class="mi">100</span>
+<span class="n">a</span> <span class="o">=</span> <span class="n">v</span> <span class="o">+</span> <span class="n">k</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>As you can see, NumPy allows you to add a scalar to an array. Check whether you can also compute <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">k</span> <span class="o">+</span> <span class="n">v</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">v</span> <span class="o">-</span> <span class="n">k</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">k</span> <span class="o">*</span> <span class="n">v</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">v</span> <span class="o">/</span> <span class="n">k</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">k</span> <span class="o">//</span> <span class="n">v</span></code></span>, and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">k</span> <span class="o">**</span> <span class="n">v</span></code></span> for a scalar <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">k</span></code></span> and an array <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">v</span></code></span>.</p>
+<p>There are other functions that create NumPy arrays. Try to run the following code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">array1</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mf">1.5</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">array1</span><span class="p">)</span>
+
+<span class="n">array2</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">array2</span><span class="p">)</span>
+
+<span class="n">array3</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">array3</span><span class="p">)</span>
+
+<span class="n">array4</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">(</span><span class="mi">6</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">array4</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The arguments of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">arange</span></code></span> are <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">start</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">stop</span></code></span>, and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">step</span></code></span>. The arguments of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">linspace</span></code></span> are <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">start</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">stop</span></code></span>, and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">num</span></code></span>. Notice that the endpoint is not included in the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">arange</span></code></span> function, whereas it is included in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">linspace</span></code></span>.</p>
+</section>
+<section id="prep-12-3-mathematical-operations">
+<h3>Prep 12.3: Mathematical Operations<a class="headerlink" href="#prep-12-3-mathematical-operations" title="Link to this heading">#</a></h3>
+<p>Try running the following code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">0.5</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">1.5</span><span class="p">,</span> <span class="mi">2</span><span class="p">])</span>
+<span class="n">log_x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">log_x</span><span class="p">)</span>
+
+<span class="n">sqrt_x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">sqrt_x</span><span class="p">)</span>
+
+<span class="n">exp_x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">exp_x</span><span class="p">)</span>
+
+<span class="n">sin_x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">sin_x</span><span class="p">)</span>
+
+<span class="n">abs_x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">abs_x</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>As you can see, the NumPy library provides functions for many standard mathematical operations. Note that <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">log</span></code></span> is the natural logarithm. The logarithm with base 10 is <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">log10</span></code></span>.</p>
+<p>Now run this code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">grades</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">12</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">7</span><span class="p">])</span>
+<span class="n">grades_sum</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">grades</span><span class="p">)</span>
+<span class="n">grades_mean</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">grades</span><span class="p">)</span>
+<span class="n">grades_std</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">std</span><span class="p">(</span><span class="n">grades</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">grades_sum</span><span class="p">,</span> <span class="n">grades_mean</span><span class="p">,</span> <span class="n">grades_std</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Note that NumPy <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">std</span><span class="p">()</span></code></span>, given an array <span class="math notranslate nohighlight">\(x_1, x_2, ... , x_N\)</span>, returns <span class="math notranslate nohighlight">\(\mathrm{std}(x) = \sqrt{\frac{1}{N} \sum_i \left(x_i - \mathrm{mean}(x)\right)^2}\)</span>, which is the population standard deviation, while in some cases you might want to use the sample standard deviation where the denominator is <span class="math notranslate nohighlight">\(N-1\)</span> instead of <span class="math notranslate nohighlight">\(N\)</span>.</p>
+<p>Many NumPy functions are also available as methods of the array object. Compare the code block above with the code block below.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">grades</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">12</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">7</span><span class="p">])</span>
+<span class="n">grades_sum</span> <span class="o">=</span> <span class="n">grades</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="n">grades_mean</span> <span class="o">=</span> <span class="n">grades</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="n">grades_std</span> <span class="o">=</span> <span class="n">grades</span><span class="o">.</span><span class="n">std</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">grades_sum</span><span class="p">,</span> <span class="n">grades_mean</span><span class="p">,</span> <span class="n">grades_std</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>You can choose whether to use the function or the method, and you will see both in the code written by others.</p>
+</section>
+<section id="prep-12-4-boolean-operators">
+<h3>Prep 12.4: Boolean Operators<a class="headerlink" href="#prep-12-4-boolean-operators" title="Link to this heading">#</a></h3>
+<p>Now look at the following code, and try to predict the output.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sales_2022</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">3000</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">4000</span><span class="p">,</span> <span class="mi">2000</span><span class="p">,</span> <span class="mi">5000</span><span class="p">])</span>
+<span class="n">sales_2023</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">3200</span><span class="p">,</span> <span class="mi">1400</span><span class="p">,</span> <span class="mi">4200</span><span class="p">,</span> <span class="mi">1200</span><span class="p">,</span> <span class="mi">4400</span><span class="p">])</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">sales_2022</span> <span class="o">==</span> <span class="mi">2000</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">sales_2023</span> <span class="o">&gt;</span> <span class="n">sales_2022</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">sales_2023</span> <span class="o">&gt;</span> <span class="mi">2000</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>You can see that comparison operators are overloaded in NumPy arrays. The result of the comparison is an array of boolean values.</p>
+<p>Now try the following code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sales_2022</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">3000</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">4000</span><span class="p">,</span> <span class="mi">2000</span><span class="p">,</span> <span class="mi">5000</span><span class="p">])</span>
+<span class="n">sales_2023</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">3200</span><span class="p">,</span> <span class="mi">1400</span><span class="p">,</span> <span class="mi">4200</span><span class="p">,</span> <span class="mi">1200</span><span class="p">,</span> <span class="mi">4400</span><span class="p">])</span>
+
+<span class="n">good_sale</span> <span class="o">=</span> <span class="p">(</span><span class="n">sales_2023</span> <span class="o">&gt;</span> <span class="n">sales_2022</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">sales_2023</span> <span class="o">&gt;</span> <span class="mi">2000</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">good_sale</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The code above shows that the operator <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">&amp;</span></code></span> performs logical <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ow">and</span></code></span> but element-wise. Similarly, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">|</span></code></span> performs element-wise <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ow">or</span></code></span>, and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">~</span></code></span> performs element-wise <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ow">not</span></code></span>. Modify the code above to use the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">|</span></code></span> operator and check the result. Also try to use the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">~</span></code></span> operator, for example by printing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">~</span> <span class="n">good_sale</span></code></span>.</p>
+<p>If you perform mathematical operations on logical arrays, the value <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">False</span></code></span> is interpreted as a <span class=highlight><span></span><code class="docutils literal notranslate"><span class="mi">0</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">True</span></code></span> is interpreted as a <span class=highlight><span></span><code class="docutils literal notranslate"><span class="mi">1</span></code></span>. Perhaps the most important use of this is when <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span></code></span> counts the number of true values. For example, try printing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">good_sale</span><span class="p">)</span></code></span>.</p>
+</section>
+<section id="prep-12-5-indexing">
+<h3>Prep 12.5: Indexing<a class="headerlink" href="#prep-12-5-indexing" title="Link to this heading">#</a></h3>
+<p>Run the code below to see how you can access some elements of the NumPy array.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">student_heights</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">155</span><span class="p">,</span> <span class="mi">160</span><span class="p">,</span> <span class="mi">165</span><span class="p">,</span> <span class="mi">170</span><span class="p">,</span> <span class="mi">175</span><span class="p">,</span> <span class="mi">180</span><span class="p">,</span> <span class="mi">185</span><span class="p">,</span> <span class="mi">190</span><span class="p">,</span> <span class="mi">195</span><span class="p">])</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">student_heights</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">student_heights</span><span class="p">[</span><span class="mi">3</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">student_heights</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">student_heights</span><span class="p">[</span><span class="o">-</span><span class="mi">3</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">student_heights</span><span class="p">[</span><span class="mi">2</span><span class="p">:</span><span class="mi">5</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">student_heights</span><span class="p">[</span><span class="mi">1</span><span class="p">:</span><span class="o">-</span><span class="mi">2</span><span class="p">:</span><span class="mi">2</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">student_heights</span><span class="p">[:</span><span class="o">-</span><span class="mi">2</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">student_heights</span><span class="p">[::</span><span class="mi">2</span><span class="p">])</span>
+</pre></div>
+</div>
+<p>As you can see, NumPy arrays can be indexed and sliced just like lists and tuples.</p>
+<p>But NumPy arrays can be indexed in more ways than lists. Look at the code below and try to predict the output.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">student_heights</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">171</span><span class="p">,</span> <span class="mi">162</span><span class="p">,</span> <span class="mi">187</span><span class="p">,</span> <span class="mi">195</span><span class="p">,</span> <span class="mi">157</span><span class="p">,</span> <span class="mi">169</span><span class="p">,</span> <span class="mi">175</span><span class="p">,</span> <span class="mi">164</span><span class="p">,</span> <span class="mi">168</span><span class="p">])</span>
+<span class="n">indices</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">6</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">student_heights</span><span class="p">[</span><span class="n">indices</span><span class="p">])</span>
+</pre></div>
+</div>
+<p>As you can see, you can use a list of indices to access elements of the array. Test whether the code above would work if:</p>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">student_heights</span></code></span> was a list, for example <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">student_heights</span> <span class="o">=</span> <span class="p">[</span><span class="mi">171</span><span class="p">,</span> <span class="mi">162</span><span class="p">,</span> <span class="mi">187</span><span class="p">,</span> <span class="mi">195</span><span class="p">,</span> <span class="mi">157</span><span class="p">,</span> <span class="mi">169</span><span class="p">,</span> <span class="mi">175</span><span class="p">,</span> <span class="mi">164</span><span class="p">,</span> <span class="mi">168</span><span class="p">]</span></code></span>?</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">indices</span></code></span> was a NumPy array of integers, for example <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">indices</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">6</span><span class="p">])</span></code></span>?</p></li>
+<li><p>an element of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">indices</span></code></span> was a float, for example <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">indices</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">]</span></code></span>?</p></li>
+<li><p>an element of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">indices</span></code></span> was larger than the largest index of the array, for example <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">indices</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">9</span><span class="p">]</span></code></span>?</p></li>
+<li><p>the elements of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">indices</span></code></span> contained repetitions, for example <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">indices</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span></code></span>?</p></li>
+</ul>
+<p>There is yet another way to index NumPy arrays. Look at the code below and try to predict the output.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">student_heights</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">171</span><span class="p">,</span> <span class="mi">162</span><span class="p">,</span> <span class="mi">187</span><span class="p">,</span> <span class="mi">195</span><span class="p">,</span> <span class="mi">157</span><span class="p">,</span> <span class="mi">169</span><span class="p">,</span> <span class="mi">175</span><span class="p">,</span> <span class="mi">164</span><span class="p">,</span> <span class="mi">168</span><span class="p">])</span>
+<span class="n">is_female</span> <span class="o">=</span> <span class="p">[</span><span class="kc">True</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="kc">False</span><span class="p">]</span>
+<span class="n">female_heights</span> <span class="o">=</span> <span class="n">student_heights</span><span class="p">[</span><span class="n">is_female</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">female_heights</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>This is called <em>logical indexing</em>. Test whether logical indexing would work if:</p>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">student_heights</span></code></span> was a list, for example <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">student_heights</span> <span class="o">=</span> <span class="p">[</span><span class="mi">171</span><span class="p">,</span> <span class="mi">162</span><span class="p">,</span> <span class="mi">187</span><span class="p">,</span> <span class="mi">195</span><span class="p">,</span> <span class="mi">157</span><span class="p">,</span> <span class="mi">169</span><span class="p">,</span> <span class="mi">175</span><span class="p">,</span> <span class="mi">164</span><span class="p">,</span> <span class="mi">168</span><span class="p">]</span></code></span>?</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">is_female</span></code></span> was a NumPy array of booleans, for example <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">is_female</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="kc">True</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="kc">False</span><span class="p">])</span></code></span>?</p></li>
+<li><p>elements of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">is_female</span></code></span> were integers 0 and 1, for example <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">is_female</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span></code></span>?</p></li>
+<li><p>the number of elements in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">is_female</span></code></span> was different than the number of elements in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">student_heights</span></code></span>, for example <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">is_female</span> <span class="o">=</span> <span class="p">[</span><span class="kc">True</span><span class="p">,</span> <span class="kc">False</span><span class="p">]</span></code></span> or <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">is_female</span> <span class="o">=</span> <span class="mi">5</span> <span class="o">*</span> <span class="p">[</span><span class="kc">True</span><span class="p">,</span> <span class="kc">False</span><span class="p">]</span></code></span>?</p></li>
+</ul>
+<p>Logical indexing may be used to access elements of the array that satisfy some condition. For example, say you want to compute the average of a list of numbers, but you want to exclude the numbers smaller than 10. First consider how you would accomplish this without NumPy. Then check the code below to see the NumPy solution.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">18.9</span><span class="p">,</span> <span class="mf">12.8</span><span class="p">,</span> <span class="mf">9.7</span><span class="p">,</span> <span class="mf">6.8</span><span class="p">,</span> <span class="mf">15.2</span><span class="p">,</span> <span class="mf">17.5</span><span class="p">,</span> <span class="mf">13.7</span><span class="p">,</span> <span class="mf">11.1</span><span class="p">])</span>
+<span class="n">result</span> <span class="o">=</span> <span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="n">a</span> <span class="o">&gt;=</span> <span class="mi">10</span><span class="p">])</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">result</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>As you can see, NumPy allows you to write very compact code, but you still need to understand how the code is constructed. For the code above, answer the questions. Add print statements to the code to check your answers.</p>
+<ul class="simple">
+<li><p>What is the type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span></code></span>? What is the dtype of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span></code></span>? How many elements does <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span></code></span> have?</p></li>
+<li><p>What is the type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">&gt;=</span> <span class="mi">10</span></code></span>? What is the dtype of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">&gt;=</span> <span class="mi">10</span></code></span>? How many elements does <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">&gt;=</span> <span class="mi">10</span></code></span> have?</p></li>
+<li><p>What is the type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span><span class="p">[</span><span class="n">a</span> <span class="o">&gt;=</span> <span class="mi">10</span><span class="p">]</span></code></span>? What is the dtype of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span><span class="p">[</span><span class="n">a</span> <span class="o">&gt;=</span> <span class="mi">10</span><span class="p">]</span></code></span>? How many elements does <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span><span class="p">[</span><span class="n">a</span> <span class="o">&gt;=</span> <span class="mi">10</span><span class="p">]</span></code></span> have?</p></li>
+<li><p>What is the type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span><span class="p">[</span><span class="n">a</span> <span class="o">&gt;=</span> <span class="mi">10</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span></code></span>? What is the dtype of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span><span class="p">[</span><span class="n">a</span> <span class="o">&gt;=</span> <span class="mi">10</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span></code></span>? How many elements does <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span><span class="p">[</span><span class="n">a</span> <span class="o">&gt;=</span> <span class="mi">10</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span></code></span> have?</p></li>
+</ul>
+</section>
+<section id="prep-12-6-mutability-and-preallocation">
+<h3>Prep 12.6: Mutability and Preallocation<a class="headerlink" href="#prep-12-6-mutability-and-preallocation" title="Link to this heading">#</a></h3>
+<p>Let’s check whether NumPy arrays are mutable. Try to run the code below.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">numbers</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">])</span>
+<span class="n">numbers</span><span class="p">[</span><span class="mi">5</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1000</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">numbers</span><span class="p">)</span>
+<span class="n">test</span> <span class="o">=</span> <span class="n">numbers</span>
+<span class="n">test</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="mi">3</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="mi">190</span><span class="p">,</span> <span class="mi">188</span><span class="p">,</span> <span class="mi">159</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">numbers</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>As you can see, you can change the NumPy array after it has been created. This means that NumPy arrays are mutable.</p>
+<p>Let’s check whether you can also change the data type of a NumPy array. Try to change an element of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">numbers</span></code></span> to float, for example <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">numbers</span><span class="p">[</span><span class="mi">7</span><span class="p">]</span> <span class="o">=</span> <span class="mf">3.14</span></code></span>. What happens?</p>
+<p>As you can see, you can only change the values, but not the data type of the array.</p>
+<p>Look at the code below to see what you can do, if you need to keep both the original and the modified array.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">heights</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">160</span><span class="p">,</span> <span class="mi">175</span><span class="p">,</span> <span class="mi">184</span><span class="p">,</span> <span class="mi">159</span><span class="p">])</span>
+<span class="n">old_heights</span> <span class="o">=</span> <span class="n">heights</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span> 
+
+<span class="n">heights</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="mi">190</span>
+<span class="n">heights</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span> <span class="o">=</span> <span class="mi">187</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The updated heights are'</span><span class="p">,</span> <span class="n">heights</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The old heights were'</span><span class="p">,</span> <span class="n">old_heights</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Another important thing to remember is that you cannot change the size of the NumPy array after it has been created.</p>
+<p>When working with lists we have often used the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">append</span></code></span> method to add elements to the list, for example in a loop. Appending to a list does not create a new list, but appending to a NumPy array would always create a new array.</p>
+<p>Therefore, if you know that you need to populate the NumPy array in a loop, it is a good idea to create an array of the correct size before the loop, and then change its values in the loop. This is called <em>preallocation</em>.</p>
+<p>Try to run the code below to see how this works.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">value_0</span> <span class="o">=</span> <span class="mi">15</span>
+<span class="n">num_steps</span> <span class="o">=</span> <span class="mi">30</span>
+<span class="n">values</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">empty</span><span class="p">(</span><span class="n">num_steps</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">num_steps</span><span class="p">):</span>
+    <span class="n">values</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">value_0</span>
+    <span class="n">value_0</span> <span class="o">*=</span> <span class="mf">0.9</span>
+</pre></div>
+</div>
+<p>For the code above, answer the questions. Add print statements to the code so that you can check your answers.</p>
+<ul class="simple">
+<li><p>What is the type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span> before the loop? What is the dtype of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span> before the loop? How many elements does <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span> have before the loop? What are the values of elements in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span> before the loop?</p></li>
+<li><p>What is the type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span> after the loop? What is the dtype of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span> after the loop? How many elements does <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span> have after the loop? What are the values of elements in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span> after the loop?</p></li>
+</ul>
+</section>
+<section id="prep-12-7-2d-arrays">
+<h3>Prep 12.7: 2D Arrays<a class="headerlink" href="#prep-12-7-2d-arrays" title="Link to this heading">#</a></h3>
+<p>NumPy arrays can be multidimensional. Below, we define a 2D array (matrix) from a nested list. The elements in the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">precipitation</span></code></span> array are monthly precipitation in mm for Copenhagen, Bergen, Glasgow, and Cologne.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">precipitation</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([[</span><span class="mi">49</span><span class="p">,</span> <span class="mi">39</span><span class="p">,</span> <span class="mi">32</span><span class="p">,</span> <span class="mi">38</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">47</span><span class="p">,</span> <span class="mi">71</span><span class="p">,</span> <span class="mi">66</span><span class="p">,</span> <span class="mi">62</span><span class="p">,</span> <span class="mi">59</span><span class="p">,</span> <span class="mi">48</span><span class="p">,</span> <span class="mi">49</span><span class="p">],</span>
+                          <span class="p">[</span><span class="mi">179</span><span class="p">,</span> <span class="mi">139</span><span class="p">,</span> <span class="mi">109</span><span class="p">,</span> <span class="mi">140</span><span class="p">,</span> <span class="mi">83</span><span class="p">,</span> <span class="mi">126</span><span class="p">,</span> <span class="mi">141</span><span class="p">,</span> <span class="mi">167</span><span class="p">,</span> <span class="mi">228</span><span class="p">,</span> <span class="mi">236</span><span class="p">,</span> <span class="mi">207</span><span class="p">,</span> <span class="mi">203</span><span class="p">],</span>
+                          <span class="p">[</span><span class="mi">111</span><span class="p">,</span> <span class="mi">85</span><span class="p">,</span> <span class="mi">69</span><span class="p">,</span> <span class="mi">67</span><span class="p">,</span> <span class="mi">63</span><span class="p">,</span> <span class="mi">70</span><span class="p">,</span> <span class="mi">97</span><span class="p">,</span> <span class="mi">93</span><span class="p">,</span> <span class="mi">102</span><span class="p">,</span> <span class="mi">119</span><span class="p">,</span> <span class="mi">106</span><span class="p">,</span> <span class="mi">127</span><span class="p">],</span>
+                          <span class="p">[</span><span class="mi">56</span><span class="p">,</span> <span class="mi">51</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">52</span><span class="p">,</span> <span class="mi">55</span><span class="p">,</span> <span class="mi">79</span><span class="p">,</span> <span class="mi">66</span><span class="p">,</span> <span class="mi">83</span><span class="p">,</span> <span class="mi">58</span><span class="p">,</span> <span class="mi">54</span><span class="p">,</span> <span class="mi">59</span><span class="p">,</span> <span class="mi">55</span><span class="p">]])</span>
+</pre></div>
+</div>
+<p>Indexing in 2D arrays is similar to 1D, but you need to provide two indices. Try to run the code to see how this works, assuming you have the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">precipitation</span></code></span> array from the previous code block.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">precipitation</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="p">:])</span>  <span class="c1"># First row</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">precipitation</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="p">:])</span>  <span class="c1"># Third row</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">precipitation</span><span class="p">[:,</span> <span class="mi">3</span><span class="p">])</span>  <span class="c1"># Fourth column</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">precipitation</span><span class="p">[</span><span class="mi">3</span><span class="p">,</span> <span class="p">:</span><span class="mi">6</span><span class="p">])</span>  <span class="c1"># First six elements of the fourth row</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">precipitation</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">:])</span>  <span class="c1"># Elements from the fifth to the last of the third row</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">precipitation</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">5</span><span class="p">])</span>  <span class="c1"># Element in the third row and sixth column</span>
+</pre></div>
+</div>
+<p>Run this code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">precipitation</span><span class="o">.</span><span class="n">size</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">precipitation</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">precipitation</span><span class="o">.</span><span class="n">ndim</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The attribute <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ndim</span></code></span> returns the number of dimensions of the array. The attribute <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">shape</span></code></span> returns the dimensions of the array. The first element is the number of rows, and the second element is the number of columns. The attribute <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">size</span></code></span> returns the total number of elements in the array.</p>
+<p>Now look at the following code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">cities</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Copenhagen'</span><span class="p">,</span> <span class="s1">'Bergen'</span><span class="p">,</span> <span class="s1">'Glasgow'</span><span class="p">,</span> <span class="s1">'Cologne'</span><span class="p">]</span>
+<span class="n">yearly_precipitation</span> <span class="o">=</span> <span class="n">precipitation</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s1">'YEARLY PRECIPITATION'</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">cities</span><span class="p">)):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">cities</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">:</span><span class="s1">10</span><span class="si">}</span><span class="s1"> </span><span class="si">{</span><span class="n">yearly_precipitation</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">:</span><span class="s1">4</span><span class="si">}</span><span class="s1"> mm'</span><span class="p">)</span>   
+
+</pre></div>
+</div>
+<p>Print <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">yearly_precipitation</span></code></span>. What is its type, data type and size?</p>
+<p>Try computing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">precipitation</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span></code></span>. What is the result? What is the type, data type and size of the result?</p>
+<p>Try computing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">precipitation</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span></code></span>. What is the result? What is the type, data type and size of the result?</p>
+<p>When working with 2D arrays, many of the NumPy functions can be applied to the entire array, or to a specific axis. For example, you can compute the sum of all elements in the array, or the sum of elements in each row or column. Here, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">axis</span><span class="o">=</span><span class="mi">0</span></code></span> means that the function is applied to each column, and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">axis</span><span class="o">=</span><span class="mi">1</span></code></span> means that the function is applied to each row.</p>
+<p>Here is another similar example.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">months</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Jan'</span><span class="p">,</span> <span class="s1">'Feb'</span><span class="p">,</span> <span class="s1">'Mar'</span><span class="p">,</span> <span class="s1">'Apr'</span><span class="p">,</span> <span class="s1">'May'</span><span class="p">,</span> <span class="s1">'Jun'</span><span class="p">,</span> <span class="s1">'Jul'</span><span class="p">,</span> <span class="s1">'Aug'</span><span class="p">,</span> 
+          <span class="s1">'Sep'</span><span class="p">,</span> <span class="s1">'Oct'</span><span class="p">,</span> <span class="s1">'Nov'</span><span class="p">,</span> <span class="s1">'Dec'</span><span class="p">]</span>
+<span class="n">months_array</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">months</span><span class="p">)</span>
+<span class="n">min_val</span> <span class="o">=</span> <span class="n">precipitation</span><span class="o">.</span><span class="n">min</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">max_val</span> <span class="o">=</span> <span class="n">precipitation</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">min_mon</span> <span class="o">=</span> <span class="n">months_array</span><span class="p">[</span><span class="n">precipitation</span><span class="o">.</span><span class="n">argmin</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)]</span>
+<span class="n">max_mon</span> <span class="o">=</span> <span class="n">months_array</span><span class="p">[</span><span class="n">precipitation</span><span class="o">.</span><span class="n">argmax</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)]</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s1">'PRECIPITATION RANGE'</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">cities</span><span class="p">)):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">cities</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">}</span><span class="s1">: </span><span class="si">{</span><span class="n">min_val</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">}</span><span class="s1"> (</span><span class="si">{</span><span class="n">min_mon</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">}</span><span class="s1">) - </span><span class="si">{</span><span class="n">max_val</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">}</span><span class="s1"> (</span><span class="si">{</span><span class="n">max_mon</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">}</span><span class="s1">) mm'</span><span class="p">)</span>   
+</pre></div>
+</div>
+<p>It turns out that Copenhagen isn’t that bad when it comes to the amount of rain!</p>
+<p>Add print statements to the code above and print <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">min_val</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">precipitation</span><span class="o">.</span><span class="n">argmin</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span></code></span>, and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">min_mon</span></code></span>.</p>
+</section>
+<section id="prep-12-8-matplotlib">
+<h3>Prep 12.8: Matplotlib<a class="headerlink" href="#prep-12-8-matplotlib" title="Link to this heading">#</a></h3>
+<p>Matplotlib is a library for visualization of data. We will only show some basic plots: scatter plots and line plots. When you run Python code as a script, the plots will be displayed in a separate window. For all exercises you need to import the functions from Matplotlib using <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span></code></span>.</p>
+<p>Let’s look back at <a class="remove-link reference internal" href="week04_inclass.html#w04-demo-fish-population"><span class="std std-ref">Demo 4.1: Fish Population</span></a>, where you were given the model for the fish population growth</p>
+<div class="math notranslate nohighlight">
+\[ N_{\text{new}} = N_{\text{old}} + 0.25  N_{\text{old}} - 1000, \]</div>
+<p>and you were asked to print the fish population over 10 years, starting with 15000 fish. Below is a solution to the problem (we now use f-strings, which you did not know about when you solved the problem in week 4).</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">population</span> <span class="o">=</span> <span class="mi">15000</span>
+<span class="k">for</span> <span class="n">y</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">11</span><span class="p">):</span>
+    <span class="n">population</span> <span class="o">=</span> <span class="n">population</span> <span class="o">+</span> <span class="mf">0.25</span> <span class="o">*</span> <span class="n">population</span> <span class="o">-</span> <span class="mi">1000</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Year </span><span class="si">{</span><span class="n">y</span><span class="si">}</span><span class="s1">: population </span><span class="si">{</span><span class="n">population</span><span class="si">:</span><span class="s1">.2f</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>We’ll now change the code to <em>plot</em> the fish population instead of printing it. Try to run the code below.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="n">population</span> <span class="o">=</span> <span class="mi">15000</span>
+<span class="k">for</span> <span class="n">y</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">11</span><span class="p">):</span>
+    <span class="n">population</span> <span class="o">=</span> <span class="n">population</span> <span class="o">+</span> <span class="mf">0.25</span> <span class="o">*</span> <span class="n">population</span> <span class="o">-</span> <span class="mi">1000</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">population</span><span class="p">,</span> <span class="s1">'bo'</span><span class="p">)</span>   
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>With very small changes, we have created a visualization of the fish population. The three lines of code we changed do the following:</p>
+<ul class="simple">
+<li><p>Import the Matplotlib library.</p></li>
+<li><p>Plot one point in each iteration of the loop. The argument <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'bo'</span></code></span> means that the points are blue (<code class="docutils literal notranslate"><span class="pre">b</span></code>) circles (<code class="docutils literal notranslate"><span class="pre">o</span></code>). The point will be added to the current plot, and if there is no plot, a new one will be created.</p></li>
+<li><p>Show the plot when we have finished adding to it.</p></li>
+</ul>
+<p>In Matplotlib you can change the size of the plot window, the font and text size in the title and axis labels, the size and color and shape of the markers, which numbers are displayed on the axes, and many other things. There is no reason to try to remember all the options; you can always look them up when you need them.</p>
+<p>For the next plot, you will need the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">precipitation</span></code></span> array from earlier. Let us make a line plot with a few more options specified, comparing precipitation in the 4 cities.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">cities</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Copenhagen'</span><span class="p">,</span> <span class="s1">'Bergen'</span><span class="p">,</span> <span class="s1">'Glasgow'</span><span class="p">,</span> <span class="s1">'Cologne'</span><span class="p">]</span>
+<span class="n">months</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Jan'</span><span class="p">,</span> <span class="s1">'Feb'</span><span class="p">,</span> <span class="s1">'Mar'</span><span class="p">,</span> <span class="s1">'Apr'</span><span class="p">,</span> <span class="s1">'May'</span><span class="p">,</span> <span class="s1">'Jun'</span><span class="p">,</span> <span class="s1">'Jul'</span><span class="p">,</span> <span class="s1">'Aug'</span><span class="p">,</span> 
+          <span class="s1">'Sep'</span><span class="p">,</span> <span class="s1">'Oct'</span><span class="p">,</span> <span class="s1">'Nov'</span><span class="p">,</span> <span class="s1">'Dec'</span><span class="p">]</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">months</span><span class="p">,</span> <span class="n">precipitation</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">color</span><span class="o">=</span><span class="s1">'red'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">months</span><span class="p">,</span> <span class="n">precipitation</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="n">color</span><span class="o">=</span><span class="s1">'blue'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">months</span><span class="p">,</span> <span class="n">precipitation</span><span class="p">[</span><span class="mi">2</span><span class="p">],</span> <span class="n">color</span><span class="o">=</span><span class="s1">'green'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">months</span><span class="p">,</span> <span class="n">precipitation</span><span class="p">[</span><span class="mi">3</span><span class="p">],</span> <span class="n">color</span><span class="o">=</span><span class="s1">'orange'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">'Monthly precipitation in mm'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">'Month'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">cities</span><span class="p">,</span> <span class="n">loc</span><span class="o">=</span><span class="s1">'upper left'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">'Precipitation comparison'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylim</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">250</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">grid</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>Finally, let’s use NumPy and Matplotlib to plot the natural logarithm, square root and sine functions in the interval from 0.1 to 10.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">([</span><span class="s1">'log(x)'</span><span class="p">,</span> <span class="s1">'sqrt(x)'</span><span class="p">,</span> <span class="s1">'sin(x)'</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">'x'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">grid</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="self-quiz">
+<h2>Self Quiz<a class="headerlink" href="#self-quiz" title="Link to this heading">#</a></h2>
+<p>Assume that you have imported NumPy and Matplotlib as follows:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+</pre></div>
+</div>
+<div class="quiz"><section class="question" id="Question-12-1">
+<h3>Question 12.1<a class="headerlink" href="#Question-12-1" title="Link to this heading">#</a></h3>
+<p>Which of the following statements is correct?</p>
+<label><input type="radio" name="q0" value="0">
+<b class='option'>a)</b><p>NumPy is a library used to visualize data and make plots.</p>
+</label><label><input type="radio" name="q0" value="1">
+<b class='option'>b)</b><p>NumPy is a library used to perform mathematical operations on arrays.</p>
+</label><label><input type="radio" name="q0" value="2">
+<b class='option'>c)</b><p>NumPy is a library used to read and write files to the disk in an efficient way.</p>
+</label><label><input type="radio" name="q0" value="3">
+<b class='option'>d)</b><p>NumPy is a library used to handle strings and text in Python.</p>
+</label><div class="feedback" id="feedback-q0"></div></section>
+<section class="question" id="Question-12-2">
+<h3>Question 12.2<a class="headerlink" href="#Question-12-2" title="Link to this heading">#</a></h3>
+<p>What is the type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">heights</span></code></span> in the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">heights</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">156</span><span class="p">,</span> <span class="mi">167</span><span class="p">,</span> <span class="mi">178</span><span class="p">])</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q1" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span></code></span></p>
+</label><label><input type="radio" name="q1" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">tuple</span></code></span></p>
+</label><label><input type="radio" name="q1" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">numpy</span><span class="o">.</span><span class="n">ndarray</span></code></span></p>
+</label><label><input type="radio" name="q1" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">float64</span></code></span></p>
+</label><label><input type="radio" name="q1" value="4">
+<b class='option'>e)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">int64</span></code></span></p>
+</label><div class="feedback" id="feedback-q1"></div></section>
+<section class="question" id="Question-12-3">
+<h3>Question 12.3<a class="headerlink" href="#Question-12-3" title="Link to this heading">#</a></h3>
+<p>What is the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">dtype</span></code></span> attribute of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">heights</span></code></span> in the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">heights</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">156</span><span class="p">,</span> <span class="mi">167</span><span class="p">,</span> <span class="mi">178</span><span class="p">])</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q2" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span></code></span></p>
+</label><label><input type="radio" name="q2" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">tuple</span></code></span></p>
+</label><label><input type="radio" name="q2" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">numpy</span><span class="o">.</span><span class="n">ndarray</span></code></span></p>
+</label><label><input type="radio" name="q2" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">float64</span></code></span></p>
+</label><label><input type="radio" name="q2" value="4">
+<b class='option'>e)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">int64</span></code></span></p>
+</label><div class="feedback" id="feedback-q2"></div></section>
+<section class="question" id="Question-12-4">
+<h3>Question 12.4<a class="headerlink" href="#Question-12-4" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">12</span><span class="p">,</span> <span class="mf">14.5</span><span class="p">,</span> <span class="mi">10</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q3" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">np.array([12,</span> <span class="pre">14.5,</span> <span class="pre">10])</span></code></p>
+</label><label><input type="radio" name="q3" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">[12,</span> <span class="pre">14.5,</span> <span class="pre">10]</span></code></p>
+</label><label><input type="radio" name="q3" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">[12.</span>&#160; <span class="pre">14.5</span> <span class="pre">10.</span> <span class="pre">]</span></code></p>
+</label><label><input type="radio" name="q3" value="3">
+<b class='option'>d)</b><p><code class="docutils literal notranslate"><span class="pre">[12</span>&#160; <span class="pre">14.5</span>&#160;&#160; <span class="pre">10]</span></code></p>
+</label><div class="feedback" id="feedback-q3"></div></section>
+<section class="question" id="Question-12-5">
+<h3>Question 12.5<a class="headerlink" href="#Question-12-5" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">heights</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">156</span><span class="p">,</span> <span class="mi">167</span><span class="p">,</span> <span class="mi">178</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">heights</span> <span class="o">+</span> <span class="mi">100</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q4" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">[156</span> <span class="pre">167</span> <span class="pre">178]</span></code></p>
+</label><label><input type="radio" name="q4" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">[156</span> <span class="pre">167</span> <span class="pre">178</span> <span class="pre">100]</span></code></p>
+</label><label><input type="radio" name="q4" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">[256</span> <span class="pre">267</span> <span class="pre">278]</span></code></p>
+</label><label><input type="radio" name="q4" value="3">
+<b class='option'>d)</b><p><code class="docutils literal notranslate"><span class="pre">[[156</span> <span class="pre">167</span> <span class="pre">178],</span> <span class="pre">100]</span></code></p>
+</label><div class="feedback" id="feedback-q4"></div></section>
+<section class="question" id="Question-12-6">
+<h3>Question 12.6<a class="headerlink" href="#Question-12-6" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">])</span>
+<span class="n">y</span> <span class="o">=</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">y</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q5" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">[-2</span> <span class="pre">-1</span>&#160; <span class="pre">0</span>&#160; <span class="pre">1</span>&#160; <span class="pre">2]</span></code></p>
+</label><label><input type="radio" name="q5" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">[-3</span> <span class="pre">-1</span>&#160; <span class="pre">1</span>&#160; <span class="pre">3</span>&#160; <span class="pre">5]</span></code></p>
+</label><label><input type="radio" name="q5" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">[5</span> <span class="pre">2</span> <span class="pre">1</span> <span class="pre">2</span> <span class="pre">5]</span></code></p>
+</label><label><input type="radio" name="q5" value="3">
+<b class='option'>d)</b><p><code class="docutils literal notranslate"><span class="pre">[-1</span>&#160; <span class="pre">0</span>&#160; <span class="pre">1</span>&#160; <span class="pre">2</span>&#160; <span class="pre">3</span> <span class="pre">-1</span>&#160; <span class="pre">0</span>&#160; <span class="pre">1</span>&#160; <span class="pre">2</span>&#160; <span class="pre">3]</span></code></p>
+</label><div class="feedback" id="feedback-q5"></div></section>
+<section class="question" id="Question-12-7">
+<h3>Question 12.7<a class="headerlink" href="#Question-12-7" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">values</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">50</span><span class="p">,</span> <span class="mi">60</span><span class="p">])</span>
+<span class="n">indices</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">]</span>
+<span class="n">result</span> <span class="o">=</span> <span class="n">values</span><span class="p">[</span><span class="n">indices</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">result</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q6" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">[10</span> <span class="pre">30</span> <span class="pre">50]</span></code></p>
+</label><label><input type="radio" name="q6" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">[20</span> <span class="pre">40</span> <span class="pre">60]</span></code></p>
+</label><label><input type="radio" name="q6" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">[10</span> <span class="pre">20</span> <span class="pre">30]</span></code></p>
+</label><label><input type="radio" name="q6" value="3">
+<b class='option'>d)</b><p>A <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">TypeError</span></code></span> occurs</p>
+</label><div class="feedback" id="feedback-q6"></div></section>
+<section class="question" id="Question-12-8">
+<h3>Question 12.8<a class="headerlink" href="#Question-12-8" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">values</span> <span class="o">=</span> <span class="p">[</span><span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">50</span><span class="p">,</span> <span class="mi">60</span><span class="p">]</span>
+<span class="n">indices</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">])</span>
+<span class="n">result</span> <span class="o">=</span> <span class="n">values</span><span class="p">[</span><span class="n">indices</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">result</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q7" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">[10</span> <span class="pre">30</span> <span class="pre">50]</span></code></p>
+</label><label><input type="radio" name="q7" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">[20</span> <span class="pre">40</span> <span class="pre">60]</span></code></p>
+</label><label><input type="radio" name="q7" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">[10</span> <span class="pre">20</span> <span class="pre">30]</span></code></p>
+</label><label><input type="radio" name="q7" value="3">
+<b class='option'>d)</b><p>A <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">TypeError</span></code></span> occurs</p>
+</label><div class="feedback" id="feedback-q7"></div></section>
+<section class="question" id="Question-12-9">
+<h3>Question 12.9<a class="headerlink" href="#Question-12-9" title="Link to this heading">#</a></h3>
+<p>What is stored in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span></code></span> after running the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">a_bool</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="kc">True</span><span class="p">,</span> <span class="kc">False</span><span class="p">])</span>
+<span class="n">a_int</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">])</span>
+<span class="n">a</span> <span class="o">=</span> <span class="n">a_int</span><span class="p">[</span><span class="n">a_bool</span><span class="p">]</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q8" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">[0</span> <span class="pre">0]</span></code></p>
+</label><label><input type="radio" name="q8" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">[0]</span></code></p>
+</label><label><input type="radio" name="q8" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">[False</span>&#160; <span class="pre">True]</span></code></p>
+</label><label><input type="radio" name="q8" value="3">
+<b class='option'>d)</b><p><code class="docutils literal notranslate"><span class="pre">[False]</span></code></p>
+</label><div class="feedback" id="feedback-q8"></div></section>
+<section class="question" id="Question-12-10">
+<h3>Question 12.10<a class="headerlink" href="#Question-12-10" title="Link to this heading">#</a></h3>
+<p>What is the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">N</span></code></span> after running the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">3</span><span class="p">])</span>
+<span class="n">N</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">a</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q9" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="mi">0</span></code></span></p>
+</label><label><input type="radio" name="q9" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="mi">1</span></code></span></p>
+</label><label><input type="radio" name="q9" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="mi">2</span></code></span></p>
+</label><label><input type="radio" name="q9" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="mi">3</span></code></span></p>
+</label><label><input type="radio" name="q9" value="4">
+<b class='option'>e)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="mi">4</span></code></span></p>
+</label><div class="feedback" id="feedback-q9"></div></section>
+<section class="question" id="Question-12-11">
+<h3>Question 12.11<a class="headerlink" href="#Question-12-11" title="Link to this heading">#</a></h3>
+<p>Which of these does <em>not</em> return a NumPy array?</p>
+<label><input type="radio" name="q10" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">()</span></code></span></p>
+</label><label><input type="radio" name="q10" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">()</span></code></span></p>
+</label><label><input type="radio" name="q10" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">()</span></code></span></p>
+</label><label><input type="radio" name="q10" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">shape</span><span class="p">()</span></code></span></p>
+</label><div class="feedback" id="feedback-q10"></div></section>
+<section class="question" id="Question-12-12">
+<h3>Question 12.12<a class="headerlink" href="#Question-12-12" title="Link to this heading">#</a></h3>
+<p>An array is given by <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">172</span><span class="p">,</span> <span class="o">-</span><span class="mi">99</span><span class="p">,</span> <span class="mi">163</span><span class="p">,</span> <span class="o">-</span><span class="mi">99</span><span class="p">,</span> <span class="mi">179</span><span class="p">])</span></code></span>. We want to create a new array <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">b</span></code></span> containing only positive values from <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span></code></span>. How can we do this?</p>
+<label><input type="radio" name="q11" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">b</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">a</span><span class="o">&lt;</span><span class="mi">0</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q11" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">b</span> <span class="o">=</span> <span class="n">a</span><span class="p">[</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">]</span></code></span></p>
+</label><label><input type="radio" name="q11" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">b</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">positive</span><span class="p">(</span><span class="n">a</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q11" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">b</span> <span class="o">=</span> <span class="n">a</span><span class="p">[</span><span class="n">a</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">]</span></code></span></p>
+</label><div class="feedback" id="feedback-q11"></div></section>
+<section class="question" id="Question-12-13">
+<h3>Question 12.13<a class="headerlink" href="#Question-12-13" title="Link to this heading">#</a></h3>
+<p>Which line will define <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">y</span></code></span> with the same value as the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">y</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">):</span>
+    <span class="n">y</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">i</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">y</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">y</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q12" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">y</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span></code></span></p>
+</label><label><input type="radio" name="q12" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">y</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span></code></span></p>
+</label><label><input type="radio" name="q12" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">y</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span></code></span></p>
+</label><label><input type="radio" name="q12" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">y</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span></code></span></p>
+</label><div class="feedback" id="feedback-q12"></div></section>
+<section class="question" id="Question-12-14">
+<h3>Question 12.14<a class="headerlink" href="#Question-12-14" title="Link to this heading">#</a></h3>
+<p>A variable is defined by <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span></code></span>. What is an equivalent way of defining <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span></code></span>?</p>
+<label><input type="radio" name="q13" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span></code></span></p>
+</label><label><input type="radio" name="q13" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">1.</span><span class="p">,</span> <span class="mf">1.</span><span class="p">,</span> <span class="mf">1.</span><span class="p">,</span> <span class="mf">1.</span><span class="p">])</span></code></span></p>
+</label><label><input type="radio" name="q13" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q13" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span></code></span></p>
+</label><div class="feedback" id="feedback-q13"></div></section>
+<section class="question" id="Question-12-15">
+<h3>Question 12.15<a class="headerlink" href="#Question-12-15" title="Link to this heading">#</a></h3>
+<p>What is printed after running the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">])</span>
+<span class="n">b</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">b</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q14" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">3.0</span></code></p>
+</label><label><input type="radio" name="q14" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">6.0</span></code></p>
+</label><label><input type="radio" name="q14" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">True</span></code></p>
+</label><label><input type="radio" name="q14" value="3">
+<b class='option'>d)</b><p><code class="docutils literal notranslate"><span class="pre">1.0</span></code></p>
+</label><div class="feedback" id="feedback-q14"></div></section>
+<section class="question" id="Question-12-16">
+<h3>Question 12.16<a class="headerlink" href="#Question-12-16" title="Link to this heading">#</a></h3>
+<p>What is stored in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">valid</span></code></span> after running the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">values</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="o">-</span><span class="mi">4</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="mi">8</span><span class="p">])</span>
+<span class="n">valid</span> <span class="o">=</span> <span class="p">(</span><span class="n">values</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">values</span> <span class="o">&lt;</span> <span class="mi">10</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q15" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">[-4</span>&#160; <span class="pre">6</span> <span class="pre">-2</span> <span class="pre">12</span> <span class="pre">16</span>&#160; <span class="pre">8]</span></code></p>
+</label><label><input type="radio" name="q15" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">[6</span> <span class="pre">8]</span></code></p>
+</label><label><input type="radio" name="q15" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">[1,</span> <span class="pre">5]</span></code></p>
+</label><label><input type="radio" name="q15" value="3">
+<b class='option'>d)</b><p><code class="docutils literal notranslate"><span class="pre">[False</span>&#160; <span class="pre">True</span> <span class="pre">False</span> <span class="pre">False</span> <span class="pre">False</span>&#160; <span class="pre">True]</span></code></p>
+</label><label><input type="radio" name="q15" value="4">
+<b class='option'>e)</b><p><code class="docutils literal notranslate"><span class="pre">[False</span>&#160; <span class="pre">True</span> <span class="pre">False</span>&#160; <span class="pre">True</span>&#160; <span class="pre">True</span>&#160; <span class="pre">True]</span></code></p>
+</label><div class="feedback" id="feedback-q15"></div></section>
+<section class="question" id="Question-12-17">
+<h3>Question 12.17<a class="headerlink" href="#Question-12-17" title="Link to this heading">#</a></h3>
+<p>What is stored in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">b</span></code></span> after running the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">])</span>
+<span class="n">b</span> <span class="o">=</span> <span class="n">a</span>
+<span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="mi">100</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q16" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">[1</span> <span class="pre">2</span> <span class="pre">3</span> <span class="pre">4]</span></code></p>
+</label><label><input type="radio" name="q16" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">[100</span>&#160;&#160; <span class="pre">2</span>&#160;&#160; <span class="pre">3</span>&#160;&#160; <span class="pre">4]</span></code></p>
+</label><label><input type="radio" name="q16" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">[</span>&#160; <span class="pre">1</span> <span class="pre">100</span>&#160;&#160; <span class="pre">3</span>&#160;&#160; <span class="pre">4]</span></code></p>
+</label><label><input type="radio" name="q16" value="3">
+<b class='option'>d)</b><p><code class="docutils literal notranslate"><span class="pre">[</span>&#160; <span class="pre">1</span>&#160;&#160; <span class="pre">2</span>&#160;&#160; <span class="pre">3</span> <span class="pre">100]</span></code></p>
+</label><div class="feedback" id="feedback-q16"></div></section>
+<section class="question" id="Question-12-18">
+<h3>Question 12.18<a class="headerlink" href="#Question-12-18" title="Link to this heading">#</a></h3>
+<p>What is printed when running the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">m</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">],</span> <span class="p">[</span><span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">],</span> <span class="p">[</span><span class="mi">9</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">12</span><span class="p">]])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">m</span><span class="p">[:,</span> <span class="mi">0</span><span class="p">])</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q17" value="0">
+<b class='option'>a)</b><p><code class="docutils literal notranslate"><span class="pre">[1</span> <span class="pre">2</span> <span class="pre">3</span> <span class="pre">4]</span></code></p>
+</label><label><input type="radio" name="q17" value="1">
+<b class='option'>b)</b><p><code class="docutils literal notranslate"><span class="pre">1</span></code></p>
+</label><label><input type="radio" name="q17" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">[1]</span></code></p>
+</label><label><input type="radio" name="q17" value="3">
+<b class='option'>d)</b><p><code class="docutils literal notranslate"><span class="pre">[1</span> <span class="pre">5</span> <span class="pre">9]</span></code></p>
+</label><div class="feedback" id="feedback-q17"></div></section>
+<section class="question" id="Question-12-19">
+<h3>Question 12.19<a class="headerlink" href="#Question-12-19" title="Link to this heading">#</a></h3>
+<p>What most accurately describes the plot produced by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">):</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">i</span><span class="p">,</span> <span class="n">i</span><span class="p">,</span> <span class="s1">'o'</span><span class="p">)</span>   
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q18" value="0">
+<b class='option'>a)</b><p>The plot consists of 5 points arranged in a horizontal pattern.</p>
+</label><label><input type="radio" name="q18" value="1">
+<b class='option'>b)</b><p>The plot consists of 5 points arranged in a diagonal pattern.</p>
+</label><label><input type="radio" name="q18" value="2">
+<b class='option'>c)</b><p>The plot consists of one horizontal line.</p>
+</label><label><input type="radio" name="q18" value="3">
+<b class='option'>d)</b><p>The plot consists of one vertical line.</p>
+</label><div class="feedback" id="feedback-q18"></div></section>
+<section class="question" id="Question-12-20">
+<h3>Question 12.20<a class="headerlink" href="#Question-12-20" title="Link to this heading">#</a></h3>
+<p>What most accurately describes the plot produced by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="n">y</span> <span class="o">=</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q19" value="0">
+<b class='option'>a)</b><p>The plot consists of 5 points which, if connected, would form a parabola.</p>
+</label><label><input type="radio" name="q19" value="1">
+<b class='option'>b)</b><p>The plot shows a curve that looks like a parabola.</p>
+</label><label><input type="radio" name="q19" value="2">
+<b class='option'>c)</b><p>The plot shows a line with a slope of 2.</p>
+</label><label><input type="radio" name="q19" value="3">
+<b class='option'>d)</b><p>The plot shows a horizontal line at y=2.</p>
+</label><div class="feedback" id="feedback-q19"></div></section>
+
+        <button class="check-quiz-button" onclick="checkQuiz(this, [4, 4, 1, 2, 2, 2, 4, 1, 4, 4, 1, 1, 2, 4, 1, 2, 2, 1, 4, 4])">Check answers</button> 
+        <button onclick="resetQuiz(this)">Reset</button>
+        <div class="feedback" id="quiz-feedback"></div>
+        </div>    
+        </section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../_scratch/w12.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 12: Numpy and Matplotlib</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week12_inclass.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 12: In-Class</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reading-material">Reading Material</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#copy-and-run">Copy-and-Run</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-1-numpy-array">Prep 12.1: NumPy Array</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-2-element-wise-operations">Prep 12.2: Element-Wise Operations</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-3-mathematical-operations">Prep 12.3: Mathematical Operations</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-4-boolean-operators">Prep 12.4: Boolean Operators</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-5-indexing">Prep 12.5: Indexing</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-6-mutability-and-preallocation">Prep 12.6: Mutability and Preallocation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-7-2d-arrays">Prep 12.7: 2D Arrays</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-12-8-matplotlib">Prep 12.8: Matplotlib</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#self-quiz">Self Quiz</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-1">Question 12.1</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-2">Question 12.2</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-3">Question 12.3</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-4">Question 12.4</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-5">Question 12.5</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-6">Question 12.6</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-7">Question 12.7</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-8">Question 12.8</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-9">Question 12.9</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-10">Question 12.10</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-11">Question 12.11</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-12">Question 12.12</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-13">Question 12.13</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-14">Question 12.14</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-15">Question 12.15</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-16">Question 12.16</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-17">Question 12.17</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-18">Question 12.18</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-19">Question 12.19</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-12-20">Question 12.20</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,1006 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 12: In-Class &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week12_inclass';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 12: Closure" href="week12_closure.html" />
+    <link rel="prev" title="Week 12: Preparation" href="week12_prep.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 12: In-Class</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-12-1-smooth-curve">Demo 12.1: Smooth Curve</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-12-2-powers-of-2">Code 12.2: Powers of 2</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-12-3-months-with-more-than-d-days">Code 12.3: Months with More than <code class="docutils literal notranslate"><span class="pre">d</span></code> Days</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-12-4-math-functions">Code 12.4: Math Functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-12-5-counting-integers">Code 12.5: Counting Integers</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-12-6-is-the-cpr-number-valid">Problem 12.6: Is the CPR Number Valid?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-12-7-growth-curve-of-bacteria">Problem 12.7: Growth Curve of Bacteria</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-12-8-flowering-plants">Problem 12.8: Flowering Plants</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 12: Numpy and Matplotlib" src="../_images/w12.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-12-in-class">
+<h1>Week 12: In-Class<a class="headerlink" href="#week-12-in-class" title="Link to this heading">#</a></h1>
+<section id="demo">
+<h2>Demo<a class="headerlink" href="#demo" title="Link to this heading">#</a></h2>
+<section id="demo-12-1-smooth-curve">
+<h3>Demo 12.1: Smooth Curve<a class="headerlink" href="#demo-12-1-smooth-curve" title="Link to this heading">#</a></h3>
+<p>A closed curve is represented using a sequence of 2D points <span class="math notranslate nohighlight">\(\mathbf{p}_i\)</span>, <span class="math notranslate nohighlight">\(i = 1, . . . , n\)</span> connected by line segments, where the last point is connected to the first point. The curve is smoothed by moving every curve point <span class="math notranslate nohighlight">\(\mathbf{p}_i\)</span> in the direction of the average of its two neighbors.
+The coordinates for the smoothed curve are computed as</p>
+<div class="math notranslate nohighlight">
+\[
+\mathbf{s}_i = (1-\alpha)\mathbf{p}_i + \alpha \frac{\mathbf{p}_{i-1} + \mathbf{p}_{i+1}}{2}
+\]</div>
+<p>for <span class="math notranslate nohighlight">\(i = 2, . . . , n−1\)</span>. For the first and last points in the curve, the smoothing is done similarly, taking into account that the curve is closed (i.e., <span class="math notranslate nohighlight">\(\mathbf{p}_n\)</span> is a neighbor of <span class="math notranslate nohighlight">\(\mathbf{p}_1\)</span>, and <span class="math notranslate nohighlight">\(\mathbf{p}_1\)</span> is a neighbor of <span class="math notranslate nohighlight">\(\mathbf{p}_n\)</span>).</p>
+<p>The parameter <span class="math notranslate nohighlight">\(\alpha\)</span> controls the strength of the smoothing and is usually between <span class="math notranslate nohighlight">\(0.1\)</span> and <span class="math notranslate nohighlight">\(0.5\)</span>.</p>
+<p>An example of the original and smoothed curves is shown below for <span class="math notranslate nohighlight">\(\alpha = 0.5\)</span>.</p>
+<div class="center" style="width: 60%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-.5 0.5 45 17">
+  <g transform="translate(0,17) scale(1,-1)" vector-effect="non-scaling-stroke">
+    <polyline points="24,12 40,16 36,8 44,4 28,0 18,4 12,0 0,4 8,12 4,16 24,12"
+              fill="none" stroke="#3b6ea5" stroke-width="0.3"/>
+    <polyline points="23,14 35,13 39,9 38,4 29.5,2 19,2 10.5,2 5,5 5,11 10,14 23,14"
+              fill="none" stroke="#b04a4a" stroke-width="0.3"/>
+  </g>
+  <g>
+    <rect x="13.5" y="6.5" width="13" height="5"
+          fill="var(--pst-color-surface)" fill-opacity="0.2"
+          stroke="var(--pst-color-text-muted)" stroke-width="0.1" rx="0.3"/>
+    <line x1="14.5" y1="8" x2="18.5" y2="8" stroke="#3b6ea5" stroke-width="0.3"/>
+    <text x="19.2" y="8.5" fill="var(--pst-color-text-base)" font-size="1.2">Original</text>
+    <line x1="14.5" y1="10" x2="18.5" y2="10" stroke="#b04a4a" stroke-width="0.3"/>
+    <text x="19.2" y="10.5" fill="var(--pst-color-text-base)" font-size="1.2">Smoothed</text>
+  </g>
+</svg>
+</div><div class="task admonition">
+<p class="admonition-title">Problem Analysis</p>
+<p>Consider a curve with the points</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\mathbf{P} = \begin{bmatrix} \mathbf{p}_1 &amp; \mathbf{p}_2 &amp; \dots &amp; \mathbf{p}_{10} \end{bmatrix} = 
+\begin{bmatrix}
+24 &amp; 40 &amp; 36 &amp; 44 &amp; 28 &amp; 18 &amp; 12 &amp; 0 &amp; 8 &amp; 4 \\
+12 &amp; 16 &amp; 8 &amp; 4 &amp; 0 &amp; 4 &amp; 0 &amp; 4 &amp; 12 &amp; 16
+\end{bmatrix},
+\end{split}\]</div>
+<p>and the smoothing parameter <span class="math notranslate nohighlight">\(\alpha = 0.5\)</span>.</p>
+<p>What are the coordinates of <span class="math notranslate nohighlight">\(\mathbf{s}_1\)</span> and <span class="math notranslate nohighlight">\(\mathbf{s}_2\)</span>?</p>
+<table class="poll">
+<thead><tr>
+<td style="text-align: center;">
+<p><span class="math notranslate nohighlight">\(\mathbf{s}_1\)</span></p>
+</td>
+<td style="text-align: center;">
+<p><span class="math notranslate nohighlight">\(\mathbf{s}_2\)</span></p>
+</td>
+</tr></thead>
+    <tbody>
+        <tr>
+            <td><input type="text" placeholder="..." style="width: 80px;"></td>
+            <td><input type="text" placeholder="..." style="width: 80px;"></td>
+        </tr>
+        <tr>
+            <td><input type="text" placeholder="..." style="width: 80px;"></td>
+            <td><input type="text" placeholder="..." style="width: 80px;"></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div class=" demo  dropdown admonition">
+<p class="admonition-title"> Demo</p>
+<p>Write a function that takes as input a 2D NumPy array of shape <span class=highlight><span></span><code class="docutils literal notranslate"><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">n</span><span class="p">)</span></code></span> containing the coordinates of the curve and a scalar <span class="math notranslate nohighlight">\(\alpha\)</span>. The function should return a 2D array of the same shape as the input, containing the smoothed points.</p>
+<p>Test your function by plotting the original curve and the smoothed curve and comparing your plot with the illustration above.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> P = np.array([[24, 40, 36, 44, 28, 18, 12, 0,  8,  4],
+...               [12, 16,  8,  4,  0,  4,  0, 4, 12, 16]])
+>>> smooth_curve(P, 0.5)
+array([[23. , 35. , 39. , 38. , 29.5, 19. , 10.5,  5. ,  5. , 10. ],
+       [14. , 13. ,  9. ,  4. ,  2. ,  2. ,  2. ,  5. , 11. , 14. ]])
+</span></pre></div></div></div>
+</div>
+<p>The filename and requirements are in the box below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">smooth_curve.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">smooth_curve</span><span class="n">(P, alpha)</span></code></span></p>
+<p>Compute the smoothed curve</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">P</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">numpy</span><span class="o">.</span><span class="n">ndarray</span></code></span></p>
+</td><td>
+<p>A numpy array of shape (2, n) containing the points of a curve. (n&gt;=3)</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">alpha</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p>
+</td><td>
+<p>The smoothing parameter.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">numpy</span><span class="o">.</span><span class="n">ndarray</span></code></span></p></li>
+</ul>
+</td><td>
+<p>A numpy array of shape (2, n) containing the smoothed curve</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>You can also use the following script to check your function <a class="reference download internal" download="" href="../_downloads/352c6faff45389e46f106435d1ec1e6c/test_smooth_curve.py"><code class="xref download docutils literal notranslate"><span class="pre">test_smooth_curve.py</span></code></a>. If your function fails the test in this script, it <em>would</em> also fail if you could hand it in.</p>
+</div>
+</section>
+</section>
+<section id="coding-practice">
+<h2>Coding Practice<a class="headerlink" href="#coding-practice" title="Link to this heading">#</a></h2>
+<section id="code-12-2-powers-of-2">
+<h3>Code 12.2: Powers of 2<a class="headerlink" href="#code-12-2-powers-of-2" title="Link to this heading">#</a></h3>
+<p>In <a class="reference internal" href="week06_inclass.html#w6-powers-of-2"><span class="std std-ref">Code 6.4: Powers of 2</span></a> you wrote code which created a list with the first <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">n</span></code></span> powers of 2. Let’s write code to do the same, but in a <em>single line</em>, using NumPy.</p>
+<p>You should write code that, given an integer <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">n</span></code></span>, computes a NumPy array of the first <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">n</span></code></span> powers of 2. For example, for <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">n</span> <span class="o">=</span> <span class="mi">4</span></code></span> the array should contain the values <span class="math notranslate nohighlight">\(2^1\)</span>, <span class="math notranslate nohighlight">\(2^2\)</span>, <span class="math notranslate nohighlight">\(2^3\)</span>, <span class="math notranslate nohighlight">\(2^4\)</span>, so the array should be <code class="docutils literal notranslate"><span class="pre">[2,</span> <span class="pre">4,</span> <span class="pre">8,</span> <span class="pre">16]</span></code>. Test your code with <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">n</span> <span class="o">=</span> <span class="mi">1</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">n</span> <span class="o">=</span> <span class="mi">4</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">n</span> <span class="o">=</span> <span class="mi">10</span></code></span>.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>You need to make an array which contains the exponents [1, 2, 3, …, n]. Then use the power operator <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">**</span></code></span>. It works element-wise, so even if the base is a scalar (a single number), the output will be an array!</p>
+</div>
+</section>
+<section id="code-12-3-months-with-more-than-d-days">
+<h3>Code 12.3: Months with More than <code class="docutils literal notranslate"><span class="pre">d</span></code> Days<a class="headerlink" href="#code-12-3-months-with-more-than-d-days" title="Link to this heading">#</a></h3>
+<p>You are given the following NumPy arrays.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">months</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="s1">'Jan'</span><span class="p">,</span> <span class="s1">'Feb'</span><span class="p">,</span> <span class="s1">'Mar'</span><span class="p">,</span> <span class="s1">'Apr'</span><span class="p">,</span> <span class="s1">'May'</span><span class="p">,</span> <span class="s1">'Jun'</span><span class="p">,</span> <span class="s1">'Jul'</span><span class="p">,</span> <span class="s1">'Aug'</span><span class="p">,</span> <span class="s1">'Sep'</span><span class="p">,</span> <span class="s1">'Oct'</span><span class="p">,</span> <span class="s1">'Nov'</span><span class="p">,</span> <span class="s1">'Dec'</span><span class="p">])</span>
+<span class="n">days</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">31</span><span class="p">,</span> <span class="mi">28</span><span class="p">,</span> <span class="mi">31</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">31</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">31</span><span class="p">,</span> <span class="mi">31</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">31</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">31</span><span class="p">])</span>
+</pre></div>
+</div>
+<p>You should write code that, given a number <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">d</span></code></span>, creates a new NumPy array, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">months_with_more_than_d_days</span></code></span>, containing the names of all months that have more than <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">d</span></code></span> days. For example, for <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">d</span> <span class="o">=</span> <span class="mi">30</span></code></span>, the array should contain:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>['Jan' 'Mar' 'May' 'Jul' 'Aug' 'Oct' 'Dec']
+</pre></div>
+</div>
+</div>
+</div>
+<p>Also try it for <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">d</span> <span class="o">=</span> <span class="mi">31</span></code></span> and confirm that the array is empty.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Compare <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">days</span></code></span> with <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">d</span></code></span> using an inequality to create a boolean array. Then use logical indexing on <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">months</span></code></span>.</p>
+</div>
+</section>
+<section id="code-12-4-math-functions">
+<h3>Code 12.4: Math Functions<a class="headerlink" href="#code-12-4-math-functions" title="Link to this heading">#</a></h3>
+<p>We want to plot the function:</p>
+<div class="math notranslate nohighlight">
+\[
+f(x) = |1/2-x^3|-\sqrt{\sin(x)+e^x}
+\]</div>
+<p>on <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">n</span></code></span> equally spaced points in the interval <span class="math notranslate nohighlight">\([0,1]\)</span>.</p>
+<p>To solve the problem, you should:</p>
+<ul class="simple">
+<li><p>Define an integer <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">n</span></code></span>, for example <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">n</span> <span class="o">=</span> <span class="mi">100</span></code></span>.</p></li>
+<li><p>Create a NumPy array <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">x</span></code></span> containing linearly spaced points between <span class="math notranslate nohighlight">\(0\)</span> and <span class="math notranslate nohighlight">\(1\)</span> (including both <span class="math notranslate nohighlight">\(0\)</span> and <span class="math notranslate nohighlight">\(1\)</span>).</p></li>
+<li><p>Write an expression for the function <span class="math notranslate nohighlight">\(f(x)\)</span>, and call it <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">y</span></code></span>.</p></li>
+<li><p>Use Matplotlib to plot the line consisting of the points <span class="math notranslate nohighlight">\((x, y)\)</span>. Your plot should look like the one shown below.</p></li>
+</ul>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<img alt="../_images/2fcb27f51f721040efcde9674bafb40e30ba79c926fcab2ab105b6ebc76d0085.png" src="../_images/2fcb27f51f721040efcde9674bafb40e30ba79c926fcab2ab105b6ebc76d0085.png" />
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>NumPy has a function that creates an array of equally spaced points between two values. NumPy also has functions for the square root, sine, exponential, power, and absolute value. You can use them to calculate the function <span class="math notranslate nohighlight">\(f(x)\)</span>.</p>
+</div>
+</section>
+<section id="code-12-5-counting-integers">
+<h3>Code 12.5: Counting Integers<a class="headerlink" href="#code-12-5-counting-integers" title="Link to this heading">#</a></h3>
+<p>In the previous weeks, you have been counting how often different letters and numbers appear in lists. In this exercise, you will combine functions and NumPy to calculate the frequency of a specific integer in a NumPy array.</p>
+<p>Start by making a function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">count_number</span><span class="p">(</span><span class="n">array</span><span class="p">,</span> <span class="n">integer</span><span class="p">)</span></code></span> with two inputs. The first input <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">array</span></code></span> should be a NumPy array of integers and the second input <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">integer</span></code></span> should be an integer. Your function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">count_number</span></code></span> should count the number of times <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">integer</span></code></span> appears in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">array</span></code></span>.</p>
+<p>Test the function by defining <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">array</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">9</span><span class="p">])</span></code></span>, and checking that <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">count_number</span><span class="p">(</span><span class="n">array</span><span class="p">,</span> <span class="n">integer</span><span class="p">)</span></code></span> gives the correct output for different integers.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Test for equality with <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">==</span></code></span> between <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">array</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">integer</span></code></span>. Use <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">sum</span></code></span> to count the number of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">True</span></code></span> values.</p>
+</div>
+<p>Make another function, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">array_frequencies</span></code></span>, that counts the number of times all integers between 0 and 9 occur in the array. The function should take as input a NumPy array of integers between 0 and 9, and output a NumPy array of integers of length 10 with the frequencies of each number between 0 and 9 in the input.</p>
+<p>Check your function by printing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">array_frequencies</span><span class="p">(</span><span class="n">array</span><span class="p">)</span></code></span>. You should get</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="mi">0</span> <span class="mi">0</span> <span class="mi">1</span> <span class="mi">3</span> <span class="mi">0</span> <span class="mi">2</span> <span class="mi">1</span> <span class="mi">0</span> <span class="mi">0</span> <span class="mi">1</span><span class="p">]</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Preallocate the output array and make a for loop over the integers from 0 to 9. Remember to preallocate the array of integers such that the data type is <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span>.</p>
+</div>
+<p>To see how to solve this problem using a specific NumPy function, take a look at <a class="reference internal" href="week12_advanced.html#w12-advanced-counting-integers"><span class="std std-ref">Advanced 12.4: Counting Integers</span></a>.</p>
+</section>
+</section>
+<section id="problem-solving">
+<h2>Problem Solving<a class="headerlink" href="#problem-solving" title="Link to this heading">#</a></h2>
+<section id="problem-12-6-is-the-cpr-number-valid">
+<h3>Problem 12.6: Is the CPR Number Valid?<a class="headerlink" href="#problem-12-6-is-the-cpr-number-valid" title="Link to this heading">#</a></h3>
+<p>Have you ever wondered how websites know if the CPR number (the Danish civil registration number) is valid or not? In this exercise, you will find out how to do this yourself!</p>
+<p>The last digit of the CPR number is a check digit. It is chosen such that the CPR number passes the test described below, which can be used to check the validity of a CPR number.</p>
+<p>Let’s say you are given the CPR number <span class="math notranslate nohighlight">\(1111111111\)</span> and you want to know whether it is valid. Here is how you can check it:</p>
+<ul class="simple">
+<li><p>Multiply each digit of the CPR number by the corresponding digit of the <em>control number</em> <span class="math notranslate nohighlight">\(4327654321\)</span>, and add the results together. This is the dot product of the CPR digits and the control digits. In our example, this gives</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+\begin{bmatrix} 1 &amp; 1 &amp; 1 &amp; 1 &amp; 1 &amp; 1 &amp; 1 &amp; 1 &amp; 1 &amp; 1 \end{bmatrix} \cdot \begin{bmatrix} 4 &amp; 3 &amp; 2 &amp; 7 &amp; 6 &amp; 5 &amp; 4 &amp; 3 &amp; 2 &amp; 1 \end{bmatrix} = 37
+\]</div>
+<ul class="simple">
+<li><p>Check whether the dot product is divisible by <span class="math notranslate nohighlight">\(11\)</span>. If it is, the CPR number is valid. In our example, <span class="math notranslate nohighlight">\(37\)</span> is not divisible by <span class="math notranslate nohighlight">\(11\)</span>, so <span class="math notranslate nohighlight">\(1111111111\)</span> is not a valid CPR number.</p></li>
+</ul>
+<p>If the last digit had been <span class="math notranslate nohighlight">\(8\)</span> instead of <span class="math notranslate nohighlight">\(1\)</span>, the dot product would have been <span class="math notranslate nohighlight">\(44 = 4\cdot 11\)</span>, so <span class="math notranslate nohighlight">\(1111111118\)</span> is a valid CPR number. That’s it!</p>
+<p>Write a function that takes a NumPy array of CPR digits as input and returns a boolean value indicating whether the CPR number is valid or not.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">cpr_check.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">cpr_check</span><span class="n">(array)</span></code></span></p>
+<p>Checks if a CPR number is valid or not</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">array</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">numpy</span><span class="o">.</span><span class="n">ndarray</span></code></span></p>
+</td><td>
+<p>A numpy array of shape (10,) containing the digits of a CPR number</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">bool</span></code></span></p></li>
+</ul>
+</td><td>
+<p>A boolean variable which is True if the CPR is valid</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>You can test your function by verifying the following (randomly chosen) cases:</p>
+<div class=" tip  dropdown admonition">
+<p class="admonition-title"> Check</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> cpr_check(np.array([1, 1, 1, 1, 1, 1, 1, 1, 1, 1]))
+False
+>>> cpr_check(np.array([1, 1, 1, 1, 1, 1, 1, 1, 1, 8]))
+True
+>>> cpr_check(np.array([1, 0, 0, 9, 7, 8, 5, 2, 4, 4]))
+True
+>>> cpr_check(np.array([1, 2, 1, 2, 0, 2, 3, 7, 1, 0]))
+False
+>>> cpr_check(np.array([0, 2, 0, 3, 9, 9, 3, 2, 1, 8]))
+True
+>>> cpr_check(np.array([3, 1, 0, 5, 0, 6, 5, 2, 8, 0]))
+False
+>>> cpr_check(np.array([1, 1, 1, 1, 1, 1, 1, 1, 5, 0]))
+True
+</span></pre></div></div></div>
+</div>
+</div>
+</section>
+<section id="problem-12-7-growth-curve-of-bacteria">
+<h3>Problem 12.7: Growth Curve of Bacteria<a class="headerlink" href="#problem-12-7-growth-curve-of-bacteria" title="Link to this heading">#</a></h3>
+<p>Download the file <a class="reference download internal" download="" href="../_downloads/4e5a8fc140bb22c040f0fbecb861065f/bacteria.npy"><code class="xref download docutils literal notranslate"><span class="pre">bacteria.npy</span></code></a>.
+The file contains the results of 160 experiments, where the bacterial growth was measured every 10 minutes for a total of 120 minutes.</p>
+<p>Place the file in your current working directory. If you are unsure what your current working directory is, you can go back to <a class="reference internal" href="week09_prep.html#w9-cwd"><span class="std std-ref">Prep 9.1: Current Working Directory (CWD)</span></a>.</p>
+<p>Load the data in the file using
+<span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s1">'bacteria.npy'</span><span class="p">)</span></code></span>.</p>
+<p>Each row, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">data</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="p">:]</span></code></span>, records the bacterial growth for one experiment.
+Each column, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">data</span><span class="p">[:,</span> <span class="n">j</span><span class="p">]</span></code></span>, shows the bacterial growth for all 160 experiments at the <span class="math notranslate nohighlight">\(j\)</span>’th measurement time.</p>
+<p>Calculate the mean <span class="math notranslate nohighlight">\(\mu\)</span> and standard deviation <span class="math notranslate nohighlight">\(\sigma\)</span> of the bacterial growth at each time step. You can find the mean and standard deviation of a NumPy array with <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">np</span><span class="o">.</span><span class="n">std</span><span class="p">()</span></code></span>.</p>
+<p>Calculate the lower and upper range at each time step as <span class="math notranslate nohighlight">\(\text{r}_\mathrm{lower} = \mu - 2\sigma\)</span> and <span class="math notranslate nohighlight">\(\text{r}_\mathrm{upper} = \mu + 2\sigma\)</span>.</p>
+<p>Plot the bacterial growth from all the experiments in the same plot using a for-loop. The horizontal axis should have the label <code class="docutils literal notranslate"><span class="pre">Time</span> <span class="pre">in</span> <span class="pre">minutes</span></code>.</p>
+<p>In the same plot, plot the mean bacterial growth, and the lower and upper range, using different colors and line styles.</p>
+<p>Change the plot options so that the plot looks like the one shown below.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Plot tips</p>
+<p>You can change how each line looks in the plot by specifying arguments in the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">plt</span><span class="o">.</span><span class="n">plot</span></code></span> function. For example, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.3</span><span class="p">)</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">'blue'</span><span class="p">)</span></code></span>, where the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">...</span></code></span> should be replaced by what you want to plot.</p>
+<p>You can add specific entries to the legend (the box in the top-left corner) by specifying <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">'Mean'</span><span class="p">)</span></code></span>. You can then add the legend using <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span></code></span>.</p>
+</div>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<img alt="../_images/85bbc067ea5c9a27778acc312b6c001d242da5d03639d5b082fc70773879210a.png" src="../_images/85bbc067ea5c9a27778acc312b6c001d242da5d03639d5b082fc70773879210a.png" />
+</div>
+</div>
+</section>
+<section id="problem-12-8-flowering-plants">
+<h3>Problem 12.8: Flowering Plants<a class="headerlink" href="#problem-12-8-flowering-plants" title="Link to this heading">#</a></h3>
+<p>The information about the flowering season for the plants in a tropical greenhouse is stored in an <span class="math notranslate nohighlight">\(n \times 2\)</span> matrix of integer numbers between 0 and 12. Each row in this matrix is a pair of numbers representing one plant. The first number is the month of the year when the plant starts flowering, and the second number is the month when the plant stops flowering. For example, a pair <span class="math notranslate nohighlight">\((11, 2)\)</span> represents a plant with flowering season starting in November (month 11) and ending in February (month 2). If a plant flowers all year round, it is represented with <span class="math notranslate nohighlight">\((0, 0)\)</span>. A plant represented with <span class="math notranslate nohighlight">\((7, 7)\)</span> has a short flowering season which both starts and ends in July.</p>
+<p>Create a function which takes as input a 2D NumPy array (a matrix) of greenhouse plants <span class="math notranslate nohighlight">\(G\)</span>, and a month <span class="math notranslate nohighlight">\(m\)</span> given by a number between <span class="math notranslate nohighlight">\(1\)</span> and <span class="math notranslate nohighlight">\(12\)</span>. The function should return the total number of plants which flower in month <span class="math notranslate nohighlight">\(m\)</span>. Plants which start or stop flowering in month <span class="math notranslate nohighlight">\(m\)</span> should be counted as flowering in month <span class="math notranslate nohighlight">\(m\)</span>.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">flowering_plants.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">flowering_plants</span><span class="n">(G, m)</span></code></span></p>
+<p>Compute the number of plants flowering in month m.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">G</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">numpy</span><span class="o">.</span><span class="n">ndarray</span></code></span></p>
+</td><td>
+<p>A NumPy array of shape (n, 2) of numbers between 0 and 12 representing a flowering season of plants.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">m</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>Integer between 1 and 12 representing a month.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p></li>
+</ul>
+</td><td>
+<p>Number of plants flowering in the given month.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>As an example, consider the input</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+G = 
+\begin{bmatrix}
+5 &amp; 9 \\
+9 &amp; 11 \\
+12 &amp; 6 \\
+0 &amp; 0
+\end{bmatrix}
+\quad \text{and} \quad m = 6.
+\end{split}\]</div>
+<p>The first plant has a flowering season represented by <span class="math notranslate nohighlight">\((5, 9)\)</span>, which corresponds to months 5, 6, 7, 8, and 9, so this plant flowers in June. The second plant is represented by <span class="math notranslate nohighlight">\((9, 11)\)</span>, which corresponds to months 9, 10, and 11, so it does not flower in June. The third plant is <span class="math notranslate nohighlight">\((12, 6)\)</span>, corresponding to months 12, 1, 2, 3, 4, 5, and 6, so it flowers in June. The last plant is <span class="math notranslate nohighlight">\((0, 0)\)</span>, and it flowers all year round, also in June.</p>
+<p>In total, there are 3 plants flowering in June. The function should return <span class="math notranslate nohighlight">\(\mathbf{3}\)</span>.</p>
+<h2>Solutions to Demo Tasks</h2><div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 12.1: Smooth Curve</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">smooth_curve</span><span class="p">(</span><span class="n">P</span><span class="p">,</span> <span class="n">alpha</span><span class="p">):</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">shape</span><span class="p">(</span><span class="n">P</span><span class="p">)[</span><span class="mi">1</span><span class="p">]</span>
+    <span class="n">idxs</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">n</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">alpha</span><span class="p">)</span> <span class="o">*</span> <span class="n">P</span> <span class="o">+</span> <span class="n">alpha</span> <span class="o">*</span> <span class="p">(</span><span class="n">P</span><span class="p">[:,</span> <span class="p">(</span><span class="n">idxs</span><span class="o">+</span><span class="mi">1</span><span class="p">)</span> <span class="o">%</span> <span class="n">n</span><span class="p">]</span> <span class="o">+</span> <span class="n">P</span><span class="p">[:,</span> <span class="p">(</span><span class="n">idxs</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span> <span class="o">%</span> <span class="n">n</span><span class="p">])</span><span class="o">/</span><span class="mi">2</span>
+<span class="n">P</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([[</span><span class="mi">24</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">36</span><span class="p">,</span> <span class="mi">44</span><span class="p">,</span> <span class="mi">28</span><span class="p">,</span> <span class="mi">18</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span>  <span class="mi">8</span><span class="p">,</span>  <span class="mi">4</span><span class="p">],</span>
+              <span class="p">[</span><span class="mi">12</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span>  <span class="mi">8</span><span class="p">,</span>  <span class="mi">4</span><span class="p">,</span>  <span class="mi">0</span><span class="p">,</span>  <span class="mi">4</span><span class="p">,</span>  <span class="mi">0</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">16</span><span class="p">]])</span>
+<span class="n">S</span> <span class="o">=</span> <span class="n">smooth_curve</span><span class="p">(</span><span class="n">P</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">)</span>
+<span class="c1"># Plot the original and smoothed curve.</span>
+<span class="n">cycle_idxs</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">P</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">%</span> <span class="n">P</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">P</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="n">cycle_idxs</span><span class="p">],</span> <span class="n">P</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="n">cycle_idxs</span><span class="p">],</span> <span class="n">label</span><span class="o">=</span><span class="s1">'Original curve'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">S</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="n">cycle_idxs</span><span class="p">],</span> <span class="n">S</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="n">cycle_idxs</span><span class="p">],</span> <span class="n">label</span><span class="o">=</span><span class="s1">'Smoothed curve'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="week12_prep.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 12: Preparation</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week12_closure.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 12: Closure</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-12-1-smooth-curve">Demo 12.1: Smooth Curve</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-12-2-powers-of-2">Code 12.2: Powers of 2</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-12-3-months-with-more-than-d-days">Code 12.3: Months with More than <code class="docutils literal notranslate"><span class="pre">d</span></code> Days</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-12-4-math-functions">Code 12.4: Math Functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-12-5-counting-integers">Code 12.5: Counting Integers</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-12-6-is-the-cpr-number-valid">Problem 12.6: Is the CPR Number Valid?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-12-7-growth-curve-of-bacteria">Problem 12.7: Growth Curve of Bacteria</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-12-8-flowering-plants">Problem 12.8: Flowering Plants</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

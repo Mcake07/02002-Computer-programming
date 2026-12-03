@@ -1,0 +1,1417 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 3: Preparation &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week03_prep';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 3: In-Class" href="week03_inclass.html" />
+    <link rel="prev" title="Week 3: Conditionals" href="../_scratch/w03.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 3: Preparation</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reading-material">Reading Material</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#copy-and-run">Copy-and-Run</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-1-basic-if-statements">Prep 3.1: Basic If Statements</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-2-the-anatomy-of-an-if-statement">Prep 3.2: The Anatomy of an If Statement</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-3-changing-the-condition">Prep 3.3: Changing the Condition</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-4-using-boolean-variables-as-conditions">Prep 3.4: Using Boolean Variables as Conditions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-5-the-if-else-statement">Prep 3.5: The If-Else Statement</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-6-nested-if-statements">Prep 3.6: Nested If Statements</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-7-the-elif-clause">Prep 3.7: The Elif Clause</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-8-the-flow-of-control">Prep 3.8: The Flow of Control</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-9-conditionals-in-use">Prep 3.9: Conditionals in Use</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-10-comparing-strings">Prep 3.10: Comparing Strings</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-11-debug-syntax-errors-in-conditionals">Prep 3.11: Debug Syntax Errors in Conditionals</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-12-debug-logical-errors-in-conditionals">Prep 3.12: Debug Logical Errors in Conditionals</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-13-predict-the-output">Prep 3.13: Predict the Output</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#self-quiz">Self Quiz</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-1">Question 3.1</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-2">Question 3.2</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-3">Question 3.3</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-4">Question 3.4</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-5">Question 3.5</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-6">Question 3.6</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-7">Question 3.7</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-8">Question 3.8</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-9">Question 3.9</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-10">Question 3.10</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-11">Question 3.11</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-12">Question 3.12</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-13">Question 3.13</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-14">Question 3.14</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-15">Question 3.15</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-16">Question 3.16</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-17">Question 3.17</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-18">Question 3.18</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-19">Question 3.19</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-20">Question 3.20</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 3: Conditionals" src="../_images/w03.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-3-preparation">
+<h1>Week 3: Preparation<a class="headerlink" href="#week-3-preparation" title="Link to this heading">#</a></h1>
+
+<div class="panopto-wrapper">
+<div id="panopto-player-af1d6d53-bed7-45ad-a94d-b4bb00af8366" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; box-sizing: border-box;">
+<div class="panopto-duration", style="display: none;">1:34</div>
+</div>
+</div>
+
+<script>
+initPanoptoPlayer("panopto-player-af1d6d53-bed7-45ad-a94d-b4bb00af8366", "af1d6d53-bed7-45ad-a94d-b4bb00af8366");
+</script>
+<section id="reading-material">
+<span id="w03-reading-material"></span><h2>Reading Material<a class="headerlink" href="#reading-material" title="Link to this heading">#</a></h2>
+<div class="meta-info-style">
+<p><strong>A reminder about reading material and preparation exercises.</strong> The reading material explains concepts, while the preparation exercises let you try them out. You can start with either. Some read first, others begin with exercises and use the book as needed. If programming is challenging, read first, do the exercises, then review the book.</p>
+</div><p>This week corresponds to parts of Think Python (TP) <a class="reference external" href="https://allendowney.github.io/ThinkPython/chap05.html">Chapter 5 <em>Conditionals and Recursion</em></a>. The sections covered are: <em>if statement</em>,  <em>The else clause</em>, <em>Chained conditionals</em>, and <em>Nested conditionals</em>.</p>
+<p>Alternatively, conditionals are also covered in the lecture notes for the CS50 Course, <a class="reference external" href="https://cs50.harvard.edu/python/2022/notes/1/">Lecture 1 <em>Conditionals</em></a>, only the first 4 sections.</p>
+</section>
+<section id="copy-and-run">
+<h2>Copy-and-Run<a class="headerlink" href="#copy-and-run" title="Link to this heading">#</a></h2>
+<p><strong>Explanation of the Copy-and-Run exercises.</strong>
+As explained last week, in Copy-and-Run (CaR) exercises, you’ll be provided with code that you should copy into your Python environment and run. You will then observe the outcome, usually a printed result. You should try to understand why the code produces the output that it does. It is also a good idea to try to predict what the output will be before running the code.</p>
+<p><strong>Motivation.</strong> You’ve learned that code is executed line by line, with every line being executed in sequence. However, there are times when you might want to skip certain lines of code. This is where the <em><code class="docutils literal notranslate"><span class="pre">if</span></code> statement</em> comes in handy.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">if</span></code> statement is used when you want to execute some code only if a certain condition is met. In larger programs, this condition is something the programmer cannot predict in advance. It might depend on the result of a calculation, data retrieved from a file, or user input. For example, if you write a program that processes experimental results, you might want to print a warning if those results fall outside the expected range. But when you’re writing the program, you won’t know in advance what those results will be.</p>
+<p>In small code snippets which we use for CaR exercises, it can be challenging to come up with an example of a condition that isn’t known in advance. So, in the following examples, some conditions might seem obvious. You should keep in mind that the benefit of <code class="docutils literal notranslate"><span class="pre">if</span></code> statements is most apparent in larger programs, and the goal of these exercises is to help you understand the Python syntax.</p>
+<section id="prep-3-1-basic-if-statements">
+<h3>Prep 3.1: Basic If Statements<a class="headerlink" href="#prep-3-1-basic-if-statements" title="Link to this heading">#</a></h3>
+<p>Run the following code and observe what gets printed.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="k">if</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="mi">2</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"The value of a is greater than two!"</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">a</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">:</span> 
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"The value of a is less than two!"</span><span class="p">)</span> 
+</pre></div>
+</div>
+<p>Change the first line of the code above to <code class="docutils literal notranslate"><span class="pre">a</span> <span class="pre">=</span> <span class="pre">1</span></code> and run the code again. Observe what gets printed. Now change the first line of the code to <code class="docutils literal notranslate"><span class="pre">a</span> <span class="pre">=</span> <span class="pre">2</span></code> and run the code again. Does anything get printed?</p>
+</section>
+<section id="prep-3-2-the-anatomy-of-an-if-statement">
+<h3>Prep 3.2: The Anatomy of an If Statement<a class="headerlink" href="#prep-3-2-the-anatomy-of-an-if-statement" title="Link to this heading">#</a></h3>
+<p>Consider the following code. Try to predict what will be printed before running the code. Then run the code and observe the output.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="n">b</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="k">if</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="n">b</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"This line prints something."</span><span class="p">)</span>
+    <span class="n">b</span> <span class="o">=</span> <span class="n">a</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Value of b is"</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The <a class="reference internal" href="#w03-reading-material"><span class="std std-ref">Reading Material</span></a> explains the syntax and behavior of the if statement. Here is a summary.</p>
+<p>Syntax of an <code class="docutils literal notranslate"><span class="pre">if</span></code> statement:</p>
+<ul class="simple">
+<li><p>Keyword <code class="docutils literal notranslate"><span class="pre">if</span></code> indicates the start of the <code class="docutils literal notranslate"><span class="pre">if</span></code> statement.</p></li>
+<li><p>Keyword <code class="docutils literal notranslate"><span class="pre">if</span></code> is followed by a condition. The condition is an expression that Python may evaluate to <code class="docutils literal notranslate"><span class="pre">True</span></code> or <code class="docutils literal notranslate"><span class="pre">False</span></code>.</p></li>
+<li><p>Colon <code class="docutils literal notranslate"><span class="pre">:</span></code> indicates the end of the condition and the start of the body of the <code class="docutils literal notranslate"><span class="pre">if</span></code> statement.</p></li>
+<li><p>The body of the <code class="docutils literal notranslate"><span class="pre">if</span></code> statement is indented, which usually means the line starts with 4 empty spaces.</p></li>
+<li><p>All indented lines following the <code class="docutils literal notranslate"><span class="pre">if</span></code> statement are in the body (also known as a code block).</p></li>
+<li><p>The first line that is not indented belongs outside the <code class="docutils literal notranslate"><span class="pre">if</span></code> statement.</p></li>
+</ul>
+<p>Behavior of an <code class="docutils literal notranslate"><span class="pre">if</span></code> statement:</p>
+<ul class="simple">
+<li><p>If the condition is evaluated to <code class="docutils literal notranslate"><span class="pre">True</span></code>, the body of the <code class="docutils literal notranslate"><span class="pre">if</span></code> statement is executed.</p></li>
+</ul>
+<p>Take a look at the example above and now identify:</p>
+<ul class="simple">
+<li><p>the keyword <code class="docutils literal notranslate"><span class="pre">if</span></code></p></li>
+<li><p>the condition</p></li>
+<li><p>the body of the <code class="docutils literal notranslate"><span class="pre">if</span></code> statement.</p></li>
+</ul>
+</section>
+<section id="prep-3-3-changing-the-condition">
+<h3>Prep 3.3: Changing the Condition<a class="headerlink" href="#prep-3-3-changing-the-condition" title="Link to this heading">#</a></h3>
+<p>In this exercise, you will be modifying the condition in the code above and observing how it affects the output. We are relying on what you have learned about boolean variables in the previous week. Recall that you can construct and combine boolean expressions using:</p>
+<ul class="simple">
+<li><p>Comparison operators <code class="docutils literal notranslate"><span class="pre">==</span></code>, <code class="docutils literal notranslate"><span class="pre">!=</span></code>, <code class="docutils literal notranslate"><span class="pre">&lt;</span></code>, <code class="docutils literal notranslate"><span class="pre">&gt;</span></code>, <code class="docutils literal notranslate"><span class="pre">&lt;=</span></code>, <code class="docutils literal notranslate"><span class="pre">&gt;=</span></code></p></li>
+<li><p>Logical operators <code class="docutils literal notranslate"><span class="pre">and</span></code>, <code class="docutils literal notranslate"><span class="pre">or</span></code>, <code class="docutils literal notranslate"><span class="pre">not</span></code></p></li>
+</ul>
+<p>Consider the same code as before.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="n">b</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="k">if</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="n">b</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"This line prints something."</span><span class="p">)</span>
+    <span class="n">b</span> <span class="o">=</span> <span class="n">a</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Value of b is"</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The expression <code class="docutils literal notranslate"><span class="pre">a</span> <span class="pre">&gt;</span> <span class="pre">b</span></code> is the condition of this <code class="docutils literal notranslate"><span class="pre">if</span></code> statement. Change the condition to:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">a</span> <span class="pre">!=</span> <span class="pre">b</span></code>, an expression using the not-equal operator.</p>
+<ul>
+<li><p>Change the values of <code class="docutils literal notranslate"><span class="pre">a</span></code> and <code class="docutils literal notranslate"><span class="pre">b</span></code> to get the condition to evaluate to <code class="docutils literal notranslate"><span class="pre">False</span></code>, such that the <code class="docutils literal notranslate"><span class="pre">print</span></code> statement  is not executed.</p></li>
+</ul>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">(a</span> <span class="pre">&gt;</span> <span class="pre">2)</span> <span class="pre">and</span> <span class="pre">(b</span> <span class="pre">&gt;</span> <span class="pre">0)</span></code>, an expression using the logical <code class="docutils literal notranslate"><span class="pre">and</span></code> operator between two boolean expressions.</p>
+<ul>
+<li><p>Change the value of <code class="docutils literal notranslate"><span class="pre">a</span></code> to be <code class="docutils literal notranslate"><span class="pre">1</span></code>. Change the value of <code class="docutils literal notranslate"><span class="pre">b</span></code> to first <code class="docutils literal notranslate"><span class="pre">-10</span></code> and then <code class="docutils literal notranslate"><span class="pre">10</span></code>. Is the <code class="docutils literal notranslate"><span class="pre">print</span></code> statement executed in both cases?</p></li>
+<li><p>Change the values of <code class="docutils literal notranslate"><span class="pre">a</span></code> and <code class="docutils literal notranslate"><span class="pre">b</span></code> to get the condition to evaluate to <code class="docutils literal notranslate"><span class="pre">True</span></code>, such that the <code class="docutils literal notranslate"><span class="pre">print</span></code> statement is executed.</p></li>
+</ul>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">True</span></code>, the constant boolean expression.</p>
+<ul>
+<li><p>Try changing the values of variables <code class="docutils literal notranslate"><span class="pre">a</span></code> and <code class="docutils literal notranslate"><span class="pre">b</span></code>. Does this affect the outcome?</p></li>
+</ul>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">False</span></code>, the constant boolean expression.</p>
+<ul>
+<li><p>Do the values of variables <code class="docutils literal notranslate"><span class="pre">a</span></code> and <code class="docutils literal notranslate"><span class="pre">b</span></code> matter in this case?</p></li>
+</ul>
+</li>
+</ul>
+<p>The last two conditions are valid expressions, but not very useful since their values are constant. It is, however, very common to use boolean variables as conditions, as we show in the next example.</p>
+</section>
+<section id="prep-3-4-using-boolean-variables-as-conditions">
+<h3>Prep 3.4: Using Boolean Variables as Conditions<a class="headerlink" href="#prep-3-4-using-boolean-variables-as-conditions" title="Link to this heading">#</a></h3>
+<p>Consider the following code. Try to predict what will be printed before running the code. Then run the code and observe the output.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">height</span> <span class="o">=</span> <span class="mf">2.08</span>
+<span class="n">is_tall</span> <span class="o">=</span> <span class="n">height</span> <span class="o">&gt;</span> <span class="mf">2.0</span>
+
+<span class="k">if</span> <span class="n">is_tall</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"The person is tall."</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>What is the value of the variable <code class="docutils literal notranslate"><span class="pre">is_tall</span></code>? Add a print statement <code class="docutils literal notranslate"><span class="pre">print(is_tall)</span></code> after the <code class="docutils literal notranslate"><span class="pre">if</span></code> statement (outside the body of the <code class="docutils literal notranslate"><span class="pre">if</span></code> statement) to check the value of the variable <code class="docutils literal notranslate"><span class="pre">is_tall</span></code>.</p>
+<p>Modify the value of the variable <code class="docutils literal notranslate"><span class="pre">height</span></code> to  <code class="docutils literal notranslate"><span class="pre">1.65</span></code>. What is the value of the variable <code class="docutils literal notranslate"><span class="pre">is_tall</span></code> now?</p>
+</section>
+<section id="prep-3-5-the-if-else-statement">
+<h3>Prep 3.5: The If-Else Statement<a class="headerlink" href="#prep-3-5-the-if-else-statement" title="Link to this heading">#</a></h3>
+<p>If you want to execute some code when a condition is met and some other code when the condition is <em>not</em> met, you can add an <code class="docutils literal notranslate"><span class="pre">else</span></code> clause to an <code class="docutils literal notranslate"><span class="pre">if</span></code> statement. This is an <em><code class="docutils literal notranslate"><span class="pre">if</span></code>-<code class="docutils literal notranslate"><span class="pre">else</span></code> statement</em>. The <a class="reference internal" href="#w03-reading-material"><span class="std std-ref">Reading Material</span></a> explains the syntax and the behavior of an <code class="docutils literal notranslate"><span class="pre">if</span></code>-<code class="docutils literal notranslate"><span class="pre">else</span></code> statement.</p>
+<p>Let’s consider the <code class="docutils literal notranslate"><span class="pre">if</span></code>-<code class="docutils literal notranslate"><span class="pre">else</span></code> statement below. Try to predict what will be printed before running the code. Then run the code and observe the output.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">height</span> <span class="o">=</span> <span class="mf">2.08</span>
+<span class="k">if</span> <span class="n">height</span> <span class="o">&gt;</span> <span class="mf">2.0</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"The person is tall"</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"The person is not tall"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Try changing the value of the variable <code class="docutils literal notranslate"><span class="pre">height</span></code> to <code class="docutils literal notranslate"><span class="pre">1.65</span></code> and observe the output. What is printed in this case?</p>
+</section>
+<section id="prep-3-6-nested-if-statements">
+<h3>Prep 3.6: Nested If Statements<a class="headerlink" href="#prep-3-6-nested-if-statements" title="Link to this heading">#</a></h3>
+<p>If several conditions need to be checked, you can place an <code class="docutils literal notranslate"><span class="pre">if</span></code> statement inside another <code class="docutils literal notranslate"><span class="pre">if</span></code> statement. This is a <em>nested</em> <code class="docutils literal notranslate"><span class="pre">if</span></code> statement. Let’s consider the nested <code class="docutils literal notranslate"><span class="pre">if</span></code> statement below. Try to predict what will be printed before running the code. Then run the code and observe the output.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">pollution_level</span> <span class="o">=</span> <span class="mi">12</span>
+
+<span class="k">if</span> <span class="n">pollution_level</span> <span class="o">&gt;</span> <span class="mi">15</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Pollution level is above normal."</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">pollution_level</span> <span class="o">&gt;</span> <span class="mi">30</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Pollution level is dangerous!"</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Pollution level is within the normal limits."</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">pollution_level</span> <span class="o">&lt;</span> <span class="mf">0.5</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"There is almost no pollution."</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Now:</p>
+<ul class="simple">
+<li><p>Change the value of the variable <code class="docutils literal notranslate"><span class="pre">pollution_level</span></code> to <code class="docutils literal notranslate"><span class="pre">18</span></code> and observe the output.</p></li>
+<li><p>Change the value of the variable <code class="docutils literal notranslate"><span class="pre">pollution_level</span></code> to <code class="docutils literal notranslate"><span class="pre">40</span></code> and observe the output.</p></li>
+<li><p>Change the value of the variable <code class="docutils literal notranslate"><span class="pre">pollution_level</span></code> to <code class="docutils literal notranslate"><span class="pre">0.1</span></code> and observe the output.</p></li>
+</ul>
+</section>
+<section id="prep-3-7-the-elif-clause">
+<h3>Prep 3.7: The Elif Clause<a class="headerlink" href="#prep-3-7-the-elif-clause" title="Link to this heading">#</a></h3>
+<p>If you have several blocks of code, and you want exactly one block of code to be executed, you can use <code class="docutils literal notranslate"><span class="pre">elif</span></code> clauses. Consider the code below, which looks similar to the previous example. Try to predict what will be printed before running the code. Then run the code and observe the output.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">pollution_level</span> <span class="o">=</span> <span class="mi">12</span>
+
+<span class="k">if</span> <span class="n">pollution_level</span> <span class="o">&gt;</span> <span class="mi">30</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Pollution level is dangerous!"</span><span class="p">)</span>
+<span class="k">elif</span> <span class="n">pollution_level</span> <span class="o">&gt;</span> <span class="mi">15</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Pollution level is above normal."</span><span class="p">)</span>
+<span class="k">elif</span> <span class="n">pollution_level</span> <span class="o">&gt;</span> <span class="mf">0.5</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Pollution level is within the normal limits."</span><span class="p">)</span>
+<span class="k">elif</span> <span class="n">pollution_level</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"There is almost no pollution."</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Pollution level is invalid."</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Observe the output when you change the value of the variable <code class="docutils literal notranslate"><span class="pre">pollution_level</span></code> to each of the following values: <code class="docutils literal notranslate"><span class="pre">18</span></code>, <code class="docutils literal notranslate"><span class="pre">40</span></code>, <code class="docutils literal notranslate"><span class="pre">0.1</span></code>, <code class="docutils literal notranslate"><span class="pre">-6</span></code>.</p>
+</section>
+<section id="prep-3-8-the-flow-of-control">
+<h3>Prep 3.8: The Flow of Control<a class="headerlink" href="#prep-3-8-the-flow-of-control" title="Link to this heading">#</a></h3>
+<p>When working with conditionals, it is important to understand the order in which the code is executed. For example, in the previous example, when the execution reaches the <em>first</em> condition that is <code class="docutils literal notranslate"><span class="pre">True</span></code>, the code block associated with that condition is executed, and <em>all</em> remaining conditions will be skipped.</p>
+<p>If you are unsure about the order of execution, you can use <a class="reference external" href="https://pythontutor.com/visualize.html">Python Tutor</a>, a free educational tool to visualize the flow of control. Copy any code from the previous exercises and paste it into Python Tutor. Run the code and observe in which order the lines get executed.</p>
+</section>
+<section id="prep-3-9-conditionals-in-use">
+<h3>Prep 3.9: Conditionals in Use<a class="headerlink" href="#prep-3-9-conditionals-in-use" title="Link to this heading">#</a></h3>
+<p>Consider the following code. Try to predict what will be printed before running the code. Then run the code and observe the output.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">box_height</span> <span class="o">=</span> <span class="mf">1.5</span>
+<span class="n">box_width</span> <span class="o">=</span> <span class="mf">1.5</span>
+
+<span class="k">if</span> <span class="n">box_height</span> <span class="o">&gt;</span> <span class="n">box_width</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"The box is vertical."</span><span class="p">)</span>
+<span class="k">elif</span> <span class="n">box_height</span> <span class="o">&lt;</span> <span class="n">box_width</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"The box is horizontal."</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"The box is square."</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Observe the output when you change the value of the variable <code class="docutils literal notranslate"><span class="pre">box_height</span></code> to each of the following values: <code class="docutils literal notranslate"><span class="pre">12</span></code>, <code class="docutils literal notranslate"><span class="pre">0.8</span></code>, <code class="docutils literal notranslate"><span class="pre">-2</span></code>.</p>
+<p>It probably makes no sense to have a box with a negative height, and our code did not check for that. It is very common to use conditionals to check if the input data is valid. Run the code below to check if the input data is valid.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">box_height</span> <span class="o">=</span> <span class="mf">1.5</span>
+<span class="n">box_width</span> <span class="o">=</span> <span class="mf">1.5</span>
+
+<span class="k">if</span> <span class="p">(</span><span class="n">box_height</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">)</span> <span class="ow">or</span> <span class="p">(</span><span class="n">box_width</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"The box dimensions are invalid."</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Try changing the value of the variable <code class="docutils literal notranslate"><span class="pre">box_height</span></code> to a negative value and observe the output.</p>
+</section>
+<section id="prep-3-10-comparing-strings">
+<h3>Prep 3.10: Comparing Strings<a class="headerlink" href="#prep-3-10-comparing-strings" title="Link to this heading">#</a></h3>
+<p>The comparison operator <code class="docutils literal notranslate"><span class="pre">==</span></code> can be used to compare strings. Consider the following code. Try to predict what will be printed before running the code. Then run the code and observe the output.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">abbreviation</span> <span class="o">=</span> <span class="s2">"DTU"</span>
+
+<span class="k">if</span> <span class="n">abbreviation</span> <span class="o">==</span> <span class="s2">"DTU"</span><span class="p">:</span>
+    <span class="n">university</span> <span class="o">=</span> <span class="s2">"Technical University of Denmark"</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">university</span> <span class="o">=</span> <span class="s2">"Unknown"</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">university</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Change the value of <code class="docutils literal notranslate"><span class="pre">abbreviation</span></code> to <code class="docutils literal notranslate"><span class="pre">&quot;KU&quot;</span></code> and run the code again.</p>
+<p>Can you add an <code class="docutils literal notranslate"><span class="pre">elif</span></code> clause such that the variable <code class="docutils literal notranslate"><span class="pre">university</span></code> gets assigned the value <code class="docutils literal notranslate"><span class="pre">&quot;University</span> <span class="pre">of</span> <span class="pre">Copenhagen&quot;</span></code> when the abbreviation is <code class="docutils literal notranslate"><span class="pre">&quot;KU&quot;</span></code>?</p>
+<p>Change the value of <code class="docutils literal notranslate"><span class="pre">abbreviation</span></code> to <code class="docutils literal notranslate"><span class="pre">&quot;dtu&quot;</span></code> and run the code again. In Week 7, you will learn how to perform case-insensitive string comparison.</p>
+</section>
+<section id="prep-3-11-debug-syntax-errors-in-conditionals">
+<h3>Prep 3.11: Debug Syntax Errors in Conditionals<a class="headerlink" href="#prep-3-11-debug-syntax-errors-in-conditionals" title="Link to this heading">#</a></h3>
+<p>Errors in code are called <em>bugs</em>, and fixing errors is called debugging. Debugging is a large part of programming, and something <em>every</em> programmer has to learn, which is difficult even for experienced programmers.</p>
+<p>Below are several examples, each containing syntax errors because they violate the basic rules of how an <code class="docutils literal notranslate"><span class="pre">if</span></code> statement is written. For all the examples below, first try to find the error by reading the code. Then run the code to see what happens. Carefully read the error message. Finally, try to fix the error. We have provided hints for fixing the error, but you should try to fix the error without looking at the hints.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="k">if</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="mi">100</span><span class="p">:</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"A large number"</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">if</span></code> statement must have a body, and the body must be indented.</p>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">load</span> <span class="o">=</span> <span class="mi">178</span>
+<span class="k">if</span> <span class="n">load</span> <span class="o">&gt;</span> <span class="mi">100</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"The load is too large"</span><span class="p">)</span>
+   <span class="nb">print</span><span class="p">(</span><span class="s2">"Reduce the load and try again"</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<p>In the indented body of the <code class="docutils literal notranslate"><span class="pre">if</span></code> statement, all lines must be indented by the same amount.</p>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">name</span> <span class="o">=</span> <span class="s2">"Alice"</span>
+<span class="k">if</span> <span class="n">name</span> <span class="o">==</span> <span class="s2">"Bob"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Nice to meet you Bob!"</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<p>A colon (<code class="docutils literal notranslate"><span class="pre">:</span></code>) needs to follow the condition to indicate the start of the body of the <code class="docutils literal notranslate"><span class="pre">if</span></code> statement.</p>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">population_a</span> <span class="o">=</span> <span class="mi">20</span>
+<span class="n">population_b</span> <span class="o">=</span> <span class="mi">30</span>
+<span class="k">if</span> <span class="n">population_a</span> <span class="o">&gt;</span> <span class="n">population_b</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Population A is greater than population B"</span><span class="p">)</span>
+<span class="k">else</span> <span class="n">population_b</span> <span class="o">&gt;</span> <span class="n">population_a</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Population B is greater than population A"</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<p>The keyword <code class="docutils literal notranslate"><span class="pre">else</span></code> should not be followed by a condition. It will be executed if the condition in the <code class="docutils literal notranslate"><span class="pre">if</span></code> statement is <code class="docutils literal notranslate"><span class="pre">False</span></code>.</p>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="k">if</span> <span class="n">x</span> <span class="o">=</span> <span class="mi">0</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"x is equal to 0"</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<p>For comparison, you should use <code class="docutils literal notranslate"><span class="pre">==</span></code>. The <code class="docutils literal notranslate"><span class="pre">=</span></code> operator is used only for assignment.</p>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="k">if</span> <span class="n">x</span> <span class="o">=&gt;</span> <span class="mi">0</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"x is greater than or equal to 0"</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution</p>
+<p>The operator <code class="docutils literal notranslate"><span class="pre">=&gt;</span></code> is not a valid operator in Python. The correct operator is <code class="docutils literal notranslate"><span class="pre">&gt;=</span></code>. A way to remember this is that you say “greater than or equal to” when you read <code class="docutils literal notranslate"><span class="pre">&gt;=</span></code>, so the greater than (<code class="docutils literal notranslate"><span class="pre">&gt;</span></code>) sign should come first. The same is true for the less than or equal to operator <code class="docutils literal notranslate"><span class="pre">&lt;=</span></code>.</p>
+</div>
+</section>
+<section id="prep-3-12-debug-logical-errors-in-conditionals">
+<h3>Prep 3.12: Debug Logical Errors in Conditionals<a class="headerlink" href="#prep-3-12-debug-logical-errors-in-conditionals" title="Link to this heading">#</a></h3>
+<p>Run the following code and observe the output. Change the value of the variable <code class="docutils literal notranslate"><span class="pre">radius</span></code> to an invalid value, such as <code class="docutils literal notranslate"><span class="pre">-1</span></code>, and run the code again.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">radius</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="k">if</span> <span class="n">radius</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+    <span class="n">area</span> <span class="o">=</span> <span class="mf">3.14</span> <span class="o">*</span> <span class="n">radius</span> <span class="o">*</span> <span class="n">radius</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"The radius is invalid"</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"The area is"</span><span class="p">,</span> <span class="n">area</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>When making an assignment in the body of the <code class="docutils literal notranslate"><span class="pre">if</span></code> statement (or in the body of the <code class="docutils literal notranslate"><span class="pre">else</span></code> statement), you should consider all cases. In the code above, the variable <code class="docutils literal notranslate"><span class="pre">area</span></code> is not defined if the condition in the <code class="docutils literal notranslate"><span class="pre">if</span></code> statement is <code class="docutils literal notranslate"><span class="pre">False</span></code>. This causes an error if we try to access the variable <code class="docutils literal notranslate"><span class="pre">area</span></code> later in the code.</p>
+</section>
+<section id="prep-3-13-predict-the-output">
+<h3>Prep 3.13: Predict the Output<a class="headerlink" href="#prep-3-13-predict-the-output" title="Link to this heading">#</a></h3>
+<p>For each of the following code snippets, try to predict what will be printed before running the code. Then run the code and observe the output.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="kc">False</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 1"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Print 2"</span><span class="p">)</span>
+<span class="k">if</span> <span class="kc">False</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 3"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 4"</span><span class="p">)</span>
+<span class="k">if</span> <span class="kc">True</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 5"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Print 6"</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="kc">False</span><span class="p">:</span>
+    <span class="k">if</span> <span class="kc">True</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 7"</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 8"</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 9"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="kc">False</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 10"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 11"</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="kc">False</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 12"</span><span class="p">)</span>
+<span class="k">elif</span> <span class="kc">False</span><span class="p">:</span>
+    <span class="k">if</span> <span class="kc">True</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 13"</span><span class="p">)</span>
+<span class="k">elif</span> <span class="kc">True</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 14"</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 15"</span><span class="p">)</span>
+<span class="k">if</span> <span class="kc">False</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 16"</span><span class="p">)</span>
+<span class="k">elif</span> <span class="kc">False</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 17"</span><span class="p">)</span>
+<span class="k">if</span> <span class="kc">False</span> <span class="ow">and</span> <span class="ow">not</span> <span class="kc">True</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 18"</span><span class="p">)</span>
+<span class="k">elif</span> <span class="kc">False</span> <span class="ow">or</span> <span class="kc">True</span><span class="p">:</span>
+    <span class="k">if</span> <span class="kc">True</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 19"</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Print 20"</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="self-quiz">
+<h2>Self Quiz<a class="headerlink" href="#self-quiz" title="Link to this heading">#</a></h2>
+<div class="quiz"><section class="question" id="Question-3-1">
+<h3>Question 3.1<a class="headerlink" href="#Question-3-1" title="Link to this heading">#</a></h3>
+<p>Is anything printed by this code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="o">-</span><span class="mi">1</span>
+<span class="k">if</span> <span class="mi">0</span> <span class="o">&gt;</span> <span class="n">a</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">'Hello'</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q0" value="0">
+<b class='option'>a)</b><p>No, nothing is printed</p>
+</label><label><input type="radio" name="q0" value="1">
+<b class='option'>b)</b><p>Yes, something is printed</p>
+</label><div class="feedback" id="feedback-q0"></div></section>
+<section class="question" id="Question-3-2">
+<h3>Question 3.2<a class="headerlink" href="#Question-3-2" title="Link to this heading">#</a></h3>
+<p>Which of the following statements most accurately describes what happens in this code, where <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span></code></span> is an integer (can be either positive or negative)?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">a</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">'Your variable a is negative'</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">'Your variable a is non-negative'</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q1" value="0">
+<b class='option'>a)</b><p>It will always print <code class="docutils literal notranslate"><span class="pre">Your</span> <span class="pre">variable</span> <span class="pre">a</span> <span class="pre">is</span> <span class="pre">negative</span></code></p>
+</label><label><input type="radio" name="q1" value="1">
+<b class='option'>b)</b><p>It will always print <code class="docutils literal notranslate"><span class="pre">Your</span> <span class="pre">variable</span> <span class="pre">a</span> <span class="pre">is</span> <span class="pre">non-negative</span></code></p>
+</label><label><input type="radio" name="q1" value="2">
+<b class='option'>c)</b><p>It will not print anything</p>
+</label><label><input type="radio" name="q1" value="3">
+<b class='option'>d)</b><p>It will print either <code class="docutils literal notranslate"><span class="pre">Your</span> <span class="pre">variable</span> <span class="pre">a</span> <span class="pre">is</span> <span class="pre">negative</span></code> or <code class="docutils literal notranslate"><span class="pre">Your</span> <span class="pre">variable</span> <span class="pre">a</span> <span class="pre">is</span> <span class="pre">non-negative</span></code></p>
+</label><div class="feedback" id="feedback-q1"></div></section>
+<section class="question" id="Question-3-3">
+<h3>Question 3.3<a class="headerlink" href="#Question-3-3" title="Link to this heading">#</a></h3>
+<p>What is the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span></code></span> after the following code is run?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="mi">12</span>
+<span class="n">b</span> <span class="o">=</span> <span class="mi">7</span> 
+<span class="k">if</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="n">b</span><span class="p">:</span>
+    <span class="n">a</span> <span class="o">=</span> <span class="n">b</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q2" value="0">
+<b class='option'>a)</b><p>12</p>
+</label><label><input type="radio" name="q2" value="1">
+<b class='option'>b)</b><p>7</p>
+</label><div class="feedback" id="feedback-q2"></div></section>
+<section class="question" id="Question-3-4">
+<h3>Question 3.4<a class="headerlink" href="#Question-3-4" title="Link to this heading">#</a></h3>
+<p>Consider the following code. Which function does this code correspond to?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">a</span> <span class="o">&gt;=</span> <span class="n">b</span><span class="p">:</span>
+    <span class="n">a</span> <span class="o">=</span> <span class="n">b</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q3" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q3" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q3" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">=</span> <span class="n">a</span> <span class="o">-</span> <span class="n">b</span></code></span></p>
+</label><div class="feedback" id="feedback-q3"></div></section>
+<section class="question" id="Question-3-5">
+<h3>Question 3.5<a class="headerlink" href="#Question-3-5" title="Link to this heading">#</a></h3>
+<p>Assume <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">pressure</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">max_pressure</span></code></span> are already defined integers. Which of the following statements most correctly describes what happens when this code is run?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">pressure</span> <span class="o">&gt;</span> <span class="n">max_pressure</span><span class="p">:</span>
+    <span class="n">trouble</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="k">else</span><span class="p">:</span> 
+    <span class="n">no_trouble</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"We are in trouble"</span><span class="p">,</span> <span class="n">trouble</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q4" value="0">
+<b class='option'>a)</b><p>The code will always output <code class="docutils literal notranslate"><span class="pre">We</span> <span class="pre">are</span> <span class="pre">in</span> <span class="pre">trouble:</span> <span class="pre">True</span></code></p>
+</label><label><input type="radio" name="q4" value="1">
+<b class='option'>b)</b><p>An error will occur if <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">pressure</span> <span class="o">&lt;=</span> <span class="n">max_pressure</span></code></span></p>
+</label><label><input type="radio" name="q4" value="2">
+<b class='option'>c)</b><p>Nothing will ever be printed</p>
+</label><div class="feedback" id="feedback-q4"></div></section>
+<section class="question" id="Question-3-6">
+<h3>Question 3.6<a class="headerlink" href="#Question-3-6" title="Link to this heading">#</a></h3>
+<p>What will be the value of the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span></code></span> after the following piece of code is run?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="mi">2</span> 
+<span class="k">if</span> <span class="nb">max</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">1</span><span class="p">:</span>
+    <span class="n">a</span> <span class="o">=</span> <span class="n">a</span> <span class="o">-</span> <span class="mi">1</span> 
+<span class="k">elif</span> <span class="nb">min</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
+    <span class="n">a</span> <span class="o">=</span> <span class="mi">3</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">a</span> <span class="o">=</span> <span class="n">a</span> <span class="o">+</span> <span class="mi">4</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q5" value="0">
+<b class='option'>a)</b><p>3</p>
+</label><label><input type="radio" name="q5" value="1">
+<b class='option'>b)</b><p>4</p>
+</label><label><input type="radio" name="q5" value="2">
+<b class='option'>c)</b><p>1</p>
+</label><label><input type="radio" name="q5" value="3">
+<b class='option'>d)</b><p>6</p>
+</label><div class="feedback" id="feedback-q5"></div></section>
+<section class="question" id="Question-3-7">
+<h3>Question 3.7<a class="headerlink" href="#Question-3-7" title="Link to this heading">#</a></h3>
+<p>Determine what will be printed after the following code is run</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">situation</span> <span class="o">=</span> <span class="s2">"good"</span>
+<span class="n">pollution_level</span> <span class="o">=</span> <span class="mi">15</span>
+<span class="k">if</span> <span class="n">pollution_level</span> <span class="o">&gt;=</span> <span class="mi">15</span><span class="p">:</span>
+    <span class="n">situation</span> <span class="o">=</span> <span class="s2">"bad"</span>
+<span class="k">if</span> <span class="n">pollution_level</span> <span class="o">&lt;=</span> <span class="mi">20</span><span class="p">:</span>
+    <span class="n">situation</span> <span class="o">=</span> <span class="n">situation</span> <span class="o">+</span> <span class="s2">" but not too bad"</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">situation</span> <span class="o">=</span> <span class="n">situation</span> <span class="o">+</span> <span class="s2">" and we should run for the hills"</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">situation</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q6" value="0">
+<b class='option'>a)</b><p>good</p>
+</label><label><input type="radio" name="q6" value="1">
+<b class='option'>b)</b><p>bad</p>
+</label><label><input type="radio" name="q6" value="2">
+<b class='option'>c)</b><p>bad and we should run for the hills</p>
+</label><label><input type="radio" name="q6" value="3">
+<b class='option'>d)</b><p>bad but not too bad</p>
+</label><div class="feedback" id="feedback-q6"></div></section>
+<section class="question" id="Question-3-8">
+<h3>Question 3.8<a class="headerlink" href="#Question-3-8" title="Link to this heading">#</a></h3>
+<p>Which of the following statements on conditionals is correct?</p>
+<label><input type="radio" name="q7" value="0">
+<b class='option'>a)</b><p>You can combine an arbitrary number of booleans in an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span></code></span> statement using <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ow">and</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ow">or</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ow">not</span></code></span></p>
+</label><label><input type="radio" name="q7" value="1">
+<b class='option'>b)</b><p>You can only use <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ow">or</span></code></span> one time in an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span></code></span> statement</p>
+</label><label><input type="radio" name="q7" value="2">
+<b class='option'>c)</b><p>The <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">else</span></code></span> statement can be placed before an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">elif</span></code></span> statement</p>
+</label><label><input type="radio" name="q7" value="3">
+<b class='option'>d)</b><p>You can put an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">elif</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">else</span></code></span> statement together without an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span></code></span> statement in the beginning</p>
+</label><div class="feedback" id="feedback-q7"></div></section>
+<section class="question" id="Question-3-9">
+<h3>Question 3.9<a class="headerlink" href="#Question-3-9" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="mi">15</span>
+<span class="k">if</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="mi">10</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"too big"</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">a</span> <span class="o">&lt;</span> <span class="mi">5</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"too small"</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"just right"</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q8" value="0">
+<b class='option'>a)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>too big
+</pre></div>
+</div>
+</label><label><input type="radio" name="q8" value="1">
+<b class='option'>b)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>too small
+</pre></div>
+</div>
+</label><label><input type="radio" name="q8" value="2">
+<b class='option'>c)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>just right
+</pre></div>
+</div>
+</label><label><input type="radio" name="q8" value="3">
+<b class='option'>d)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>too big
+just right
+</pre></div>
+</div>
+</label><label><input type="radio" name="q8" value="4">
+<b class='option'>e)</b><p>Nothing gets printed</p>
+</label><div class="feedback" id="feedback-q8"></div></section>
+<section class="question" id="Question-3-10">
+<h3>Question 3.10<a class="headerlink" href="#Question-3-10" title="Link to this heading">#</a></h3>
+<p>What boolean values (<span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">True</span></code></span> or <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">False</span></code></span>) should variables <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">b</span></code></span> take for nothing to be printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">a</span><span class="p">:</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">b</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Mango"</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Avocado"</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q9" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">=</span> <span class="kc">False</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">b</span> <span class="o">=</span> <span class="kc">False</span></code></span></p>
+</label><label><input type="radio" name="q9" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">=</span> <span class="kc">False</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">b</span> <span class="o">=</span> <span class="kc">True</span></code></span></p>
+</label><label><input type="radio" name="q9" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">=</span> <span class="kc">True</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">b</span> <span class="o">=</span> <span class="kc">True</span></code></span></p>
+</label><label><input type="radio" name="q9" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span> <span class="o">=</span> <span class="kc">True</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">b</span> <span class="o">=</span> <span class="kc">False</span></code></span></p>
+</label><div class="feedback" id="feedback-q9"></div></section>
+<section class="question" id="Question-3-11">
+<h3>Question 3.11<a class="headerlink" href="#Question-3-11" title="Link to this heading">#</a></h3>
+<p>The variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">pressure_ok</span></code></span> should be <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">True</span></code></span> if the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">pressure</span></code></span> is within the range defined by the variables <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">max_pressure</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">min_pressure</span></code></span>, otherwise it should be <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">False</span></code></span>. Will the following code correctly assign the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">pressure_ok</span></code></span>?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">pressure</span> <span class="o">&lt;</span> <span class="n">max_pressure</span><span class="p">:</span>
+    <span class="n">pressure_ok</span> <span class="o">=</span> <span class="kc">True</span> 
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">pressure_ok</span> <span class="o">=</span> <span class="kc">False</span> 
+</pre></div>
+</div>
+<label><input type="radio" name="q10" value="0">
+<b class='option'>a)</b><p>No</p>
+</label><label><input type="radio" name="q10" value="1">
+<b class='option'>b)</b><p>Yes</p>
+</label><div class="feedback" id="feedback-q10"></div></section>
+<section class="question" id="Question-3-12">
+<h3>Question 3.12<a class="headerlink" href="#Question-3-12" title="Link to this heading">#</a></h3>
+<p>You are given the boolean variables <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">downpour</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">freezing</span></code></span>, which represent whether there is precipitation and whether the temperature is below 0 degrees Celsius respectively. Snowing will occur when there is precipitation under freezing conditions. Which code snippet correctly defines a new boolean variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">is_snowing</span></code></span> using conditionals?</p>
+<label><input type="radio" name="q11" value="0">
+<b class='option'>a)</b><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">downpour</span><span class="p">:</span>
+    <span class="k">if</span> <span class="n">freezing</span><span class="p">:</span>
+      <span class="n">is_snowing</span> <span class="o">=</span> <span class="kc">True</span>
+    <span class="k">else</span><span class="p">:</span>
+      <span class="n">is_snowing</span> <span class="o">=</span> <span class="kc">False</span>
+</pre></div>
+</div>
+</label><label><input type="radio" name="q11" value="1">
+<b class='option'>b)</b><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">downpour</span> <span class="ow">or</span> <span class="n">freezing</span><span class="p">:</span>
+    <span class="n">is_snowing</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">is_snowing</span> <span class="o">=</span> <span class="kc">False</span>
+</pre></div>
+</div>
+</label><label><input type="radio" name="q11" value="2">
+<b class='option'>c)</b><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">downpour</span> <span class="ow">and</span> <span class="n">freezing</span><span class="p">:</span>
+    <span class="n">is_snowing</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">is_snowing</span> <span class="o">=</span> <span class="kc">False</span>
+</pre></div>
+</div>
+</label><div class="feedback" id="feedback-q11"></div></section>
+<section class="question" id="Question-3-13">
+<h3>Question 3.13<a class="headerlink" href="#Question-3-13" title="Link to this heading">#</a></h3>
+<p>Which of the following statements is correct on conditionals?</p>
+<label><input type="radio" name="q12" value="0">
+<b class='option'>a)</b><p>You can always replace the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ow">and</span></code></span> operator in an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span></code></span> statement with nested <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span><span class="o">-</span><span class="k">else</span></code></span> statements</p>
+</label><label><input type="radio" name="q12" value="1">
+<b class='option'>b)</b><p>You can never replace the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ow">or</span></code></span> operator in an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span></code></span> statement by an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span><span class="o">-</span><span class="k">elif</span></code></span> statement</p>
+</label><label><input type="radio" name="q12" value="2">
+<b class='option'>c)</b><p>You can never make an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span><span class="o">-</span><span class="k">else</span></code></span> statement into an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span><span class="o">-</span><span class="k">elif</span></code></span> statement, not even using the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ow">not</span></code></span> operator in the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">elif</span></code></span> statement</p>
+</label><div class="feedback" id="feedback-q12"></div></section>
+<section class="question" id="Question-3-14">
+<h3>Question 3.14<a class="headerlink" href="#Question-3-14" title="Link to this heading">#</a></h3>
+<p>This piece of code relies on the integer variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">day_number</span></code></span> where 0 is Monday, 1 is Tuesday, and so on to 6 being Sunday. Which expression would you replace <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">condition</span></code></span> with, such that the message is printed on Wednesday?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">condition</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"It is Wednesday."</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q13" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">day_number</span> <span class="o">==</span> <span class="mi">3</span></code></span></p>
+</label><label><input type="radio" name="q13" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">day_number</span> <span class="o">&gt;</span> <span class="mi">2</span></code></span></p>
+</label><label><input type="radio" name="q13" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">day</span> <span class="o">==</span> <span class="s2">"Wednesday"</span></code></span></p>
+</label><label><input type="radio" name="q13" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">day_number</span> <span class="o">==</span> <span class="mi">2</span></code></span></p>
+</label><div class="feedback" id="feedback-q13"></div></section>
+<section class="question" id="Question-3-15">
+<h3>Question 3.15<a class="headerlink" href="#Question-3-15" title="Link to this heading">#</a></h3>
+<p>Which assignment is equivalent to the following lines?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="mi">3</span><span class="p">:</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="k">elif</span> <span class="n">b</span> <span class="o">&lt;</span> <span class="mi">5</span><span class="p">:</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="kc">False</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q14" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">c</span> <span class="o">=</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="mi">3</span> <span class="ow">or</span> <span class="n">b</span> <span class="o">&lt;</span> <span class="mi">5</span></code></span></p>
+</label><label><input type="radio" name="q14" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">c</span> <span class="o">=</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="mi">3</span> <span class="ow">and</span> <span class="n">b</span> <span class="o">&lt;</span> <span class="mi">5</span></code></span></p>
+</label><label><input type="radio" name="q14" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">c</span> <span class="o">=</span> <span class="ow">not</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="mi">3</span> <span class="ow">and</span> <span class="n">b</span> <span class="o">&lt;</span> <span class="mi">5</span></code></span></p>
+</label><label><input type="radio" name="q14" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">c</span> <span class="o">=</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="mi">3</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">b</span> <span class="o">&lt;</span> <span class="mi">5</span></code></span></p>
+</label><div class="feedback" id="feedback-q14"></div></section>
+<section class="question" id="Question-3-16">
+<h3>Question 3.16<a class="headerlink" href="#Question-3-16" title="Link to this heading">#</a></h3>
+<p>Which of the claims about Python syntax is correct?</p>
+<label><input type="radio" name="q15" value="0">
+<b class='option'>a)</b><p>You can use <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">elif</span></code></span> without an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span></code></span> keyword</p>
+</label><label><input type="radio" name="q15" value="1">
+<b class='option'>b)</b><p>You can use <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">else</span></code></span> without an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span></code></span> keyword</p>
+</label><label><input type="radio" name="q15" value="2">
+<b class='option'>c)</b><p>You can use <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">elif</span></code></span> multiple times after a single <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span></code></span> keyword</p>
+</label><label><input type="radio" name="q15" value="3">
+<b class='option'>d)</b><p>You can use <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">else</span></code></span> multiple times after a single <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span></code></span> keyword</p>
+</label><div class="feedback" id="feedback-q15"></div></section>
+<section class="question" id="Question-3-17">
+<h3>Question 3.17<a class="headerlink" href="#Question-3-17" title="Link to this heading">#</a></h3>
+<p>What is stored in the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">my_bool</span></code></span> after the code is executed?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">my_bool</span> <span class="o">=</span> <span class="kc">False</span>
+<span class="k">if</span> <span class="n">my_bool</span><span class="p">:</span>
+    <span class="n">my_bool</span> <span class="o">=</span> <span class="kc">True</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q16" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"False"</span></code></span></p>
+</label><label><input type="radio" name="q16" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"True"</span></code></span></p>
+</label><label><input type="radio" name="q16" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">False</span></code></span></p>
+</label><label><input type="radio" name="q16" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">True</span></code></span></p>
+</label><div class="feedback" id="feedback-q16"></div></section>
+<section class="question" id="Question-3-18">
+<h3>Question 3.18<a class="headerlink" href="#Question-3-18" title="Link to this heading">#</a></h3>
+<p>To make the syntax correct, what could MISSING_LINE be replaced with?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">n</span> <span class="o">==</span> <span class="mi">3</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Omg, it is 3"</span><span class="p">)</span>
+<span class="n">MISSING_LINE</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Omg, it is 5"</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"just a number"</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q17" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span> <span class="n">n</span><span class="o">==</span><span class="mi">5</span><span class="p">:</span></code></span></p>
+</label><label><input type="radio" name="q17" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">elif</span> <span class="n">n</span><span class="o">==</span><span class="mi">5</span><span class="p">:</span></code></span></p>
+</label><label><input type="radio" name="q17" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">else</span><span class="p">:</span></code></span></p>
+</label><label><input type="radio" name="q17" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">n</span><span class="o">==</span><span class="mi">5</span><span class="p">:</span></code></span></p>
+</label><div class="feedback" id="feedback-q17"></div></section>
+<section class="question" id="Question-3-19">
+<h3>Question 3.19<a class="headerlink" href="#Question-3-19" title="Link to this heading">#</a></h3>
+<p>What is the smallest (integer) score a student can achieve to get the grade “C”?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">score</span> <span class="o">&gt;=</span> <span class="mi">90</span><span class="p">:</span>
+    <span class="n">grade</span> <span class="o">=</span> <span class="s2">"A"</span>
+<span class="k">elif</span> <span class="n">score</span> <span class="o">&gt;=</span> <span class="mi">80</span><span class="p">:</span>
+    <span class="n">grade</span> <span class="o">=</span> <span class="s2">"B"</span>
+<span class="k">elif</span> <span class="n">score</span> <span class="o">&gt;</span> <span class="mi">60</span><span class="p">:</span>
+    <span class="n">grade</span> <span class="o">=</span> <span class="s2">"C"</span>
+<span class="k">elif</span> <span class="n">score</span> <span class="o">&gt;</span> <span class="mi">49</span><span class="p">:</span>
+    <span class="n">grade</span> <span class="o">=</span> <span class="s2">"D"</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">grade</span> <span class="o">=</span> <span class="s2">"F"</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q18" value="0">
+<b class='option'>a)</b><p>50</p>
+</label><label><input type="radio" name="q18" value="1">
+<b class='option'>b)</b><p>59</p>
+</label><label><input type="radio" name="q18" value="2">
+<b class='option'>c)</b><p>60</p>
+</label><label><input type="radio" name="q18" value="3">
+<b class='option'>d)</b><p>61</p>
+</label><div class="feedback" id="feedback-q18"></div></section>
+<section class="question" id="Question-3-20">
+<h3>Question 3.20<a class="headerlink" href="#Question-3-20" title="Link to this heading">#</a></h3>
+<p>You are given a numeric variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ph_level</span></code></span> which represents the acidity of a solution. You want to assign a string to the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">solution_type</span></code></span> based on the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ph_level</span></code></span>, i.e. neutral for a value of 7, acidic for smaller than 7 and basic for values larger than 7. Which code snippet does <em>not</em> correctly assign the solution type?</p>
+<label><input type="radio" name="q19" value="0">
+<b class='option'>a)</b><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"neutral"</span>
+<span class="k">if</span> <span class="n">ph_level</span> <span class="o">&lt;</span> <span class="mi">7</span><span class="p">:</span>
+    <span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"acidic"</span>
+<span class="k">elif</span> <span class="n">ph_level</span> <span class="o">&gt;</span> <span class="mi">7</span><span class="p">:</span>
+    <span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"basic"</span>
+</pre></div>
+</div>
+</label><label><input type="radio" name="q19" value="1">
+<b class='option'>b)</b><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">ph_level</span> <span class="o">&lt;</span> <span class="mi">7</span><span class="p">:</span>
+    <span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"acidic"</span>
+<span class="k">elif</span> <span class="n">ph_level</span> <span class="o">&gt;</span> <span class="mi">7</span><span class="p">:</span>
+    <span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"basic"</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"neutral"</span>
+</pre></div>
+</div>
+</label><label><input type="radio" name="q19" value="2">
+<b class='option'>c)</b><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">ph_level</span> <span class="o">&lt;</span> <span class="mi">7</span><span class="p">:</span>
+    <span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"acidic"</span>
+<span class="k">if</span> <span class="n">ph_level</span> <span class="o">&gt;</span> <span class="mi">7</span><span class="p">:</span>
+    <span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"basic"</span>
+<span class="k">if</span> <span class="n">ph_level</span> <span class="o">==</span> <span class="mi">7</span><span class="p">:</span>
+    <span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"neutral"</span>
+</pre></div>
+</div>
+</label><label><input type="radio" name="q19" value="3">
+<b class='option'>d)</b><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">ph_level</span> <span class="o">&lt;</span> <span class="mi">7</span><span class="p">:</span>
+    <span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"acidic"</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"basic"</span>
+<span class="k">if</span> <span class="n">ph_level</span> <span class="o">==</span> <span class="mi">7</span><span class="p">:</span>
+    <span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"neutral"</span>
+</pre></div>
+</div>
+</label><label><input type="radio" name="q19" value="4">
+<b class='option'>e)</b><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">ph_level</span> <span class="o">&lt;</span> <span class="mi">7</span><span class="p">:</span>
+    <span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"acidic"</span>
+<span class="k">if</span> <span class="n">ph_level</span> <span class="o">&gt;</span> <span class="mi">7</span><span class="p">:</span>
+    <span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"basic"</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">solution_type</span> <span class="o">=</span> <span class="s2">"neutral"</span>
+</pre></div>
+</div>
+</label><div class="feedback" id="feedback-q19"></div></section>
+
+        <button class="check-quiz-button" onclick="checkQuiz(this, [1, 1, 1, 2, 2, 2, 1, 8, 2, 2, 2, 1, 4, 1, 8, 2, 2, 4, 1, 1])">Check answers</button> 
+        <button onclick="resetQuiz(this)">Reset</button>
+        <div class="feedback" id="quiz-feedback"></div>
+        </div>    
+        </section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../_scratch/w03.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 3: Conditionals</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week03_inclass.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 3: In-Class</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reading-material">Reading Material</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#copy-and-run">Copy-and-Run</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-1-basic-if-statements">Prep 3.1: Basic If Statements</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-2-the-anatomy-of-an-if-statement">Prep 3.2: The Anatomy of an If Statement</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-3-changing-the-condition">Prep 3.3: Changing the Condition</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-4-using-boolean-variables-as-conditions">Prep 3.4: Using Boolean Variables as Conditions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-5-the-if-else-statement">Prep 3.5: The If-Else Statement</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-6-nested-if-statements">Prep 3.6: Nested If Statements</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-7-the-elif-clause">Prep 3.7: The Elif Clause</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-8-the-flow-of-control">Prep 3.8: The Flow of Control</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-9-conditionals-in-use">Prep 3.9: Conditionals in Use</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-10-comparing-strings">Prep 3.10: Comparing Strings</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-11-debug-syntax-errors-in-conditionals">Prep 3.11: Debug Syntax Errors in Conditionals</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-12-debug-logical-errors-in-conditionals">Prep 3.12: Debug Logical Errors in Conditionals</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-3-13-predict-the-output">Prep 3.13: Predict the Output</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#self-quiz">Self Quiz</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-1">Question 3.1</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-2">Question 3.2</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-3">Question 3.3</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-4">Question 3.4</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-5">Question 3.5</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-6">Question 3.6</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-7">Question 3.7</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-8">Question 3.8</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-9">Question 3.9</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-10">Question 3.10</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-11">Question 3.11</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-12">Question 3.12</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-13">Question 3.13</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-14">Question 3.14</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-15">Question 3.15</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-16">Question 3.16</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-17">Question 3.17</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-18">Question 3.18</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-19">Question 3.19</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-3-20">Question 3.20</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

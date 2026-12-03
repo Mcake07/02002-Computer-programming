@@ -1,0 +1,874 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 13: In-Class &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week13_inclass';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 13: Closure" href="week13_closure.html" />
+    <link rel="prev" title="Week 13: Preparation" href="week13_prep.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 13: In-Class</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-13-1-lines-containing">Demo 13.1: Lines Containing</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-13-2-predator-prey-update">Code 13.2: Predator-Prey Update</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-13-3-predator-prey-evolution">Code 13.3: Predator-Prey Evolution</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-13-4-predator-prey-module">Code 13.4: Predator-Prey Module</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-13-5-allee-effect-analysis">Problem 13.5: Allee Effect Analysis</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 13: Modules" src="../_images/w13.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-13-in-class">
+<h1>Week 13: In-Class<a class="headerlink" href="#week-13-in-class" title="Link to this heading">#</a></h1>
+<section id="demo">
+<h2>Demo<a class="headerlink" href="#demo" title="Link to this heading">#</a></h2>
+<section id="demo-13-1-lines-containing">
+<h3>Demo 13.1: Lines Containing<a class="headerlink" href="#demo-13-1-lines-containing" title="Link to this heading">#</a></h3>
+<p>Given a text file and a target string, you want to determine how many lines contain the target string. Each line that contains the target counts once, no matter how many times it appears.</p>
+<div class=" task admonition">
+<p class="admonition-title"> Problem Analysis</p>
+<p>Download and unzip <a class="download reference external" href="../zips/week13_demo.zip">week13_demo.zip</a>.
+Examine the folder structure and all files in the unzipped directory.
+Identify the test script and read it.</p>
+<p>Which files does the test script rely on, and for what purposes?</p>
+<div class="poll">
+<p><label><input type="checkbox"> <code class="docutils literal notranslate"><span class="pre">dummy.pdf</span></code></label></p>
+<p><label><input type="checkbox"> <code class="docutils literal notranslate"><span class="pre">lines_containing.py</span></code></label></p>
+<p><label><input type="checkbox"> <code class="docutils literal notranslate"><span class="pre">files/lines1.txt</span></code></label></p>
+</div>
+<p>What should the CWD be when you run the test script? Imagine a friend unzipped the folder into their <code class="docutils literal notranslate"><span class="pre">Downloads</span></code> folder.</p>
+<div class="poll">
+<p><label><input type="radio" name="w13-cwd"> <code class="docutils literal notranslate"><span class="pre">C:\Users\anna\Downloads</span></code></label></p>
+<p><label><input type="radio" name="w13-cwd"> <code class="docutils literal notranslate"><span class="pre">C:\Users\anna\Downloads\week13_demo</span></code></label></p>
+<p><label><input type="radio" name="w13-cwd"> <code class="docutils literal notranslate"><span class="pre">C:\Users\anna\Downloads\week13_demo\week13</span></code></label></p>
+<p><label><input type="radio" name="w13-cwd"> <code class="docutils literal notranslate"><span class="pre">C:\Users\anna\Downloads\week13_demo\week13\files</span></code></label></p>
+</div></div>
+<div class=" demo  dropdown admonition">
+<p class="admonition-title"> Demo</p>
+<p>Write a function which takes as input a filename and a target string, and returns the number of lines in the file that contain the target string.</p>
+<p>Consider the following file:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-default notranslate"><div class="sd-card file-content highlight"><code class="filename-label docutils literal notranslate"><span class="pre">files/lines1.txt</span></code><pre id="codecell1" tabindex="-1">Hello there.
+A good day to you.
+This is a grand morning.
+
+</pre></div></div></div></div>
+</div>
+<p>Given this file and the target string <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'a'</span></code></span> the function behaves as follows:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> lines_containing('files/lines1.txt', 'a')
+2
+</span></pre></div></div></div>
+</div>
+<p>The filename and requirements are:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">lines_containing.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">lines_containing</span><span class="n">(filename, target)</span></code></span></p>
+<p>Counts the number of lines containing the target.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>Path to a file with some lines of text.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">target</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The target to search for.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p></li>
+</ul>
+</td><td>
+<p>Number of lines containing the target.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="coding-practice">
+<h2>Coding Practice<a class="headerlink" href="#coding-practice" title="Link to this heading">#</a></h2>
+<section id="code-13-2-predator-prey-update">
+<h3>Code 13.2: Predator-Prey Update<a class="headerlink" href="#code-13-2-predator-prey-update" title="Link to this heading">#</a></h3>
+<p>We will write a Python module to simulate and visualize population dynamics of a predator-prey system.</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{aligned}
+\Delta N &amp;= r N \left(1 - \frac{N}{K}\right) - a P \frac{N}{N + D}\\
+\Delta P &amp;= s P \left(1 - \frac{mP}{N}\right)
+\end{aligned}
+\end{split}\]</div>
+<p>with the parameters <span class="math notranslate nohighlight">\(r\)</span>, <span class="math notranslate nohighlight">\(K\)</span>, <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(D\)</span>, <span class="math notranslate nohighlight">\(s\)</span>, and <span class="math notranslate nohighlight">\(m\)</span>. Here, <span class="math notranslate nohighlight">\(N\)</span> and <span class="math notranslate nohighlight">\(P\)</span> are the population sizes of the prey and predator, respectively, and <span class="math notranslate nohighlight">\(\Delta N\)</span> and <span class="math notranslate nohighlight">\(\Delta P\)</span> are the changes in the population sizes per unit time.</p>
+<p>We will test the code using the parameters <span class="math notranslate nohighlight">\(r=0.16\)</span>, <span class="math notranslate nohighlight">\(K=2400\)</span>, <span class="math notranslate nohighlight">\(a=5\)</span>, <span class="math notranslate nohighlight">\(D=1000\)</span>, <span class="math notranslate nohighlight">\(s=0.01\)</span>, and <span class="math notranslate nohighlight">\(m=2\)</span>, with the initial population sizes <span class="math notranslate nohighlight">\(N_0=120\)</span> and <span class="math notranslate nohighlight">\(P_0=40\)</span>. You can assume that the population sizes are in thousands, and that the time unit is one week.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Explanation of the model</p>
+<p>Here is an explanation of the model, but you don’t need to read it to complete the exercise.</p>
+<p>The model attempts to describe the dynamics of a biological system in which two species interact, one as a predator (fox) and the other as prey (rabbit).  According to the model, in absence of the predator, the prey population grows with the growth constant <span class="math notranslate nohighlight">\(r\)</span> and carrying capacity <span class="math notranslate nohighlight">\(K\)</span>. But prey population is subject to predation. If the prey population is abundant, each predator consumes <span class="math notranslate nohighlight">\(a\)</span> prey, while <span class="math notranslate nohighlight">\(D\)</span> is the number of prey required for half-maximal predation. The predator population grows with the growth constant <span class="math notranslate nohighlight">\(s\)</span>, and carrying capacity proportional to the prey population, where <span class="math notranslate nohighlight">\(m\)</span> is the number of prey needed to carry one predator.</p>
+</div>
+<p>Our goal is to define a class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">PredatorPrey</span></code></span>, where objects of this class store the parameters of the model. The class should have a method which updates the population sizes according to the model’s equations.</p>
+<p>Start by defining the class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">PredatorPrey</span></code></span> and the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__init__</span></code></span> method which initializes the six attributes of the class. You should also write a <span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__str__</span></code></span> method which returns a string with the parameters of the model.</p>
+<div class=" tip  dropdown admonition">
+<p class="admonition-title"> Check</p>
+<p>At this point, you should be able to achieve the behavior similar to below, but you can choose to construct the string with the parameters differently.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> print(PredatorPrey(0.16, 2400, 5, 1000, 0.01, 2))
+r:0.16, K:2400, a:5, D:1000, s:0.01, m:2
+</span></pre></div></div></div>
+</div>
+</div>
+<p>Now we want to write the method <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">update</span></code></span> which given the population sizes of the prey and predator returns the updated population sizes. The method should, apart from <span class=highlight><span></span><code class="docutils literal notranslate"><span class="bp">self</span></code></span>, take two arguments <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">N</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">P</span></code></span> which are the population sizes. Inside the method calculate the values of <span class="math notranslate nohighlight">\(\Delta N\)</span> and <span class="math notranslate nohighlight">\(\Delta P\)</span> and return the tuple with <span class="math notranslate nohighlight">\(N + \Delta N\)</span> and <span class="math notranslate nohighlight">\(P + \Delta P\)</span>.</p>
+<div class=" tip  dropdown admonition">
+<p class="admonition-title"> Check</p>
+<p>At this point, you should be able to achieve the behavior similar to below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> model = PredatorPrey(0.16, 2400, 5, 1000, 0.01, 2)
+>>> model.update(120, 40)
+(116.81142857142856, 40.13333333333333)
+</span></pre></div></div></div>
+</div>
+</div>
+<p>Now we can use the class for the first attempt to simulate the population dynamics. Starting with the parameters as in the check above, write a for-loop which updates the population sizes for 1000 iterations. In the loop, plot the population sizes of the prey and predator as a point in the predator-prey plane using the Matplotlib library. Your plot should look similar to the one below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<img alt="../_images/a1bc8c85ff3b37596d8c56ca1e2aded1bd8124253244f87355133580a4e945a0.png" src="../_images/a1bc8c85ff3b37596d8c56ca1e2aded1bd8124253244f87355133580a4e945a0.png" />
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>For update, you can use tuple unpacking <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">N</span><span class="p">,</span> <span class="n">P</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">N</span><span class="p">,</span> <span class="n">P</span><span class="p">)</span></code></span>. For plotting, use <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">N</span><span class="p">,</span> <span class="n">P</span><span class="p">,</span> <span class="s1">'b.'</span><span class="p">)</span></code></span>.</p>
+</div>
+<p>Try also plotting the time evolution of the population sizes of the prey and predator. Use a new for-loop for this plot, placed after the first one, so the two plots are not drawn in the same figure. Your plot should look similar to the one below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<img alt="../_images/46274927a773fd79f24b4520485fe06aee4059eac5b61e52a366639550371a82.png" src="../_images/46274927a773fd79f24b4520485fe06aee4059eac5b61e52a366639550371a82.png" />
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Plot predator and prey against the iterator of the for-loop. Use different colors for the two species, for example, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">i</span><span class="p">,</span> <span class="n">N</span><span class="p">,</span> <span class="s1">'r.'</span><span class="p">)</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">i</span><span class="p">,</span> <span class="n">P</span><span class="p">,</span> <span class="s1">'b.'</span><span class="p">)</span></code></span>.</p>
+</div>
+</section>
+<section id="code-13-3-predator-prey-evolution">
+<h3>Code 13.3: Predator-Prey Evolution<a class="headerlink" href="#code-13-3-predator-prey-evolution" title="Link to this heading">#</a></h3>
+<p>We would like to plot the evolution as a curve, and not as points. To do this, we need to store the population sizes in a list.</p>
+<p>Modify your code such that you before the loop define two lists <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">N_values</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">P_values</span></code></span>, which initially only contain the initial population sizes. In the loop, append the updated population sizes to the lists. After the loop, plot the lists using the Matplotlib library. Your plot should look similar to the one below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<img alt="../_images/45b2a32536cd3dbfcec4c3e0c53c26d7c17ee692fcfe3a9d9ed28e2b76c48a5d.png" src="../_images/45b2a32536cd3dbfcec4c3e0c53c26d7c17ee692fcfe3a9d9ed28e2b76c48a5d.png" />
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>For a compact code, you can use tuple unpacking when defining lists <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">N_values</span><span class="p">,</span> <span class="n">P_values</span> <span class="o">=</span> <span class="p">[</span><span class="n">N</span><span class="p">],</span> <span class="p">[</span><span class="n">P</span><span class="p">]</span></code></span>. Make sure to plot outside the body of the for-loop.</p>
+</div>
+<p>Instead of looping in the main code, write a method <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">evolve</span></code></span> in the class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">PredatorPrey</span></code></span>. The method should take the initial population sizes and the number of iterations as arguments. The method should return the lists <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">N_values</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">P_values</span></code></span>.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check</p>
+<p>At this point, running the code block below should produce the plot similar to the one above.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">model</span> <span class="o">=</span> <span class="n">PredatorPrey</span><span class="p">(</span><span class="mf">0.16</span><span class="p">,</span> <span class="mi">2400</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="n">N_values</span><span class="p">,</span> <span class="n">P_values</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">evolve</span><span class="p">(</span><span class="mi">120</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">N_values</span><span class="p">,</span> <span class="n">P_values</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<p>Instead of plotting in the main code, define a method <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">plot_evolution</span></code></span> in the class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">PredatorPrey</span></code></span>. The method should take the initial population sizes and the number of iterations as arguments. The method should produce two plots. The first is a phase plot where prey and predator populations are plotted against each other. The second is a time plot where prey and predator populations are plotted against the iteration number. Add as much information to the plots as you find useful: labels, titles, legends, etc. The code below shows how the method should be used, and you can look at the produced plots for inspiration.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">model</span> <span class="o">=</span> <span class="n">PredatorPrey</span><span class="p">(</span><span class="mf">0.16</span><span class="p">,</span> <span class="mi">2400</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="n">model</span><span class="o">.</span><span class="n">plot_evolution</span><span class="p">(</span><span class="mi">120</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<img alt="../_images/0c941f5b87631893ce2bb432c7e594ca7b0f7d44b22b46cee448e0d103158404.png" src="../_images/0c941f5b87631893ce2bb432c7e594ca7b0f7d44b22b46cee448e0d103158404.png" />
+<img alt="../_images/60608875560aae49a15871454f781333b88e8396fdcc62e41ff8737c37910912.png" src="../_images/60608875560aae49a15871454f781333b88e8396fdcc62e41ff8737c37910912.png" />
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>To make a title with multiple lines, use <span class=highlight><span></span><code class="docutils literal notranslate">\<span class="n">n</span></code></span> in the string, for example, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">'Predator-Prey Model</span><span class="se">\n</span><span class="s1">Phase Plot'</span><span class="p">)</span></code></span>.</p>
+</div>
+</section>
+<section id="code-13-4-predator-prey-module">
+<h3>Code 13.4: Predator-Prey Module<a class="headerlink" href="#code-13-4-predator-prey-module" title="Link to this heading">#</a></h3>
+<p>Once you have a well-working class, divide your code into two Python files. Name one file <code class="docutils literal notranslate"><span class="pre">predator_prey.py</span></code> and keep only the class definition in it. This is the module we produced. You need to import Matplotlib in the module, since you use it in the method which plots the evolution. Name the other file <code class="docutils literal notranslate"><span class="pre">predator_prey_simulation.py</span></code>. This is the main script. In the main script, import the class from the module.  Use the class to produce the plots as in the previous exercise.</p>
+<p>If you have done everything correctly, your main script only needs to contain three lines of code.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check</p>
+<p>At this point, the code below executed from the main script should produce the plots.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">predator_prey</span><span class="w"> </span><span class="kn">import</span> <span class="n">PredatorPrey</span> <span class="k">as</span> <span class="n">PP</span>
+
+<span class="n">model</span> <span class="o">=</span> <span class="n">PP</span><span class="p">(</span><span class="mf">0.16</span><span class="p">,</span> <span class="mi">2400</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="n">model</span><span class="o">.</span><span class="n">plot_evolution</span><span class="p">(</span><span class="mi">120</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<p>By separating your code in the module and the script, you can reuse the module in other scripts, and your script is simpler and easier to read.</p>
+</section>
+</section>
+<section id="problem-solving">
+<h2>Problem Solving<a class="headerlink" href="#problem-solving" title="Link to this heading">#</a></h2>
+<section id="problem-13-5-allee-effect-analysis">
+<h3>Problem 13.5: Allee Effect Analysis<a class="headerlink" href="#problem-13-5-allee-effect-analysis" title="Link to this heading">#</a></h3>
+<p>You should write a Python module which can be used to analyze the Allee effect in a population. The Allee effect is modeled using the differential equation</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{\mathrm{d}N}{\mathrm{d}t} = r N \left(1 - \frac{N}{K}\right) \left(\frac{N}{A} - 1\right)
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(N\)</span> is the population size, <span class="math notranslate nohighlight">\(r\)</span> is the growth rate, <span class="math notranslate nohighlight">\(K\)</span> is the carrying capacity, and <span class="math notranslate nohighlight">\(A&lt;K\)</span> is the Allee threshold.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Explanation of the model</p>
+<p>Here is an explanation of the model, but you don’t need to read it to complete the exercise.</p>
+<p>The model attempts to describe the dynamics of a biological system in which the population growth rate decreases at low population sizes, and reaches saturation at high population sizes. The factor <span class="math notranslate nohighlight">\(rN\)</span> describes exponential growth in the absence of other effects. The factor <span class="math notranslate nohighlight">\((1-N/K)\)</span> describes saturation: if the population size is close to carrying capacity <span class="math notranslate nohighlight">\(K\)</span>, this factor is close to zero, and the growth rate is small. If the population is larger than <span class="math notranslate nohighlight">\(K\)</span>, this factor is negative, and the growth rate is negative. The population will therefore stabilize at <span class="math notranslate nohighlight">\(K\)</span>. The factor <span class="math notranslate nohighlight">\((N/A - 1)\)</span> describes the Allee effect: if the population size is below the Allee threshold <span class="math notranslate nohighlight">\(A\)</span>, this factor is negative, and the growth rate is negative. This means that the population size decreases if it is below the Allee threshold.</p>
+</div>
+<p>You should make a class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">AlleeEffect</span></code></span> which has the following methods:</p>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__init__</span></code></span> which initializes the attributes of the class, which are the growth rate <span class="math notranslate nohighlight">\(r\)</span>, the carrying capacity <span class="math notranslate nohighlight">\(K\)</span>, and the Allee threshold <span class="math notranslate nohighlight">\(A\)</span>.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__str__</span></code></span> which returns a string with the parameters of the model. You can choose the format of the string.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">update</span></code></span> which given the population size <span class="math notranslate nohighlight">\(N\)</span> and the time step <span class="math notranslate nohighlight">\(\Delta t\)</span> returns the updated population size <span class="math notranslate nohighlight">\(N + \frac{\mathrm{d}N}{\mathrm{d}t}\Delta t\)</span>.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">evolve</span></code></span> which given the initial population size, the total time <span class="math notranslate nohighlight">\(T\)</span>, and the time step <span class="math notranslate nohighlight">\(\Delta t\)</span> returns the list of time steps and the list of population sizes. The list of time steps should start with 0, increase by <span class="math notranslate nohighlight">\(\Delta t\)</span>, and end with the total time <span class="math notranslate nohighlight">\(T\)</span>. The list of population sizes should start with the initial population size and be updated using the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">update</span></code></span> method.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">plot_evolutions</span></code></span> which given the list of initial population sizes, the total time <span class="math notranslate nohighlight">\(T\)</span>, and the time step <span class="math notranslate nohighlight">\(\Delta t\)</span>, produces a plot of the population sizes as a function of time. The plot should contain as many curves as there are initial population sizes.</p></li>
+</ul>
+<p>Place the class in the module <code class="docutils literal notranslate"><span class="pre">allee_effect.py</span></code> and write a script <code class="docutils literal notranslate"><span class="pre">allee_effect_simulation.py</span></code> which imports the class and uses it to produce a plot of the population size as a function of time. Use the parameters <span class="math notranslate nohighlight">\(r=0.03\)</span>, <span class="math notranslate nohighlight">\(K=9000\)</span>, and <span class="math notranslate nohighlight">\(A=1000\)</span>, a number of initial population sizes in an interval between 0 and 10000, the time step <span class="math notranslate nohighlight">\(\Delta t=0.1\)</span> and the total time <span class="math notranslate nohighlight">\(T=100\)</span>.</p>
+<p>Look at the code below and the plot for the desired behavior of the script.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">allee_effect</span><span class="w"> </span><span class="kn">import</span> <span class="n">AlleeEffect</span> <span class="k">as</span> <span class="n">AE</span>
+<span class="n">model</span> <span class="o">=</span> <span class="n">AE</span><span class="p">(</span><span class="mf">0.03</span><span class="p">,</span> <span class="mi">9000</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
+<span class="n">model</span><span class="o">.</span><span class="n">plot_evolutions</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10000</span><span class="p">,</span> <span class="mi">100</span><span class="p">)),</span> <span class="mi">100</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<img alt="../_images/b04f50aeb46a4e5fe73294a3d44237c7ccc570b0802d999e2eaada9d6f054ae1.png" src="../_images/b04f50aeb46a4e5fe73294a3d44237c7ccc570b0802d999e2eaada9d6f054ae1.png" />
+</div>
+</div>
+<h2>Solutions to Demo Tasks</h2><div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 13.1: Lines Containing</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">lines_containing</span><span class="p">(</span><span class="n">filename</span><span class="p">,</span> <span class="n">target</span><span class="p">):</span>
+    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">filename</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+        <span class="n">content</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+    <span class="n">count</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">content</span><span class="o">.</span><span class="n">splitlines</span><span class="p">():</span>
+        <span class="n">count</span> <span class="o">+=</span> <span class="n">target</span> <span class="ow">in</span> <span class="n">line</span>
+    <span class="k">return</span> <span class="n">count</span>
+</pre></div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="week13_prep.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 13: Preparation</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week13_closure.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 13: Closure</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-13-1-lines-containing">Demo 13.1: Lines Containing</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-13-2-predator-prey-update">Code 13.2: Predator-Prey Update</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-13-3-predator-prey-evolution">Code 13.3: Predator-Prey Evolution</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-13-4-predator-prey-module">Code 13.4: Predator-Prey Module</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-13-5-allee-effect-analysis">Problem 13.5: Allee Effect Analysis</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,1004 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 8: In-Class &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week08_inclass';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 8: Closure" href="week08_closure.html" />
+    <link rel="prev" title="Week 8: Preparation" href="week08_prep.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 8: In-Class</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-8-1-phonebook-merge">Demo 8.1: Phonebook Merge</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-8-2-inventory-management">Code 8.2: Inventory Management</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-8-3-weather-station">Code 8.3: Weather Station</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-8-4-data-statistics">Code 8.4: Data Statistics</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-8-5-energy-expenditure">Problem 8.5: Energy Expenditure</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-8-6-player-scores">Problem 8.6: Player Scores</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-8-7-social-network">Problem 8.7: Social Network</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 8: Dictionaries and Tuples" src="../_images/w08.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-8-in-class">
+<h1>Week 8: In-Class<a class="headerlink" href="#week-8-in-class" title="Link to this heading">#</a></h1>
+<section id="demo">
+<h2>Demo<a class="headerlink" href="#demo" title="Link to this heading">#</a></h2>
+<section id="demo-8-1-phonebook-merge">
+<h3>Demo 8.1: Phonebook Merge<a class="headerlink" href="#demo-8-1-phonebook-merge" title="Link to this heading">#</a></h3>
+<p>A phonebook is represented as a dictionary where each key is a contact’s name, and the corresponding value is a list of phone numbers associated with that contact. As an example, consider the two phonebooks given below:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">phonebook</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'Liv'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'55511112'</span><span class="p">,</span> <span class="s1">'18777890'</span><span class="p">],</span>
+             <span class="s1">'Mads'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'27274445'</span><span class="p">,</span> <span class="s1">'48533336'</span><span class="p">],</span>
+             <span class="s1">'Steve'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'45455555'</span><span class="p">,</span> <span class="s1">'25455525'</span><span class="p">]}</span>
+
+<span class="n">second_phonebook</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'Anna'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'89577772'</span><span class="p">],</span>
+                    <span class="s1">'Steve'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'25257755'</span><span class="p">,</span> <span class="s1">'25455525'</span><span class="p">],</span>
+                    <span class="s1">'Mads'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'48533336'</span><span class="p">,</span> <span class="s1">'27274445'</span><span class="p">]}</span>
+</pre></div>
+</div>
+<p>Given a second phonebook, we want to add its content to the first phonebook, but without creating duplicates. Specifically:</p>
+<ul class="simple">
+<li><p>If a name from the second phonebook is not present in the first phonebook, it should be added to the first phonebook along with its associated phone numbers.</p></li>
+<li><p>If a name from the second phonebook is already present in the first phonebook, then we look at the two lists of phone numbers for that name. Phone numbers that are only present in the second list should be added to the end of the first list in the order they occur in the second list.</p></li>
+</ul>
+<div class="task admonition">
+<p class="admonition-title">Pen &amp; Paper</p>
+<p>Make a test for the function you are going to write. Using the two phonebooks above, write down what the expected value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">phonebook</span></code></span> should be after adding the second phonebook.</p>
+</div>
+<div class=" demo  dropdown admonition">
+<p class="admonition-title"> Demo</p>
+<p>Write a function that takes two dictionaries representing phonebooks as input. The function should not have a return statement, but it should modify the first phonebook by adding the content from the second phonebook.</p>
+<p>The expected behavior of the function is shown below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> phonebook_merge(phonebook, second_phonebook)
+>>> phonebook
+{'Liv': ['55511112', '18777890'],
+ 'Mads': ['27274445', '48533336'],
+ 'Steve': ['45455555', '25455525', '25257755'],
+ 'Anna': ['89577772']}
+</span></pre></div></div></div>
+</div>
+<p>The filename and requirements are in the box below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">phonebook_merge.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">phonebook_merge</span><span class="n">(phonebook, second_phonebook)</span></code></span></p>
+<p>Modifies the dictionary <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">phonebook</span></code></span> by adding the content from <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">second_phonebook</span></code></span> while avoiding duplicates.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">phonebook</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">dict</span></code></span></p>
+</td><td>
+<p>A dictionary containing names and lists of phone numbers.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">second_phonebook</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">dict</span></code></span></p>
+</td><td>
+<p>A second dictionary containing names and lists of phone numbers.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>Use the following script to check your function <a class="reference download internal" download="" href="../_downloads/27524a75816c8bc5dde9b9f070961abc/test_phonebook_merge.py"><code class="xref download docutils literal notranslate"><span class="pre">test_phonebook_merge.py</span></code></a>.</p>
+</div>
+</section>
+</section>
+<section id="coding-practice">
+<h2>Coding Practice<a class="headerlink" href="#coding-practice" title="Link to this heading">#</a></h2>
+<section id="code-8-2-inventory-management">
+<h3>Code 8.2: Inventory Management<a class="headerlink" href="#code-8-2-inventory-management" title="Link to this heading">#</a></h3>
+<p>The dictionary below represents the inventory of a store, where each key of the dictionary is a string naming an item, for instance <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'apples'</span></code></span>, and each value is the quantity of that item in the store.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">inventory</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"apples"</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span>
+    <span class="s2">"bananas"</span><span class="p">:</span> <span class="mi">5</span><span class="p">,</span>
+    <span class="s2">"oranges"</span><span class="p">:</span> <span class="mi">8</span><span class="p">,</span>
+    <span class="s2">"kiwis"</span><span class="p">:</span> <span class="mi">7</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>Write a function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">restock_inventory</span></code></span> that takes as input a dictionary with the same structure as <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">inventory</span></code></span> and an integer representing how many units to add to each item. The function should increase the quantity of each item in the inventory by the given restock amount and then return the updated dictionary.</p>
+<p>The expected output of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">restock_inventory</span></code></span> is shown below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> inventory = {
+...     "apples": 10,
+...     "bananas": 5,
+...     "oranges": 8,
+...     "kiwis": 7
+... }
+>>> restock_inventory(inventory, 3)
+{'apples': 13, 'bananas': 8, 'oranges': 11, 'kiwis': 10}
+>>> restock_inventory(inventory, 2)
+{'apples': 15, 'bananas': 10, 'oranges': 13, 'kiwis': 12}
+>>> restock_inventory(inventory, 1)
+{'apples': 16, 'bananas': 11, 'oranges': 14, 'kiwis': 13}
+</span></pre></div></div></div>
+</div>
+</section>
+<section id="code-8-3-weather-station">
+<span id="w08-weather-station"></span><h3>Code 8.3: Weather Station<a class="headerlink" href="#code-8-3-weather-station" title="Link to this heading">#</a></h3>
+<p>Create a dictionary which represents a weather station. The dictionary should have 5 keys: <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"station_name"</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"is_operational"</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"city"</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"country"</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"construction_year"</span></code></span>. You can see the value of each key in the image below.</p>
+<div class="center" style="width: 75%;">
+<p><img alt="image" src="../_images/w8_code_8_1.png" /></p>
+</div><p>Now modify the dictionary by adding the key <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"temperature_readings"</span></code></span> with the value <span class=highlight><span></span><code class="docutils literal notranslate"><span class="p">[</span><span class="mf">20.1</span><span class="p">,</span> <span class="mf">21.3</span><span class="p">,</span> <span class="mf">19.8</span><span class="p">,</span> <span class="mf">22.0</span><span class="p">]</span></code></span>. Also add the key <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"wind_speed_readings"</span></code></span> with the value <span class=highlight><span></span><code class="docutils literal notranslate"><span class="p">[</span><span class="mf">5.2</span><span class="p">,</span> <span class="mf">3.4</span><span class="p">,</span> <span class="mf">7.1</span><span class="p">,</span> <span class="mf">15.6</span><span class="p">]</span></code></span>.</p>
+<p>Write a for-loop that prints all key-value pairs of the dictionary <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">weather_station</span></code></span>. Look at your output and confirm that the dictionary has the correct keys and values.</p>
+<p>Now write a function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">get_average_readings</span></code></span> which takes as input a dictionary with the same structure as <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">weather_station</span></code></span>. The function should return a tuple with two values: the average of the wind speed readings and the average of the temperature readings. Test the function with the dictionary <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">weather_station</span></code></span> and print the results.</p>
+</section>
+<section id="code-8-4-data-statistics">
+<h3>Code 8.4: Data Statistics<a class="headerlink" href="#code-8-4-data-statistics" title="Link to this heading">#</a></h3>
+<p>Write a function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">data_statistics</span></code></span> which, given a list of experiment values and an experiment name, returns a dictionary containing the following key-value pairs:</p>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"experiment_name"</span></code></span>: The name of the experiment.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"experiment_values"</span></code></span>: The list of experiment values.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"mean_val"</span></code></span>: The mean of the experiment values.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"standard_deviation"</span></code></span>: The standard deviation of the experiment values.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"max_val"</span></code></span>: The maximum of the experiment values.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"min_val"</span></code></span>: The minimum of the experiment values.</p></li>
+</ul>
+<p>The standard deviation <span class="math notranslate nohighlight">\(\sigma\)</span> of a sequence of values can be found using the formula below:</p>
+<div class="math notranslate nohighlight">
+\[
+\sigma=\sqrt{\frac{\sum\left(x_i-\mu\right)^2}{N}}
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(x_{i}\)</span> denotes value <span class="math notranslate nohighlight">\(i\)</span> in the sequence, <span class="math notranslate nohighlight">\(\mu\)</span> is the mean of the sequence and <span class="math notranslate nohighlight">\(N\)</span> is the length of the sequence.</p>
+<p>To test your function, you can use the example data given below:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">experiment_name</span> <span class="o">=</span> <span class="s2">"standard_values"</span>
+<span class="n">experiment_values</span> <span class="o">=</span> <span class="p">[</span><span class="mf">1.30</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.01</span><span class="p">,</span>  <span class="mf">1.35</span><span class="p">,</span>  <span class="mf">0.31</span><span class="p">,</span>  <span class="mf">0.35</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.61</span><span class="p">,</span>  <span class="mf">1.39</span><span class="p">,</span>  <span class="mf">1.19</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.07</span><span class="p">,</span>  <span class="mf">0.34</span><span class="p">]</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="problem-solving">
+<h2>Problem Solving<a class="headerlink" href="#problem-solving" title="Link to this heading">#</a></h2>
+<section id="problem-8-5-energy-expenditure">
+<h3>Problem 8.5: Energy Expenditure<a class="headerlink" href="#problem-8-5-energy-expenditure" title="Link to this heading">#</a></h3>
+<p>Energy expenditure is a measure of how many calories a body burns throughout a day. Total energy expenditure (TEE) can be calculated as</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{TEE} = \mathrm{BEE} \cdot \mathrm{AF}\]</div>
+<p>where AF is the activity factor, and BEE is the basal energy expenditure covering essential functions like breathing, circulation, and digestion.</p>
+<p>The BEE for males and females is</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{BEE}_\mathrm{male} = 66 + (13.7 \cdot \text{weight}) + (5.0 \cdot \text{height}) - (6.8 \cdot \text{age})\]</div>
+<div class="math notranslate nohighlight">
+\[\mathrm{BEE}_\mathrm{female} = 655 + (9.6 \cdot \text{weight}) + (1.8 \cdot \text{height}) - (4.7 \cdot \text{age})\]</div>
+<p>where weight, height and age are in kilograms, centimeters and years, respectively.</p>
+<p>The activity factor AF depends on the activity level:</p>
+<ul class="simple">
+<li><p>Sedentary activity: <span class="math notranslate nohighlight">\(\mathrm{AF} = 1.3\)</span></p></li>
+<li><p>Moderate activity: <span class="math notranslate nohighlight">\(\mathrm{AF} = 1.5\)</span></p></li>
+<li><p>Strenuous activity: <span class="math notranslate nohighlight">\(\mathrm{AF} = 2.0\)</span></p></li>
+</ul>
+<p>Assume you are given data for three people in the following form:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">person_data</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"names"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"Jakob"</span><span class="p">,</span> <span class="s2">"Josefine"</span><span class="p">,</span> <span class="s2">"Morten"</span><span class="p">],</span>
+    <span class="s2">"genders"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"Male"</span><span class="p">,</span> <span class="s2">"Female"</span><span class="p">,</span> <span class="s2">"Male"</span><span class="p">],</span> 
+    <span class="s2">"ages"</span><span class="p">:</span> <span class="p">[</span><span class="mi">25</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">37</span><span class="p">],</span> 
+    <span class="s2">"weights"</span><span class="p">:</span> <span class="p">[</span><span class="mi">70</span><span class="p">,</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">86</span><span class="p">],</span> 
+    <span class="s2">"heights"</span><span class="p">:</span> <span class="p">[</span><span class="mi">175</span><span class="p">,</span> <span class="mi">165</span><span class="p">,</span> <span class="mi">189</span><span class="p">],</span>
+    <span class="s2">"activity_levels"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"moderate"</span><span class="p">,</span> <span class="s2">"strenuous"</span><span class="p">,</span> <span class="s2">"sedentary"</span><span class="p">]</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>Here, the items in the first position of each list correspond to the first person, and so on.</p>
+<p>Write a function which meets the following specifications:</p>
+<div class="cell tag_remove-input docutils container">
+</div>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">calculate_bee_tee.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">calculate_bee_tee</span><span class="n">(person_data, name)</span></code></span></p>
+<p>Calculates the basal energy expenditure (BEE) and total energy expenditure (TEE) of a person.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">person_data</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">dict</span></code></span></p>
+</td><td>
+<p>Person data including name, gender, age, weight, height and activity level</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">name</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The name of a person in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">person_data</span></code></span></p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">tuple</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The BEE and TEE of the person with the corresponding name</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>The expected output of the function is shown below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> calculate_bee_tee(person_data, 'Jakob')
+(1730.0, 2595.0)
+>>> calculate_bee_tee(person_data, 'Josefine')
+(1387.0, 2774.0)
+>>> calculate_bee_tee(person_data, 'Morten')
+(1937.6, 2518.88)
+</span></pre></div></div></div>
+</div>
+</section>
+<section id="problem-8-6-player-scores">
+<h3>Problem 8.6: Player Scores<a class="headerlink" href="#problem-8-6-player-scores" title="Link to this heading">#</a></h3>
+<p>You are in charge of making a leaderboard for DTU’s football club. You have devised a point scoring system to determine the performance of each player. The point scoring system is as follows:</p>
+<ul class="simple">
+<li><p>Successful goals are worth 20 points each</p></li>
+<li><p>Successful passes are worth 2 points each</p></li>
+<li><p>Unsuccessful goals are worth 5 points each</p></li>
+<li><p>Unsuccessful passes are worth 1 point each</p></li>
+</ul>
+<p>Each player’s score is the sum of the points accumulated in the four categories.</p>
+<p>Assume you are given the following set of player statistics containing the number of goals, number of passes, total number of goal attempts and total number of pass attempts for all the players in the club. The number of goal/pass attempts is the sum of the successful and unsuccessful goals/passes.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">player_stats</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">{</span><span class="s2">"name"</span><span class="p">:</span> <span class="s2">"Bob"</span><span class="p">,</span> <span class="s2">"goals"</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"passes"</span><span class="p">:</span> <span class="mi">15</span><span class="p">,</span> <span class="s2">"goal_attempts"</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">"pass_attempts"</span><span class="p">:</span> <span class="mi">17</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">"name"</span><span class="p">:</span> <span class="s2">"Alex"</span><span class="p">,</span> <span class="s2">"goals"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"passes"</span><span class="p">:</span> <span class="mi">17</span><span class="p">,</span> <span class="s2">"goal_attempts"</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"pass_attempts"</span><span class="p">:</span> <span class="mi">20</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">"name"</span><span class="p">:</span> <span class="s2">"Molly"</span><span class="p">,</span> <span class="s2">"goals"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"passes"</span><span class="p">:</span> <span class="mi">28</span><span class="p">,</span> <span class="s2">"goal_attempts"</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"pass_attempts"</span><span class="p">:</span> <span class="mi">31</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">"name"</span><span class="p">:</span> <span class="s2">"Sophia"</span><span class="p">,</span> <span class="s2">"goals"</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"passes"</span><span class="p">:</span> <span class="mi">21</span><span class="p">,</span> <span class="s2">"goal_attempts"</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">"pass_attempts"</span><span class="p">:</span> <span class="mi">25</span><span class="p">}</span>
+<span class="p">]</span>
+</pre></div>
+</div>
+<p>Write a function which meets the following specifications:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">get_highscore.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">get_highscore</span><span class="n">(player_stats)</span></code></span></p>
+<p>Finds the player with the highest score from a set of player statistics.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">player_stats</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span></code></span></p>
+</td><td>
+<p>A list of dictionaries, one per player, with statistics including player name, number of goals, number of passes, number of goal attempts and number of pass attempts.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">tuple</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The name of the highest-scoring player and their player score.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>The expected output of the function is shown below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> get_highscore(player_stats)
+('Sophia', 91)
+</span></pre></div></div></div>
+</div>
+</section>
+<section id="problem-8-7-social-network">
+<h3>Problem 8.7: Social Network<a class="headerlink" href="#problem-8-7-social-network" title="Link to this heading">#</a></h3>
+<p>A social network model is a mathematical framework that can represent the relationships and interactions between individuals. Imagine two people in the social network, person A and person B. We will assume a social network model where a friendship between person A and person B can be categorized into three types:</p>
+<ul class="simple">
+<li><p>Mutual friendships:</p>
+<ul>
+<li><p>Person A has a mutual friendship with person B if person A and person B are friends with each other.</p></li>
+</ul>
+</li>
+<li><p>Outgoing friendships:</p>
+<ul>
+<li><p>Person A has an outgoing friendship with person B if person A is friends with person B, but person B is not friends with person A.</p></li>
+</ul>
+</li>
+<li><p>Incoming friendships:</p>
+<ul>
+<li><p>Person A has an incoming friendship with person B if person A is not friends with person B, but person B is friends with person A.</p></li>
+</ul>
+</li>
+</ul>
+<p>Assume you are given a dictionary of the following form, which contains a set of people and, for each person, a list of the people that person is friends with.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">social_network</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"Alice"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"Josefine"</span><span class="p">,</span> <span class="s2">"Charlie"</span><span class="p">,</span> <span class="s2">"Jakob"</span><span class="p">],</span>
+    <span class="s2">"Morten"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"Charlie"</span><span class="p">,</span> <span class="s2">"David"</span><span class="p">,</span> <span class="s2">"Josefine"</span><span class="p">],</span>
+    <span class="s2">"Josefine"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"Alice"</span><span class="p">,</span> <span class="s2">"David"</span><span class="p">,</span> <span class="s2">"Jakob"</span><span class="p">],</span>
+    <span class="s2">"Charlie"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"Alice"</span><span class="p">,</span> <span class="s2">"Jakob"</span><span class="p">,</span> <span class="s2">"David"</span><span class="p">],</span>
+    <span class="s2">"David"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"Josefine"</span><span class="p">],</span>
+    <span class="s2">"Jakob"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"Charlie"</span><span class="p">,</span> <span class="s2">"Alice"</span><span class="p">,</span> <span class="s2">"Josefine"</span><span class="p">,</span> <span class="s2">"David"</span><span class="p">]</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>Considering the example above, Charlie has mutual friendships with Alice and Jakob, an outgoing friendship with David and an incoming friendship with Morten.</p>
+<p>We are now interested in determining the number of mutual, outgoing and incoming friendships of the individuals in our social network model.</p>
+<p>Write a function which meets the following specifications:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">popularity.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">popularity</span><span class="n">(social_network, person_name)</span></code></span></p>
+<p>Calculates the number of mutual, outgoing and incoming friendships of a person in a social network model.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">social_network</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">dict</span></code></span></p>
+</td><td>
+<p>A social network model.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">person_name</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The name of a person in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">social_network</span></code></span>.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">tuple</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The number of mutual, outgoing and incoming friendships of the person.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>The expected output for <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s2">"Charlie"</span></code></span> is shown below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> popularity(social_network, "Charlie")
+(2, 1, 1)
+</span></pre></div></div></div>
+</div>
+<h2>Solutions to Demo Tasks</h2><div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 8.1: Phonebook Merge</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">phonebook_merge</span><span class="p">(</span><span class="n">phonebook</span><span class="p">,</span> <span class="n">second_phonebook</span><span class="p">):</span>
+    <span class="k">for</span> <span class="n">key</span> <span class="ow">in</span> <span class="n">second_phonebook</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">key</span> <span class="ow">in</span> <span class="n">phonebook</span><span class="p">:</span>
+            <span class="k">for</span> <span class="n">nr</span> <span class="ow">in</span> <span class="n">second_phonebook</span><span class="p">[</span><span class="n">key</span><span class="p">]:</span>
+                <span class="k">if</span> <span class="n">nr</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">phonebook</span><span class="p">[</span><span class="n">key</span><span class="p">]:</span>
+                    <span class="n">phonebook</span><span class="p">[</span><span class="n">key</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">nr</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">phonebook</span><span class="p">[</span><span class="n">key</span><span class="p">]</span> <span class="o">=</span> <span class="n">second_phonebook</span><span class="p">[</span><span class="n">key</span><span class="p">]</span>
+</pre></div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="week08_prep.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 8: Preparation</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week08_closure.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 8: Closure</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-8-1-phonebook-merge">Demo 8.1: Phonebook Merge</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-8-2-inventory-management">Code 8.2: Inventory Management</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-8-3-weather-station">Code 8.3: Weather Station</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-8-4-data-statistics">Code 8.4: Data Statistics</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-8-5-energy-expenditure">Problem 8.5: Energy Expenditure</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-8-6-player-scores">Problem 8.6: Player Scores</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-8-7-social-network">Problem 8.7: Social Network</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

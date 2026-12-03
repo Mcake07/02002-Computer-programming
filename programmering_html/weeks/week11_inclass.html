@@ -1,0 +1,1341 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 11: In-Class &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week11_inclass';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 11: Closure" href="week11_closure.html" />
+    <link rel="prev" title="Week 11: Preparation" href="week11_prep.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 11: In-Class</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-11-1-world-time">Demo 11.1: World Time</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-11-2-check-numpy-and-matplotlib">Code 11.2: Check NumPy and Matplotlib</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-11-3-score-tracker">Code 11.3: Score Tracker</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-11-4-unique-score-tracker">Code 11.4: Unique Score Tracker</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-11-5-fractions">Problem 11.5: Fractions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-11-6-authors">Problem 11.6: Authors</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-11-7-multiple-choice">Problem 11.7: Multiple Choice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-11-8-multiple-choice-restricted">Problem 11.8: Multiple Choice Restricted</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 11: Classes II" src="../_images/w11.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-11-in-class">
+<h1>Week 11: In-Class<a class="headerlink" href="#week-11-in-class" title="Link to this heading">#</a></h1>
+<section id="demo">
+<h2>Demo<a class="headerlink" href="#demo" title="Link to this heading">#</a></h2>
+<section id="demo-11-1-world-time">
+<h3>Demo 11.1: World Time<a class="headerlink" href="#demo-11-1-world-time" title="Link to this heading">#</a></h3>
+<p>The class we implemented in <a class="reference internal" href="week10_inclass.html#w10-my-time"><span class="std std-ref">Demo 10.1: My Time</span></a> may be improved by adding the ability to represent time in 24-hour format or 12-hour format. For both formats, we want to be able to display the time appropriately.</p>
+<p>In 24-hour format, the time is displayed as <code class="docutils literal notranslate"><span class="pre">HH:MM</span></code>, where <code class="docutils literal notranslate"><span class="pre">HH</span></code> represents the hour (00 to 23) and <code class="docutils literal notranslate"><span class="pre">MM</span></code> the minute (00 to 59). In 12-hour format, the time is displayed as <code class="docutils literal notranslate"><span class="pre">H:MM</span> <span class="pre">AM/PM</span></code>, where <code class="docutils literal notranslate"><span class="pre">H</span></code> represents the hour (1 to 12), <code class="docutils literal notranslate"><span class="pre">MM</span></code> the minute (00 to 59), and <code class="docutils literal notranslate"><span class="pre">AM</span></code> or <code class="docutils literal notranslate"><span class="pre">PM</span></code> indicates whether it is before noon or after noon that day. Noon is written as <code class="docutils literal notranslate"><span class="pre">12:00</span> <span class="pre">PM</span></code>, and midnight as <code class="docutils literal notranslate"><span class="pre">12:00</span> <span class="pre">AM</span></code>.</p>
+<p>If an event starts at a certain time and lasts for a certain duration, we would like to be able to calculate the end time. Therefore, we would like to be able to add two times together. The addition should correctly carry extra minutes into the hours and wrap around after midnight.</p>
+<div class="task admonition">
+<p class="admonition-title">Problem Analysis</p>
+<p>How should times given as (hours, minutes) tuples be displayed in both 24-hour and 12-hour formats? Consider the following cases:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">(0,</span> <span class="pre">15)</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">(12,</span> <span class="pre">0)</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">(16,</span> <span class="pre">14)</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">(23,</span> <span class="pre">59)</span></code></p></li>
+</ul>
+<p>What happens when we add two times given as (hours, minutes) together? Consider the following cases:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">(11,</span> <span class="pre">15)</span></code> and <code class="docutils literal notranslate"><span class="pre">(1,</span> <span class="pre">50)</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">(19,</span> <span class="pre">30)</span></code> and <code class="docutils literal notranslate"><span class="pre">(5,</span> <span class="pre">30)</span></code></p></li>
+</ul>
+</div>
+<div class=" demo  dropdown admonition">
+<p class="admonition-title"> Demo</p>
+<p>Write a <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">WorldTime</span></code></span> class that inherits from the previously defined <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">MyTime</span></code></span> class. The <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">WorldTime</span></code></span> class should take an additional parameter during initialization to specify whether the time should be displayed in 12-hour or 24-hour format. This additional parameter should be passed as a string <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'12'</span></code></span> or <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'24'</span></code></span>.</p>
+<p>Override <span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__str__</span></code></span> so that it returns the time in the selected format.</p>
+<p>Implement the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">+</span></code></span> operator for two <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">WorldTime</span></code></span> objects. It should return a new <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">WorldTime</span></code></span> object representing the sum of their hours and minutes, with minute and hour overflow handled correctly. The resulting time should have the same display format as the first <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">WorldTime</span></code></span> object in the addition.</p>
+<p>The code cell below shows the expected behavior.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> my_24_time = WorldTime(11, 15, '24')
+>>> my_12_time = WorldTime(11, 59, '12')
+>>> my_24_time.increment_minutes(50)
+>>> str(my_24_time)
+'12:05'
+>>> str(my_12_time)
+'11:59 AM'
+>>> str(my_12_time + my_24_time)
+'12:04 AM'
+>>> 
+>>> my_12_time.increment_minutes(5)
+>>> str(my_12_time)
+'12:04 PM'
+>>> my_12_time.increment_minutes(58)
+>>> str(my_12_time)
+'1:02 PM'
+>>> my_12_time.increment_hours(10)
+>>> str(my_12_time)
+'11:02 PM'
+>>> my_12_time.increment_minutes(59)
+>>> str(my_12_time)
+'12:01 AM'
+>>> my_12_time.increment_hours(25)
+>>> str(my_12_time)
+'1:01 AM'
+</span></pre></div></div></div>
+</div>
+<p>The class requirements are:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">my_time.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">WorldTime</span>(MyTime)</code></span></p>
+<p>A class to represent time in 12- or 24-hour format.</p>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">__init__</span><span class="n">(hours, minutes, clock_type)</span></code></span></p>
+<p>Initialize a WorldTime object.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">hours</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>The hour value (0 to 23).</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">minutes</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>The minute value (0 to 59).</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">clock_type</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The type of clock, either ‘12’ or ‘24’.</p>
+</td></tr>
+</table>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">__str__</span><span class="n">()</span></code></span></p>
+<p>Return a string representing the time.</p>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The time in the specified clock format.</p>
+</td></tr>
+</table>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">__add__</span><span class="n">(other)</span></code></span></p>
+<p>Add two WorldTime objects. The resulting time is based on the first object’s clock type.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">other</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">WorldTime</span></code></span></p>
+</td><td>
+<p>Another WorldTime object to add.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">WorldTime</span></code></span></p></li>
+</ul>
+</td><td>
+<p>A new WorldTime object representing the sum.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<p>Use the following script to check your class <a class="reference download internal" download="" href="../_downloads/83a7982569014749c179cd5a1c15502b/test_world_time.py"><code class="xref download docutils literal notranslate"><span class="pre">test_world_time.py</span></code></a>. If your class fails the test in this script, it <em>would</em> also fail if you could hand it in.</p>
+</div>
+</section>
+</section>
+<section id="coding-practice">
+<h2>Coding Practice<a class="headerlink" href="#coding-practice" title="Link to this heading">#</a></h2>
+<section id="code-11-2-check-numpy-and-matplotlib">
+<h3>Code 11.2: Check NumPy and Matplotlib<a class="headerlink" href="#code-11-2-check-numpy-and-matplotlib" title="Link to this heading">#</a></h3>
+<p>Next week is about NumPy and Matplotlib. It is important to that you verify that they work on your computer before next week, by running the following code:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>If this displays an oval on the screen, then NumPy and Matplotlib are working correctly. If you get an error, visit <a class="reference external" href="https://pythonsupport.dtu.dk/">Python Support</a> before doing next week’s Copy-and-Run exercises.</p>
+</section>
+<section id="code-11-3-score-tracker">
+<h3>Code 11.3: Score Tracker<a class="headerlink" href="#code-11-3-score-tracker" title="Link to this heading">#</a></h3>
+<p>You need a class which keeps track of the scores of a game. You want only the two highest scores to be stored, together with the names of the players who achieved them. When initialized, the class should be empty, and the scores should be included one by one.</p>
+<p>Let’s make a class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span></code></span> step by step.</p>
+<p>First, consider what the class should have as attributes. You need to keep track of four things: the highest score, the second highest score, the name of the player who achieved the highest score, and the name of the player who achieved the second highest score. Deciding on which attributes to use is a programmer’s task: it can be 4 separate attributes, or a 2-element list (or tuple) for scores and a 2-element list for names, or a dictionary. You can choose any suitable representation, but we will assume that you have attributes <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">score_1</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">score_2</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">name_1</span></code></span>, and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">name_2</span></code></span>.</p>
+<p>Write code where you define the class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span></code></span>. The constructor should initialize the attributes <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">score_1</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">score_2</span></code></span> to 0 and the attributes <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">name_1</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">name_2</span></code></span> to an empty string.</p>
+<p>Write the code for the method <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">include</span></code></span> which takes as input the score of the player and the name of the player. For now, this method should always do the same: move the player who is currently first to second place, and replace the first player with the new player. We will later modify this method to keep track of the two highest scores.</p>
+<p>Write the code for the method <span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__str__</span></code></span> such that it returns a nice string representation of the object. It is up to you how you want to represent the object as a string; you can take inspiration from the examples below.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check</p>
+<p>For now, your code should work similarly to the example below.</p>
+<div class="highlight-markdown notranslate"><div class="highlight"><pre><span></span>&gt;&gt;&gt; scores = ScoreTracker()
+&gt;&gt;&gt; scores.include(105, 'Alice')
+&gt;&gt;&gt; print(scores)
+HIGH SCORES
+Winner    105 Alice
+Runner up   0 
+&gt;&gt;&gt; scores.include(98, 'Bob')
+&gt;&gt;&gt; print(scores)
+HIGH SCORES
+Winner     98 Bob
+Runner up 105 Alice
+&gt;&gt;&gt; scores.include(108, 'Alice')
+&gt;&gt;&gt; print(scores)
+HIGH SCORES
+Winner    108 Alice
+Runner up  98 Bob
+</pre></div>
+</div>
+</div>
+<p>Let’s now modify the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">include</span></code></span> method to keep track of the two highest scores. Notice that there are two situations where the score needs to be updated:</p>
+<ul class="simple">
+<li><p>When the new score is higher than or equal to the highest score.</p></li>
+<li><p>When the new score is higher than or equal to the second highest score but lower than the highest score.</p></li>
+</ul>
+<p>Write an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">if</span></code></span> - <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">elif</span></code></span> statement to handle these two cases.</p>
+<p>In the first case, you should do the same as before: move the first player to the second place and replace the first player with the new player. In the second case, you should only replace the second player with the new player.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check</p>
+<p>Now, your code should work similarly to the example below.</p>
+<div class="highlight-markdown notranslate"><div class="highlight"><pre><span></span>&gt;&gt;&gt; scores = ScoreTracker()
+&gt;&gt;&gt; scores.include(105, 'Alice')
+&gt;&gt;&gt; scores.include(98, 'Bob')
+&gt;&gt;&gt; scores.include(108, 'Alice')
+&gt;&gt;&gt; scores.include(106, 'Charlie')
+&gt;&gt;&gt; print(scores)
+HIGH SCORES
+Winner    108 Alice
+Runner up 106 Charlie
+</pre></div>
+</div>
+</div>
+<p>Finally, you want to be able to combine several <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span></code></span> objects and get the overall highest scores. Let’s overload the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">+</span></code></span> operator to combine two <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span></code></span> objects. The result should be a new <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span></code></span> object, which keeps track of the highest scores of the two input objects.</p>
+<p>You need to define the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__add__</span></code></span> method in the class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span></code></span>. This method should take another <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span></code></span> object as input and return a new <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span></code></span> object. Notice that you can use the methods you have already defined in the class to achieve this.</p>
+<ul class="simple">
+<li><p>First, create a new <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span></code></span> object.</p></li>
+<li><p>Include four players in the new object: the two players from the first object and the two players from the second object. Your implementation of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">include</span></code></span> should take care of keeping track of the two highest scores.</p></li>
+<li><p>Return the new object.</p></li>
+</ul>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check</p>
+<p>Now, your code should work similarly to the example below.</p>
+<div class="highlight-markdown notranslate"><div class="highlight"><pre><span></span>&gt;&gt;&gt; wednesday_scores = ScoreTracker()
+&gt;&gt;&gt; wednesday_scores.include(105, 'Alice')
+&gt;&gt;&gt; wednesday_scores.include(98, 'Bob')
+&gt;&gt;&gt; print('\nWEDNESDAY', wednesday_scores)
+
+WEDNESDAY HIGH SCORES
+Winner    105 Alice
+Runner up  98 Bob
+&gt;&gt;&gt; 
+&gt;&gt;&gt; thursday_scores = ScoreTracker()
+&gt;&gt;&gt; thursday_scores.include(102, 'Charlie')
+&gt;&gt;&gt; thursday_scores.include(99, 'Alice')
+&gt;&gt;&gt; print('\nTHURSDAY', thursday_scores)
+
+THURSDAY HIGH SCORES
+Winner    102 Charlie
+Runner up  99 Alice
+&gt;&gt;&gt; 
+&gt;&gt;&gt; combined_scores = wednesday_scores + thursday_scores
+&gt;&gt;&gt; print('\nCOMBINED', combined_scores)
+
+COMBINED HIGH SCORES
+Winner    105 Alice
+Runner up 102 Charlie
+</pre></div>
+</div>
+</div>
+</section>
+<section id="code-11-4-unique-score-tracker">
+<h3>Code 11.4: Unique Score Tracker<a class="headerlink" href="#code-11-4-unique-score-tracker" title="Link to this heading">#</a></h3>
+<p>The score tracker you have implemented in the previous task may end up having the same player in both the first and the second place. This is not very interesting, so you want to modify the class to keep track of unique players. That is, the tracker should still keep track of the two highest scores, but if the same player achieves both scores, the player should be listed only as the winner, and the second place should be given to another player.</p>
+<p>Instead of modifying the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span></code></span> class, you will create a new class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">UniqueScoreTracker</span></code></span> which inherits from <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span></code></span>. Notice that the only difference between the two classes is the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">include</span></code></span> method, which needs to include the check for unique players.</p>
+<p>You can include name checks before or after the score checks. One way where name checks happen after score checks is sketched below.</p>
+<div class="highlight-markdown notranslate"><div class="highlight"><pre><span></span>if score is larger than or equal to the highest score:
+    if name is already the winner:
+        Update the score of the winner
+    else:
+        Include the new result as the winner, move the current winner to runner-up  
+elif score is larger than or equal to the runner-up score:
+    if name is not the winner:
+        Include the new score as runner-up 
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check</p>
+<p>The new class should work similarly to the example below.</p>
+<div class="highlight-markdown notranslate"><div class="highlight"><pre><span></span>&gt;&gt;&gt; scores = UniqueScoreTracker()
+&gt;&gt;&gt; scores.include(105, 'Alice')
+&gt;&gt;&gt; scores.include(98, 'Bob')
+&gt;&gt;&gt; scores.include(108, 'Alice')
+&gt;&gt;&gt; print(scores)
+HIGH SCORES
+Winner    108 Alice
+Runner up  98 Bob
+&gt;&gt;&gt; scores.include(99, 'Alice')
+&gt;&gt;&gt; print(scores)
+HIGH SCORES
+Winner    108 Alice
+Runner up  98 Bob
+&gt;&gt;&gt; scores.include(109, 'Bob')
+&gt;&gt;&gt; print(scores)
+HIGH SCORES
+Winner    109 Bob
+Runner up 108 Alice
+</pre></div>
+</div>
+</div>
+<p>Test whether you can combine two <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">UniqueScoreTracker</span></code></span> objects using the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">+</span></code></span> operator. This should work without error because the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">UniqueScoreTracker</span></code></span> class inherits the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__add__</span></code></span> method from the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span></code></span> class. However, if you test thoroughly, you will notice that the combined score may contain the same player in both the first and the second place. To figure out how this is possible, try to print the type of the combined score. Where in the code do you define the object which is returned by the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__add__</span></code></span> method? Why is this a problem?</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Answer</p>
+<p>The problem is that the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__add__</span></code></span> method in the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span></code></span> class uses <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span><span class="p">()</span></code></span> to create a new object (at least if you followed our hints). This means that the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">UniqueScoreTracker</span></code></span> class inherits a method which creates a <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">ScoreTracker</span></code></span> object. A solution would be to override the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="fm">__add__</span></code></span> method in the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">UniqueScoreTracker</span></code></span> class.</p>
+<p>For a slightly more advanced solution, check <a class="reference internal" href="week11_advanced.html#w11-smart-object-creation"><span class="std std-ref">Advanced 11.2: Smart Object Creation</span></a>.</p>
+</div>
+</section>
+</section>
+<section id="problem-solving">
+<h2>Problem Solving<a class="headerlink" href="#problem-solving" title="Link to this heading">#</a></h2>
+<section id="problem-11-5-fractions">
+<h3>Problem 11.5: Fractions<a class="headerlink" href="#problem-11-5-fractions" title="Link to this heading">#</a></h3>
+<p>Create a class to represent fractions whose numerators and denominators are positive integers. The constructor should take the numerator and denominator as arguments and store them as attributes.</p>
+<p>The fraction’s string representation should have the form <code class="docutils literal notranslate"><span class="pre">numerator/denominator</span></code>. For example, a fraction with numerator 3 and denominator 7 should be represented as <code class="docutils literal notranslate"><span class="pre">3/7</span></code>.</p>
+<p>Implement a <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">simplify</span><span class="p">()</span></code></span> method that reduces the fraction to its simplest form. For example, simplifying <code class="docutils literal notranslate"><span class="pre">12/16</span></code> should result in <code class="docutils literal notranslate"><span class="pre">3/4</span></code>.</p>
+<p>Also, implement the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">==</span></code></span> operator to compare two fractions. Two fractions are equal if they have the same value. Comparing fractions should not modify either object.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>To simplify a fraction, say <span class="math notranslate nohighlight">\(a/b\)</span>, you need to find a greatest common divisor of <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span>. One way to find this number is to loop through the integers from 2 up to and including the smaller of <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\,.\)</span> For each integer, check whether it divides both <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span>. Keep track of the largest integer that does. Then, you can divide both the numerator and denominator by that number to simplify the fraction. If there is no integer that divides both <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span>, the fraction is already in its simplest form.</p>
+<p>For example, for <span class="math notranslate nohighlight">\(12/18\)</span>, you would loop through the integers 2, 3, 4, …, 12. The largest integer that divides both 12 and 18 is 6. Therefore, you would divide both the numerator and denominator by 6 to get the simplified fraction <span class="math notranslate nohighlight">\(2/3\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>To check whether two fractions <span class="math notranslate nohighlight">\(\frac{a}{b}\)</span> and <span class="math notranslate nohighlight">\(\frac{c}{d}\)</span> are equal, you can cross-multiply. Calculate <span class="math notranslate nohighlight">\(a \cdot d\)</span> and <span class="math notranslate nohighlight">\(b \cdot c\,.\)</span> If the two products are equal, the fractions are equal; otherwise, they are not.</p>
+<p>For example, <span class="math notranslate nohighlight">\(\frac{2}{3}\)</span> and <span class="math notranslate nohighlight">\(\frac{4}{6}\)</span> are equal because <span class="math notranslate nohighlight">\(2 \cdot 6 = 3 \cdot 4\)</span>.</p>
+</div>
+<p>Here is an example of using the class.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> first = Fraction(12, 16)
+>>> second = Fraction(3, 4)
+>>> str(first)
+'12/16'
+>>> first == second
+True
+>>> str(first)
+'12/16'
+>>> str(second)
+'3/4'
+>>> first == Fraction(1, 2)
+False
+>>> first.simplify()
+>>> str(first)
+'3/4'
+</span></pre></div></div></div>
+</div>
+<p>The filename and requirements are in the box below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">fraction.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">Fraction</span></code></span></p>
+<p>A fraction with a positive integer numerator and denominator.</p>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">__init__</span><span class="n">(numerator, denominator)</span></code></span></p>
+<p>Initialize a fraction with the given numerator and denominator.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">numerator</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>The positive numerator of the fraction.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">denominator</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>The positive denominator of the fraction.</p>
+</td></tr>
+</table>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">__str__</span><span class="n">()</span></code></span></p>
+<p>Return the fraction in numerator/denominator form.</p>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The numerator and denominator separated by a slash.</p>
+</td></tr>
+</table>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">simplify</span><span class="n">()</span></code></span></p>
+<p>Reduce the fraction in place to its simplest form.</p>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">__eq__</span><span class="n">(other)</span></code></span></p>
+<p>Compare fractions without modifying either object.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">other</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">Fraction</span></code></span></p>
+</td><td>
+<p>The fraction to compare with.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">bool</span></code></span></p></li>
+</ul>
+</td><td>
+<p>True if the fractions have the same value, otherwise False.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+<section id="problem-11-6-authors">
+<h3>Problem 11.6: Authors<a class="headerlink" href="#problem-11-6-authors" title="Link to this heading">#</a></h3>
+<p>Create a class that represents an ordered list of authors. The constructor should take the first and last names of the first author. Implement an <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">add_author</span></code></span> method that takes a first name and a last name and adds the author to the end of the list.</p>
+<p>Implement a <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">get_authors</span></code></span> method that returns a string containing each author’s first and last name in the order they were added. For one author, return the full name, for example <code class="docutils literal notranslate"><span class="pre">Anna</span> <span class="pre">Adams</span></code>. For two authors, join their names with <code class="docutils literal notranslate"><span class="pre">and</span></code>, for example <code class="docutils literal notranslate"><span class="pre">Anna</span> <span class="pre">Adams</span> <span class="pre">and</span> <span class="pre">Bob</span> <span class="pre">Brown</span></code>. For three or more authors, separate the names with commas and add <code class="docutils literal notranslate"><span class="pre">and</span></code> before the last name, for example <code class="docutils literal notranslate"><span class="pre">Anna</span> <span class="pre">Adams,</span> <span class="pre">Bob</span> <span class="pre">Brown,</span> <span class="pre">and</span> <span class="pre">Charlie</span> <span class="pre">Clark</span></code>.</p>
+<p>The string representation of the object should use only the authors’ last names. For one author, return the last name, for example <code class="docutils literal notranslate"><span class="pre">Adams</span></code>. For two authors, join their last names with <code class="docutils literal notranslate"><span class="pre">and</span></code>, for example <code class="docutils literal notranslate"><span class="pre">Adams</span> <span class="pre">and</span> <span class="pre">Brown</span></code>. For three or more authors, return the first author’s last name followed by <code class="docutils literal notranslate"><span class="pre">et</span> <span class="pre">al.</span></code>, for example <code class="docutils literal notranslate"><span class="pre">Adams</span> <span class="pre">et</span> <span class="pre">al.</span></code>.</p>
+<p>Here is an example of using the class.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> authors = Authors('Anna', 'Adams')
+>>> authors.get_authors()
+'Anna Adams'
+>>> str(authors)
+'Adams'
+>>> authors.add_author('Bob', 'Brown')
+>>> authors.get_authors()
+'Anna Adams and Bob Brown'
+>>> str(authors)
+'Adams and Brown'
+>>> authors.add_author('Charlie', 'Clark')
+>>> authors.get_authors()
+'Anna Adams, Bob Brown, and Charlie Clark'
+>>> str(authors)
+'Adams et al.'
+>>> authors.add_author('Dana', 'Davis')
+>>> authors.get_authors()
+'Anna Adams, Bob Brown, Charlie Clark, and Dana Davis'
+>>> str(authors)
+'Adams et al.'
+</span></pre></div></div></div>
+</div>
+<p>The filename and requirements are in the box below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">authors.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">Authors</span></code></span></p>
+<p>An ordered list of authors.</p>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">__init__</span><span class="n">(first_name, last_name)</span></code></span></p>
+<p>Initialize the list with its first author.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">first_name</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The first author’s first name.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">last_name</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The first author’s last name.</p>
+</td></tr>
+</table>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">add_author</span><span class="n">(first_name, last_name)</span></code></span></p>
+<p>Add an author to the end of the list.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">first_name</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The author’s first name.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">last_name</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The author’s last name.</p>
+</td></tr>
+</table>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">get_authors</span><span class="n">()</span></code></span></p>
+<p>Return the authors’ full names in the order they were added.</p>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The full names as an English list with an Oxford comma, e.g. ‘A and B’ or ‘A, B, and C’.</p>
+</td></tr>
+</table>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">__str__</span><span class="n">()</span></code></span></p>
+<p>Return the authors’ last names in citation form.</p>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p></li>
+</ul>
+</td><td>
+<p>One last name, two last names joined by ‘and’, or the first followed by ‘et al.’.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+<section id="problem-11-7-multiple-choice">
+<h3>Problem 11.7: Multiple Choice<a class="headerlink" href="#problem-11-7-multiple-choice" title="Link to this heading">#</a></h3>
+<p>Create a class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">MultipleChoice</span></code></span> to manage a student’s answers to a multiple-choice test.</p>
+<p>The constructor should take the number of questions. Implement a <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">record_answer</span></code></span> method to store the student’s answers. The method should take the question number and the answer as input. Implement a <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">get_answer</span></code></span> method that takes the question number as input and returns the recorded answer, or <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">None</span></code></span> if the question has not been answered. Implement a <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">completion_percentage</span></code></span> method that returns the percentage of questions that have been answered.</p>
+<p>Here is an example of using the class.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> mc = MultipleChoice(10)
+>>> mc.record_answer(1, 'B')
+>>> mc.record_answer(2, 'A')
+>>> mc.get_answer(2)
+'A'
+>>> mc.completion_percentage()
+20.0
+</span></pre></div></div></div>
+</div>
+<p>The filename and requirements are in the box below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">multiple_choice.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">MultipleChoice</span></code></span></p>
+<p>Manages student answers to a multiple-choice test.</p>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">__init__</span><span class="n">(num_questions)</span></code></span></p>
+<p>Initialize a MultipleChoice test.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">num_questions</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>The total number of questions.</p>
+</td></tr>
+</table>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">record_answer</span><span class="n">(question_num, answer)</span></code></span></p>
+<p>Record an answer for a specific question.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">question_num</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>The question number (1-indexed).</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">answer</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The answer given by the student.</p>
+</td></tr>
+</table>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">get_answer</span><span class="n">(question_num)</span></code></span></p>
+<p>Return the recorded answer for a specific question.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">question_num</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>The question number (1-indexed).</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The recorded answer, or None if the question has not been answered.</p>
+</td></tr>
+</table>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">completion_percentage</span><span class="n">()</span></code></span></p>
+<p>Calculate the percentage of questions answered.</p>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The completion percentage (0-100).</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+<section id="problem-11-8-multiple-choice-restricted">
+<h3>Problem 11.8: Multiple Choice Restricted<a class="headerlink" href="#problem-11-8-multiple-choice-restricted" title="Link to this heading">#</a></h3>
+<p>Create a class <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">MultipleChoiceRestricted</span></code></span> that extends <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">MultipleChoice</span></code></span>. This class restricts how many times a student can change their answer to a question.</p>
+<p>The constructor should take the number of questions and the number of allowed attempts per question. For example, if the number of allowed attempts is 2, then the student may answer each question at most 2 times. The <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">record_answer</span></code></span> method should still store the student’s answers, but if the student has already used all their attempts for that question, nothing happens (the method simply ends without recording the answer). The <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">completion_percentage</span></code></span> method should work the same way as in the parent class.</p>
+<p>Here is an example of using the class.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> mcr = MultipleChoiceRestricted(5, 2)
+>>> mcr.record_answer(1, 'A')
+>>> mcr.record_answer(1, 'B')
+>>> mcr.record_answer(1, 'C')
+>>> mcr.get_answer(1)
+'B'
+</span></pre></div></div></div>
+</div>
+<p>The filename and requirements are in the box below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">multiple_choice.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">MultipleChoiceRestricted</span>(MultipleChoice)</code></span></p>
+<p>A multiple-choice test with limited attempts per question.</p>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">__init__</span><span class="n">(num_questions, attempts)</span></code></span></p>
+<p>Initialize a restricted multiple-choice test.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">num_questions</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>The total number of questions.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">attempts</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>The number of attempts allowed per question.</p>
+</td></tr>
+</table>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">record_answer</span><span class="n">(question_num, answer)</span></code></span></p>
+<p>Record an answer, respecting the attempt limit.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">question_num</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>The question number (1-indexed).</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">answer</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</td><td>
+<p>The answer given by the student.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<h2>Solutions to Demo Tasks</h2><div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 11.1: World Time</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">WorldTime</span><span class="p">(</span><span class="n">MyTime</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">hours</span><span class="p">,</span> <span class="n">minutes</span><span class="p">,</span> <span class="n">clock_type</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">clock_type</span> <span class="o">=</span> <span class="n">clock_type</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">hours</span><span class="p">,</span> <span class="n">minutes</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__str__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">clock_type</span> <span class="o">==</span> <span class="s1">'24'</span><span class="p">:</span>
+            <span class="k">return</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">hours</span><span class="si">:</span><span class="s2">02</span><span class="si">}</span><span class="s2">:</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">minutes</span><span class="si">:</span><span class="s2">02</span><span class="si">}</span><span class="s2">"</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">hours</span> <span class="o">&gt;=</span> <span class="mi">12</span><span class="p">:</span>
+            <span class="n">ampm</span> <span class="o">=</span> <span class="s1">'PM'</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">ampm</span> <span class="o">=</span> <span class="s1">'AM'</span>
+        <span class="n">h</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">hours</span>
+        <span class="k">if</span> <span class="n">h</span> <span class="o">&gt;</span> <span class="mi">12</span><span class="p">:</span>
+            <span class="n">h</span> <span class="o">=</span> <span class="n">h</span> <span class="o">-</span> <span class="mi">12</span>
+        <span class="k">if</span> <span class="n">h</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">h</span> <span class="o">=</span> <span class="mi">12</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">h</span><span class="si">}</span><span class="s2">:</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">minutes</span><span class="si">:</span><span class="s2">02</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">ampm</span><span class="si">}</span><span class="s2">"</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__add__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">other</span><span class="p">):</span>
+        <span class="n">added</span> <span class="o">=</span> <span class="n">WorldTime</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">hours</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">minutes</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">clock_type</span><span class="p">)</span>
+        <span class="n">added</span><span class="o">.</span><span class="n">increment_minutes</span><span class="p">(</span><span class="n">other</span><span class="o">.</span><span class="n">minutes</span><span class="p">)</span>
+        <span class="n">added</span><span class="o">.</span><span class="n">increment_hours</span><span class="p">(</span><span class="n">other</span><span class="o">.</span><span class="n">hours</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">added</span>
+</pre></div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="week11_prep.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 11: Preparation</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week11_closure.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 11: Closure</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-11-1-world-time">Demo 11.1: World Time</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-11-2-check-numpy-and-matplotlib">Code 11.2: Check NumPy and Matplotlib</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-11-3-score-tracker">Code 11.3: Score Tracker</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-11-4-unique-score-tracker">Code 11.4: Unique Score Tracker</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-11-5-fractions">Problem 11.5: Fractions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-11-6-authors">Problem 11.6: Authors</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-11-7-multiple-choice">Problem 11.7: Multiple Choice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-11-8-multiple-choice-restricted">Problem 11.8: Multiple Choice Restricted</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

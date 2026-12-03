@@ -1,0 +1,1031 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 3: In-Class &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week03_inclass';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 3: Closure" href="week03_closure.html" />
+    <link rel="prev" title="Week 3: Preparation" href="week03_prep.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 3: In-Class</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-3-1-tank-safety">Demo 3.1: Tank Safety</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-3-2-blood-pressure">Demo 3.2: Blood Pressure</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-3-3-frost-warning">Code 3.3: Frost Warning</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-3-4-fix-buggy-code">Code 3.4: Fix Buggy Code</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-3-5-ordinal-for-digit">Code 3.5: Ordinal for Digit</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-3-6-special-case">Code 3.6: Special Case</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-3-7-body-temperature">Problem 3.7: Body Temperature</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-3-8-valid-class">Problem 3.8: Valid Class</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-3-9-risk-of-heart-attack">Problem 3.9: Risk of Heart Attack</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-3-10-triangle-type">Problem 3.10: Triangle Type</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-3-11-battery-status">Problem 3.11: Battery Status</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-3-12-water-quality">Problem 3.12: Water Quality</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 3: Conditionals" src="../_images/w03.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-3-in-class">
+<h1>Week 3: In-Class<a class="headerlink" href="#week-3-in-class" title="Link to this heading">#</a></h1>
+<section id="demo">
+<h2>Demo<a class="headerlink" href="#demo" title="Link to this heading">#</a></h2>
+<div class="meta-info-style">
+<p><strong>A reminder about the demo task.</strong>
+As in the last week, this Coding Practice starts with few tasks that will be used in <em>live demo</em>. You should solve the Paper and Pen part of the tasks before live demo. You are welcome to attempt the programming part too, but that will be done during the live demo.</p>
+</div><section id="demo-3-1-tank-safety">
+<h3>Demo 3.1: Tank Safety<a class="headerlink" href="#demo-3-1-tank-safety" title="Link to this heading">#</a></h3>
+<p>A storage tank is monitored using two sensor readings: temperature (t) in degrees Celsius and pressure (p) in bar. If the temperature is above 80 degrees Celsius or the pressure is above 10 bar, the system must turn on a warning. If both the temperature is above 80 degrees Celsius and the pressure is above 10 bar, the warning remains on and the system also turns on an alarm.</p>
+<div class="task admonition">
+<p class="admonition-title">Pen &amp; Paper</p>
+<p>Fill out the following table with <code class="docutils literal notranslate"><span class="pre">True</span></code> or <code class="docutils literal notranslate"><span class="pre">False</span></code> based on the rules for the tank safety system:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>t</p></th>
+<th class="head"><p>p</p></th>
+<th class="head"><p>t over 80</p></th>
+<th class="head"><p>p over 10</p></th>
+<th class="head"><p>Warning on</p></th>
+<th class="head"><p>Alarm on</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>63</p></td>
+<td><p>7.4</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p>75</p></td>
+<td><p>10.2</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p>84</p></td>
+<td><p>9.1</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p>87</p></td>
+<td><p>12.2</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p>76</p></td>
+<td><p>7.8</p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="demo dropdown admonition">
+<p class="admonition-title">Demo</p>
+<p>Write a script which starts by defining two numeric variables, <code class="docutils literal notranslate"><span class="pre">t</span></code> for temperature and <code class="docutils literal notranslate"><span class="pre">p</span></code> for pressure. The script should print messages indicating the status of the system:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">Warning</span></code> should be printed on a line by itself if the warning is on;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> should be printed on a line by itself if the alarm is on;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Normal</span></code> should be printed if neither the warning nor the alarm is on.
+Test the code with all five measurements from the Pen &amp; Paper exercise.</p></li>
+</ul>
+</div>
+</section>
+<section id="demo-3-2-blood-pressure">
+<h3>Demo 3.2: Blood Pressure<a class="headerlink" href="#demo-3-2-blood-pressure" title="Link to this heading">#</a></h3>
+<p>Measurement of blood pressure consists of two values: systolic blood pressure (a higher value) and diastolic blood pressure (a lower value). Based on these two values, blood pressure can be categorized as indicated in the chart below.</p>
+<div class="center responsive-image transparent-background" style="--width-desktop: 50%;">
+<p><img alt="Blood pressure diagram" src="../_images/w3_blood_pressure_themeaware.svg" /></p>
+</div>
+<p>Your task is to categorize blood pressure based on systolic and diastolic values. If a measurement is between categories, it should be categorized as belonging to a higher (more severe) category.</p>
+<p>For example, if the systolic blood pressure is 120 and the diastolic blood pressure is 65, according to the chart, the measurement is between the normal and prehigh blood pressure categories, so it should be categorized as prehigh.</p>
+<div class="task admonition">
+<p class="admonition-title">Pen &amp; Paper</p>
+<p>It is normal to write a measurement of blood pressure as two numbers separated by a slash, for example, 120/65, and read it as “120 over 65”.</p>
+<p>Consider following cases, and determine the blood pressure category for each case based on the chart above:
+100/95,
+80/50,
+110/70,
+133/82,
+141/99,
+189/101,
+90/60,
+170/80,
+140/50,
+160/60.</p>
+</div>
+<div class="demo dropdown admonition">
+<p class="admonition-title">Demo</p>
+<p>Write a script which relies on the numeric variables with systolic blood pressure and diastolic blood pressure, given in variables <code class="docutils literal notranslate"><span class="pre">systolic</span></code> and <code class="docutils literal notranslate"><span class="pre">diastolic</span></code>. The code should assign a string variable with the blood pressure category, as in the chart above. If a measure is between categories, a higher value should be used. The code should also print the blood pressure category. Test your code with all the cases from the Pen &amp; Paper exercise.</p>
+</div>
+</section>
+</section>
+<section id="coding-practice">
+<h2>Coding Practice<a class="headerlink" href="#coding-practice" title="Link to this heading">#</a></h2>
+<section id="code-3-3-frost-warning">
+<h3>Code 3.3: Frost Warning<a class="headerlink" href="#code-3-3-frost-warning" title="Link to this heading">#</a></h3>
+<p>Write a piece of code that defines a numeric variable <code class="docutils literal notranslate"><span class="pre">temperature</span></code> and assigns it a value which could be a realistic temperature in degrees Celsius (for example, <code class="docutils literal notranslate"><span class="pre">-8</span></code>, <code class="docutils literal notranslate"><span class="pre">2.5</span></code>, or <code class="docutils literal notranslate"><span class="pre">26</span></code>).</p>
+<p>Then, write an <code class="docutils literal notranslate"><span class="pre">if</span></code> statement that prints <code class="docutils literal notranslate"><span class="pre">Frost</span> <span class="pre">warning</span></code> if the temperature is negative. Nothing should be printed if the temperature is zero or positive. Test your code with zero, positive, and negative values for <code class="docutils literal notranslate"><span class="pre">temperature</span></code>.</p>
+<p>Modify your code from the previous exercise by adding an <code class="docutils literal notranslate"><span class="pre">else</span></code> clause. The code should still print <code class="docutils literal notranslate"><span class="pre">Frost</span> <span class="pre">warning</span></code> for negative temperatures, but it should also print <code class="docutils literal notranslate"><span class="pre">No</span> <span class="pre">frost</span> <span class="pre">warning</span></code> for zero or positive temperatures. Test your code with zero, positive, and negative values for <code class="docutils literal notranslate"><span class="pre">temperature</span></code>.</p>
+<p>Now, modify your code by adding <code class="docutils literal notranslate"><span class="pre">elif</span></code> clauses. The code should print:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">Frost</span> <span class="pre">warning</span></code> for temperatures below 0.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Cold</span> <span class="pre">conditions</span></code> for temperatures between 0 (inclusive) and 3 (inclusive).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Normal</span> <span class="pre">conditions</span></code> for temperatures above 3.</p></li>
+</ul>
+<p>Test your code with different values of <code class="docutils literal notranslate"><span class="pre">temperature</span></code> to ensure it works for all cases. At a minimum, test with the values <code class="docutils literal notranslate"><span class="pre">-10</span></code>, <code class="docutils literal notranslate"><span class="pre">0</span></code>, <code class="docutils literal notranslate"><span class="pre">2</span></code>, <code class="docutils literal notranslate"><span class="pre">3</span></code>, <code class="docutils literal notranslate"><span class="pre">5</span></code>, and <code class="docutils literal notranslate"><span class="pre">10</span></code>.</p>
+</section>
+<section id="code-3-4-fix-buggy-code">
+<h3>Code 3.4: Fix Buggy Code<a class="headerlink" href="#code-3-4-fix-buggy-code" title="Link to this heading">#</a></h3>
+<p>You asked your friend to write some code for your project. The runs without errors but you are not sure if it works correctly. Your task is to test the code and identify any bugs.</p>
+<p>You are welcome to discuss this task with your classmates.</p>
+<p>The first piece of code is supposed to find the largest of three numbers. Can you identify the situation where the code produces incorrect results? Can you fix the code?</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">x</span> <span class="o">&gt;</span> <span class="n">y</span> <span class="ow">and</span> <span class="n">y</span> <span class="o">&gt;</span> <span class="n">z</span><span class="p">:</span>
+    <span class="n">largest</span> <span class="o">=</span> <span class="n">x</span>
+<span class="k">elif</span> <span class="n">y</span> <span class="o">&gt;</span> <span class="n">z</span> <span class="ow">and</span> <span class="n">z</span> <span class="o">&gt;</span> <span class="n">x</span><span class="p">:</span>
+    <span class="n">largest</span> <span class="o">=</span> <span class="n">y</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">largest</span> <span class="o">=</span> <span class="n">z</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>What is the value of <code class="docutils literal notranslate"><span class="pre">largest</span></code> if the values of <code class="docutils literal notranslate"><span class="pre">x</span></code>, <code class="docutils literal notranslate"><span class="pre">y</span></code>, and <code class="docutils literal notranslate"><span class="pre">z</span></code> are <code class="docutils literal notranslate"><span class="pre">3</span></code>, <code class="docutils literal notranslate"><span class="pre">1</span></code>, and <code class="docutils literal notranslate"><span class="pre">2</span></code>, respectively?</p>
+</div>
+<p>The code below should print <code class="docutils literal notranslate"><span class="pre">Weekend</span></code> only if the <code class="docutils literal notranslate"><span class="pre">day_of_week</span></code> is equal to either <code class="docutils literal notranslate"><span class="pre">&quot;Saturday&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;Sunday&quot;</span></code>. Test the code. Does it work correctly?</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">day_of_week</span> <span class="o">==</span> <span class="s2">"Saturday"</span> <span class="ow">or</span> <span class="s2">"Sunday"</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Weekend"</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Work work."</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Remember that expressions are evaluated from left to right. After evaluating <code class="docutils literal notranslate"><span class="pre">'Monday'</span> <span class="pre">==</span> <span class="pre">&quot;Saturday&quot;</span></code> to <code class="docutils literal notranslate"><span class="pre">False</span></code>, Python needs to evaluate <code class="docutils literal notranslate"><span class="pre">False</span> <span class="pre">or</span> <span class="pre">&quot;Sunday&quot;</span></code>. In this expression, <code class="docutils literal notranslate"><span class="pre">or</span></code> operates between a boolean and a string. How Python does this is an advanced topic not covered in the course. You should just understand that the result is not as desired for the situation at hand. However, you should be able to write the correct condition.</p>
+</div>
+</section>
+<section id="code-3-5-ordinal-for-digit">
+<h3>Code 3.5: Ordinal for Digit<a class="headerlink" href="#code-3-5-ordinal-for-digit" title="Link to this heading">#</a></h3>
+<p>Assume that the variable <code class="docutils literal notranslate"><span class="pre">digit</span></code> has a value that is a positive digit (i.e., a number 1, 2, 3, 4, 5, 6, 7, 8, or 9). Write a piece of code that stores the string with the ordinal number representation of <code class="docutils literal notranslate"><span class="pre">digit</span></code> in the variable <code class="docutils literal notranslate"><span class="pre">ordinal</span></code>. The value of <code class="docutils literal notranslate"><span class="pre">ordinal</span></code> should be either <code class="docutils literal notranslate"><span class="pre">&quot;1st&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;2nd&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;3rd&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;4th&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;5th&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;6th&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;7th&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;8th&quot;</span></code>, or <code class="docutils literal notranslate"><span class="pre">&quot;9th&quot;</span></code>. For example, if  <code class="docutils literal notranslate"><span class="pre">digit</span></code> is 3, then <code class="docutils literal notranslate"><span class="pre">ordinal</span></code> should be <code class="docutils literal notranslate"><span class="pre">&quot;3rd&quot;</span></code>.</p>
+</section>
+<section id="code-3-6-special-case">
+<h3>Code 3.6: Special Case<a class="headerlink" href="#code-3-6-special-case" title="Link to this heading">#</a></h3>
+<p>Consider the following code:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">number_of_experiments</span> <span class="o">=</span> <span class="mi">120</span> 
+<span class="n">number_of_successes</span> <span class="o">=</span> <span class="mi">30</span>
+<span class="n">probability_of_success</span> <span class="o">=</span> <span class="n">number_of_successes</span> <span class="o">/</span> <span class="n">number_of_experiments</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">probability_of_success</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>If <code class="docutils literal notranslate"><span class="pre">number_of_experiments</span></code> has the value <code class="docutils literal notranslate"><span class="pre">0</span></code>, the division on line 3 will raise a <code class="docutils literal notranslate"><span class="pre">ZeroDivisionError</span></code>. (Try it!)</p>
+<p>Modify the code so that it checks for this case and computes <code class="docutils literal notranslate"><span class="pre">probability_of_success</span></code> only if <code class="docutils literal notranslate"><span class="pre">number_of_experiments</span></code> is different from <code class="docutils literal notranslate"><span class="pre">0</span></code>. If <code class="docutils literal notranslate"><span class="pre">number_of_experiments</span></code> is <code class="docutils literal notranslate"><span class="pre">0</span></code>, the code should print <code class="docutils literal notranslate"><span class="pre">The</span> <span class="pre">probability</span> <span class="pre">of</span> <span class="pre">success</span> <span class="pre">is</span> <span class="pre">undefined,</span> <span class="pre">since</span> <span class="pre">the</span> <span class="pre">number</span> <span class="pre">of</span> <span class="pre">experiments</span> <span class="pre">is</span> <span class="pre">0</span></code>.</p>
+</section>
+</section>
+<section id="problem-solving">
+<h2>Problem Solving<a class="headerlink" href="#problem-solving" title="Link to this heading">#</a></h2>
+<section id="problem-3-7-body-temperature">
+<h3>Problem 3.7: Body Temperature<a class="headerlink" href="#problem-3-7-body-temperature" title="Link to this heading">#</a></h3>
+<p>Core body temperature is classified as:</p>
+<ul class="simple">
+<li><p><strong>Hypothermia</strong>: temperature less than or equal to 35 °C.</p></li>
+<li><p><strong>Normal</strong>: temperature greater than 35 °C and less than 37.5 °C.</p></li>
+<li><p><strong>Hyperthermia</strong>: temperature greater than or equal to 37.5 °C and less than 40 °C.</p></li>
+<li><p><strong>Hyperpyrexia</strong>: temperature greater than or equal to 40.0 °C.</p></li>
+</ul>
+<p>Write a piece of code that defines a float variable <code class="docutils literal notranslate"><span class="pre">temperature</span></code> with a value of your choice, say <code class="docutils literal notranslate"><span class="pre">37.2</span></code>. Then, based on the value of <code class="docutils literal notranslate"><span class="pre">temperature</span></code>, assign a string variable <code class="docutils literal notranslate"><span class="pre">state</span></code> that can take the values <code class="docutils literal notranslate"><span class="pre">'hypothermia'</span></code>, <code class="docutils literal notranslate"><span class="pre">'normal'</span></code>, <code class="docutils literal notranslate"><span class="pre">'hyperthermia'</span></code>, or <code class="docutils literal notranslate"><span class="pre">'hyperpyrexia'</span></code>. Finally, use the print statement:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"The temperature"</span><span class="p">,</span> <span class="n">temperature</span><span class="p">,</span> <span class="s2">"is"</span><span class="p">,</span> <span class="n">state</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>to print the message, as shown below, where <code class="docutils literal notranslate"><span class="pre">37.2</span></code> is the value of <code class="docutils literal notranslate"><span class="pre">temperature</span></code>:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>The temperature 37.2 is normal
+</pre></div>
+</div>
+</div>
+</div>
+<p>Test your code with different values of <code class="docutils literal notranslate"><span class="pre">temperature</span></code> to make sure it works for all cases. At least, test with values <code class="docutils literal notranslate"><span class="pre">34.9</span></code> (the state should be <code class="docutils literal notranslate"><span class="pre">hypothermia</span></code>), <code class="docutils literal notranslate"><span class="pre">35</span></code> (also <code class="docutils literal notranslate"><span class="pre">hypothermia</span></code>), <code class="docutils literal notranslate"><span class="pre">36.2</span></code> (<code class="docutils literal notranslate"><span class="pre">normal</span></code>), <code class="docutils literal notranslate"><span class="pre">37.5</span></code> (<code class="docutils literal notranslate"><span class="pre">hyperthermia</span></code>), <code class="docutils literal notranslate"><span class="pre">37.9</span></code> (<code class="docutils literal notranslate"><span class="pre">hyperthermia</span></code>), <code class="docutils literal notranslate"><span class="pre">40.0</span></code> (<code class="docutils literal notranslate"><span class="pre">hyperpyrexia</span></code>), and <code class="docutils literal notranslate"><span class="pre">40.1</span></code> (<code class="docutils literal notranslate"><span class="pre">hyperpyrexia</span></code>). You don’t need to check whether the temperature is physically possible.</p>
+</section>
+<section id="problem-3-8-valid-class">
+<h3>Problem 3.8: Valid Class<a class="headerlink" href="#problem-3-8-valid-class" title="Link to this heading">#</a></h3>
+<p>Schoolchildren are divided into classes. The class is valid if the total number of children is not less than 20 and not greater than 30. Furthermore, there should be a balance between the number of girls and the number of boys in the class. For the class to be valid, the difference between the sizes of these two groups should not be greater than 5.</p>
+<p>Write a piece of code that defines two integer variables <code class="docutils literal notranslate"><span class="pre">number_girls</span></code> and <code class="docutils literal notranslate"><span class="pre">number_boys</span></code>. Then, based on the values of these variables, assign a boolean variable <code class="docutils literal notranslate"><span class="pre">is_valid</span></code>, which is <code class="docutils literal notranslate"><span class="pre">True</span></code> if the class is valid and <code class="docutils literal notranslate"><span class="pre">False</span></code> otherwise.</p>
+<p>Finally, use the print statement:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"Class with"</span><span class="p">,</span> <span class="n">number_girls</span><span class="p">,</span> <span class="s2">"girls and"</span><span class="p">,</span> <span class="n">number_boys</span><span class="p">,</span> <span class="s2">"boys is valid:"</span><span class="p">,</span> <span class="n">is_valid</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>to print the message as shown below, where <code class="docutils literal notranslate"><span class="pre">number_girls</span></code> is 18 and <code class="docutils literal notranslate"><span class="pre">number_boys</span></code> is 11:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Class with 18 girls and 11 boys is valid: False
+</pre></div>
+</div>
+</div>
+</div>
+<p>Test your code with different values to ensure it works as expected. You don’t need to check whether the number of children is positive.</p>
+<p>A good way to test the code is to create a table with different values of <code class="docutils literal notranslate"><span class="pre">number_girls</span></code> and <code class="docutils literal notranslate"><span class="pre">number_boys</span></code>, along with the expected value of <code class="docutils literal notranslate"><span class="pre">is_valid</span></code>. For example, the table below shows the expected values for some cases. Make sure your code gives the expected value for all cases in the table.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><code class="docutils literal notranslate"><span class="pre">number_girls</span></code></p></th>
+<th class="head"><p><code class="docutils literal notranslate"><span class="pre">number_boys</span></code></p></th>
+<th class="head"><p>expected value of <code class="docutils literal notranslate"><span class="pre">is_valid</span></code></p></th>
+<th class="head"><p>comment</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">15</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">15</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">True</span></code></p></td>
+<td><p>all fine</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">15</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">16</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">False</span></code></p></td>
+<td><p>class too large</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">10</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">9</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">False</span></code></p></td>
+<td><p>class too small</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">12</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">8</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">True</span></code></p></td>
+<td><p>all fine</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">13</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">8</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">True</span></code></p></td>
+<td><p>all fine</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">9</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">15</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">False</span></code></p></td>
+<td><p>too many boys</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">109</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">5</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">False</span></code></p></td>
+<td><p>multiple conditions unmet</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">1</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">15</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">False</span></code></p></td>
+<td><p>multiple conditions unmet</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="problem-3-9-risk-of-heart-attack">
+<h3>Problem 3.9: Risk of Heart Attack<a class="headerlink" href="#problem-3-9-risk-of-heart-attack" title="Link to this heading">#</a></h3>
+<p>Write a piece of code that determines the risk of a person having a heart attack based on the following decision tree:</p>
+<div class="center responsive-image transparent-background" style="--width-desktop: 60%;">
+<p><img alt="Risk of heart attack" src="../_images/w3_risk_of_heart_attack_themeaware.svg" /></p>
+</div>
+<p>Your code should first define three variables: <code class="docutils literal notranslate"><span class="pre">age</span></code> (an integer), <code class="docutils literal notranslate"><span class="pre">weight</span></code> (an integer), and variable <code class="docutils literal notranslate"><span class="pre">is_smoker</span></code> (a boolean). For example:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">age</span> <span class="o">=</span> <span class="mi">45</span>
+<span class="n">weight</span> <span class="o">=</span> <span class="mi">80</span>
+<span class="n">is_smoker</span> <span class="o">=</span> <span class="kc">False</span>
+</pre></div>
+</div>
+<p>Then, the code should assign a boolean variable <code class="docutils literal notranslate"><span class="pre">high_risk</span></code> which is <code class="docutils literal notranslate"><span class="pre">True</span></code> if the risk is high according to the decision tree, and <code class="docutils literal notranslate"><span class="pre">False</span></code> if the risk is low.</p>
+<p>Use a print statement:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"Age"</span><span class="p">,</span> <span class="n">age</span><span class="p">,</span> <span class="s2">"weight"</span><span class="p">,</span> <span class="n">weight</span><span class="p">,</span> <span class="s2">"smoker"</span><span class="p">,</span> <span class="n">is_smoker</span><span class="p">,</span> <span class="s2">"high risk"</span><span class="p">,</span> <span class="n">high_risk</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>to test your code.</p>
+<p>Test your code with different values of <code class="docutils literal notranslate"><span class="pre">age</span></code>, <code class="docutils literal notranslate"><span class="pre">weight</span></code>, and <code class="docutils literal notranslate"><span class="pre">is_smoker</span></code> to ensure it works for all cases. At least, try the values from the following table:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><code class="docutils literal notranslate"><span class="pre">age</span></code></p></th>
+<th class="head"><p><code class="docutils literal notranslate"><span class="pre">weight</span></code></p></th>
+<th class="head"><p><code class="docutils literal notranslate"><span class="pre">is_smoker</span></code></p></th>
+<th class="head"><p>expected value of <code class="docutils literal notranslate"><span class="pre">high_risk</span></code></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">8</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">40</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">False</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">False</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">17</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">62</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">True</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">True</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">18</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">61</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">False</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">False</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">23</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">65</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">True</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">False</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">38</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">120</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">True</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">True</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">64</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">70</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">False</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">False</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="problem-3-10-triangle-type">
+<h3>Problem 3.10: Triangle Type<a class="headerlink" href="#problem-3-10-triangle-type" title="Link to this heading">#</a></h3>
+<p>Given three numbers, you want to determine whether they can be side lengths of a triangle. If they form a triangle, you want to determine whether what type of triangle they form. For this, consider the following illustration.</p>
+<div class="center responsive-image transparent-background" style="--width-desktop: 50%;">
+<p><img alt="Triangle types" src="../_images/w3_triangle_type_themeaware.svg" /></p>
+</div>
+<p>Write a piece of code that defines three float variables <code class="docutils literal notranslate"><span class="pre">a</span></code>, <code class="docutils literal notranslate"><span class="pre">b</span></code>, and <code class="docutils literal notranslate"><span class="pre">c</span></code>, representing the lengths of the sides of a triangle. Based on these numbers, the code should assign a string variable <code class="docutils literal notranslate"><span class="pre">triangle_type</span></code> which should take one of the following values:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">&quot;Invalid</span> <span class="pre">lengths&quot;</span></code> if any of the side lengths is zero or negative.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">&quot;Not</span> <span class="pre">a</span> <span class="pre">triangle&quot;</span></code> if the side lengths cannot form a triangle.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">&quot;Scalene&quot;</span></code> if all side lengths of a triangle are different.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">&quot;Isosceles&quot;</span></code> if two side lengths of a triangle are equal and the third one is different.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">&quot;Equilateral&quot;</span></code> if all side lengths of a triangle are equal.</p></li>
+</ul>
+<p>To check whether the side lengths can form a triangle, use the triangle inequality, which states that the sum of the lengths of any two sides must be greater than the length of the remaining side. The inequality must hold for all combinations of two sides.</p>
+<p>Test your code with different values of <code class="docutils literal notranslate"><span class="pre">a</span></code>, <code class="docutils literal notranslate"><span class="pre">b</span></code>, and <code class="docutils literal notranslate"><span class="pre">c</span></code> to ensure it works for all cases.</p>
+</section>
+<section id="problem-3-11-battery-status">
+<h3>Problem 3.11: Battery Status<a class="headerlink" href="#problem-3-11-battery-status" title="Link to this heading">#</a></h3>
+<p>A device reports its battery status based on two values: <code class="docutils literal notranslate"><span class="pre">charge_percent</span></code> (an integer from 0 to 100 giving charge percent) and <code class="docutils literal notranslate"><span class="pre">is_charging</span></code> (a boolean that is <code class="docutils literal notranslate"><span class="pre">True</span></code> if the battery is charging, <code class="docutils literal notranslate"><span class="pre">False</span></code> otherwise). The charging is assumed to be linear and it always takes 180 minutes to go from 0% to 100%. To compute the time left until the battery is fully charged, you can use the formula</p>
+<div class="math notranslate nohighlight">
+\[
+(100 - \text{charge\_percent}) \frac{180}{100}
+\]</div>
+<p>Write a piece of code that defines the two variables <code class="docutils literal notranslate"><span class="pre">charge_percent</span></code> and <code class="docutils literal notranslate"><span class="pre">is_charging</span></code>. Based on their values, the code should assign a string variable <code class="docutils literal notranslate"><span class="pre">battery_status</span></code> with the message:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">Battery</span> <span class="pre">full.</span></code> when charge_percent is 100 (regardless of charging).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Battery</span> <span class="pre">empty.</span></code> when charge_percent is 0 and not charging.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Battery</span> <span class="pre">status</span> <span class="pre">&lt;p&gt;%.</span></code> when not charging charge percent is neither 0 nor 100.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Battery</span> <span class="pre">status</span> <span class="pre">&lt;p&gt;%.</span> <span class="pre">Fully</span> <span class="pre">charged</span> <span class="pre">in</span> <span class="pre">&lt;t&gt;</span> <span class="pre">min.</span></code> when charging and charge percent is smaller than 100.</p></li>
+</ul>
+<p>Here, <code class="docutils literal notranslate"><span class="pre">&lt;p&gt;</span></code> should be replaced with the value of <code class="docutils literal notranslate"><span class="pre">charge_percent</span></code>, and <code class="docutils literal notranslate"><span class="pre">&lt;t&gt;</span></code> should be replaced with the time left until fully charged, rounded to the nearest integer.</p>
+<p>Example: If <code class="docutils literal notranslate"><span class="pre">charge_percent</span></code> is 80 and <code class="docutils literal notranslate"><span class="pre">is_charging</span></code> is <code class="docutils literal notranslate"><span class="pre">True</span></code>, the message should be:
+<code class="docutils literal notranslate"><span class="pre">Battery</span> <span class="pre">status</span> <span class="pre">80%.</span> <span class="pre">Fully</span> <span class="pre">charged</span> <span class="pre">in</span> <span class="pre">36</span> <span class="pre">min.</span></code></p>
+</section>
+<section id="problem-3-12-water-quality">
+<h3>Problem 3.12: Water Quality<a class="headerlink" href="#problem-3-12-water-quality" title="Link to this heading">#</a></h3>
+<p>A monitoring system checks the water quality of a river using two values: <code class="docutils literal notranslate"><span class="pre">ph_level</span></code> (a float between 0 and 14, representing acidity/basicity) and <code class="docutils literal notranslate"><span class="pre">oxygen_level</span></code> (a float, in mg/L; 0 means no oxygen present).</p>
+<p>The system reports the water status as follows:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">Safe</span> <span class="pre">for</span> <span class="pre">fish</span></code> when <code class="docutils literal notranslate"><span class="pre">ph_level</span></code> is between 6 and 8 (both values inclusive) and <code class="docutils literal notranslate"><span class="pre">oxygen_level</span></code> is larger or equal to 5.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Low</span> <span class="pre">oxygen</span></code> when <code class="docutils literal notranslate"><span class="pre">oxygen_level</span></code> is below 5.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Unhealthy</span> <span class="pre">pH</span></code> when <code class="docutils literal notranslate"><span class="pre">ph_level</span></code> is below 6 or above 8, but oxygen is not low.</p></li>
+</ul>
+<p>Write a piece of code that defines two variables <code class="docutils literal notranslate"><span class="pre">ph_level</span></code> and <code class="docutils literal notranslate"><span class="pre">oxygen_level</span></code>.
+Based on their values, the code should assign a string variable water_status with the correct message according to the rules above.</p>
+<h2>Solutions to Demo Tasks</h2><div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 3.1: Tank Safety</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">t</span> <span class="o">=</span> <span class="mi">63</span>
+<span class="n">p</span> <span class="o">=</span> <span class="mf">7.4</span>
+<span class="n">warning</span> <span class="o">=</span> <span class="n">t</span> <span class="o">&gt;</span> <span class="mi">80</span> <span class="ow">or</span> <span class="n">p</span> <span class="o">&gt;</span> <span class="mi">10</span>
+<span class="n">alarm</span> <span class="o">=</span> <span class="n">t</span> <span class="o">&gt;</span> <span class="mi">80</span> <span class="ow">and</span> <span class="n">p</span> <span class="o">&gt;</span> <span class="mi">10</span>
+<span class="k">if</span> <span class="n">warning</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Warning"</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">alarm</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Alarm"</span><span class="p">)</span>
+<span class="k">elif</span> <span class="ow">not</span> <span class="n">warning</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Normal"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 3.2: Blood Pressure</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">systolic</span> <span class="o">=</span> <span class="mi">120</span>
+<span class="n">diastolic</span> <span class="o">=</span> <span class="mi">65</span>
+<span class="k">if</span> <span class="n">systolic</span><span class="o">&gt;=</span><span class="mi">160</span> <span class="ow">or</span> <span class="n">diastolic</span><span class="o">&gt;=</span><span class="mi">100</span><span class="p">:</span>
+    <span class="n">category</span> <span class="o">=</span> <span class="s1">'Stage 2 high'</span>
+<span class="k">elif</span> <span class="n">systolic</span><span class="o">&gt;=</span><span class="mi">140</span> <span class="ow">or</span> <span class="n">diastolic</span><span class="o">&gt;=</span><span class="mi">90</span><span class="p">:</span>
+    <span class="n">category</span> <span class="o">=</span> <span class="s1">'Stage 1 high'</span>
+<span class="k">elif</span> <span class="n">systolic</span><span class="o">&gt;=</span><span class="mi">120</span> <span class="ow">or</span> <span class="n">diastolic</span><span class="o">&gt;=</span><span class="mi">80</span><span class="p">:</span>
+    <span class="n">category</span> <span class="o">=</span> <span class="s1">'Prehigh'</span>
+<span class="k">elif</span> <span class="n">systolic</span><span class="o">&gt;=</span><span class="mi">90</span> <span class="ow">or</span> <span class="n">diastolic</span><span class="o">&gt;=</span><span class="mi">60</span><span class="p">:</span>
+    <span class="n">category</span> <span class="o">=</span> <span class="s1">'Normal'</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">category</span> <span class="o">=</span> <span class="s1">'Low'</span>
+</pre></div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="week03_prep.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 3: Preparation</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week03_closure.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 3: Closure</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-3-1-tank-safety">Demo 3.1: Tank Safety</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-3-2-blood-pressure">Demo 3.2: Blood Pressure</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-3-3-frost-warning">Code 3.3: Frost Warning</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-3-4-fix-buggy-code">Code 3.4: Fix Buggy Code</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-3-5-ordinal-for-digit">Code 3.5: Ordinal for Digit</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-3-6-special-case">Code 3.6: Special Case</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-3-7-body-temperature">Problem 3.7: Body Temperature</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-3-8-valid-class">Problem 3.8: Valid Class</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-3-9-risk-of-heart-attack">Problem 3.9: Risk of Heart Attack</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-3-10-triangle-type">Problem 3.10: Triangle Type</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-3-11-battery-status">Problem 3.11: Battery Status</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-3-12-water-quality">Problem 3.12: Water Quality</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

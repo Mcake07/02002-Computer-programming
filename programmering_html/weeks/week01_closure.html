@@ -1,0 +1,1105 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 1: Closure &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week01_closure';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 1: Advanced" href="week01_advanced.html" />
+    <link rel="prev" title="Week 1: In-Class" href="week01_inclass.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 1: Closure</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#syllabus">Syllabus</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#checkpoints">Checkpoints</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#checkpoint-1-1-length-of-hypotenuse">Checkpoint 1.1: Length of Hypotenuse</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#checkpoint-1-2-atoms-per-gram">Checkpoint 1.2: Atoms per Gram</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#additional-reading">Additional Reading</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#benefits-of-using-idle">Benefits of Using IDLE</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#why-learn-programming">Why Learn Programming?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#why-learn-python">Why Learn Python?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#what-exactly-is-python">What Exactly Is Python?</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 1: Introduction" src="../_images/w01.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-1-closure">
+<span id="w01-closure"></span><h1>Week 1: Closure<a class="headerlink" href="#week-1-closure" title="Link to this heading">#</a></h1>
+<div class="meta-info-style">
+<p><strong>About Closure.</strong>
+On the closure page, we collect material to review after completing the In-Class activities.</p>
+</div>
+<div class="panopto-wrapper">
+<div id="panopto-player-57a2d90e-aef3-4ef0-9441-b4bb00b72663" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; box-sizing: border-box;">
+<div class="panopto-duration", style="display: none;">3:17</div>
+</div>
+</div>
+
+<script>
+initPanoptoPlayer("panopto-player-57a2d90e-aef3-4ef0-9441-b4bb00b72663", "57a2d90e-aef3-4ef0-9441-b4bb00b72663");
+</script>
+<section id="syllabus">
+<h2>Syllabus<a class="headerlink" href="#syllabus" title="Link to this heading">#</a></h2>
+<div class="meta-info-style">
+<p><strong>About Syllabus.</strong>
+Each week, we list the programming concepts and Python features you should know by the end of the week. The syllabus covers everything you need for the voluntary assignments and the exam. We have also collected the syllabus for the whole course in <a class="reference internal" href="../additional/syllabus.html#syllabus"><span class="std std-ref">Course Syllabus</span></a>.</p>
+</div><p>Basic syntax and terminology:</p>
+<ul class="simple">
+<li><p>A program is a text with a sequence of commands executed line-by-line</p></li>
+<li><p>Each time a program runs, it starts with a clean slate (no previous definitions)</p></li>
+<li><p>Python programs are saved as text files with a <code class="docutils literal notranslate"><span class="pre">.py</span></code> extension</p></li>
+<li><p>Python syntax for comments, blank lines, indentation, and case sensitivity</p></li>
+</ul>
+<p>Some ways to execute Python code:</p>
+<ul class="simple">
+<li><p>Interactive and script mode in IDLE (you should be able to do this)</p></li>
+<li><p>Executing Python code from a terminal (you should know of this)</p></li>
+<li><p>Jupyter notebooks and cell mode for some IDEs (you should know of this)</p></li>
+<li><p>Running Python code directly in a browser (you should know of this)</p></li>
+</ul>
+<p>Key concepts introduced through examples, no formal definition yet:</p>
+<ul class="simple">
+<li><p>The <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">=</span></code></span> operator</p></li>
+<li><p>The <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">print</span><span class="p">()</span></code></span> function</p></li>
+<li><p>Numeric variables for integers and floats</p></li>
+<li><p>String variables</p></li>
+<li><p>Common numeric operators: <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">+</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">-</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">*</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">**</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="o">/</span></code></span></p></li>
+<li><p>Operator precedence and the use of parentheses to control precedence</p></li>
+<li><p>Functions <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">abs</span><span class="p">()</span></code></span> and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">round</span><span class="p">()</span></code></span></p></li>
+</ul>
+</section>
+<section id="checkpoints">
+<h2>Checkpoints<a class="headerlink" href="#checkpoints" title="Link to this heading">#</a></h2>
+<div class="meta-info-style">
+<p><strong>About Checkpoints.</strong>
+The checkpoint tasks help you review what you learned this week. The checkpoint tasks do not introduce new concepts, but require you to apply what you have learned so far. The checkpoint exercises reflect the type of tasks you can expect in the exam. You should complete checkpoint exercises on your own, without help from peers or TAs. If you can complete the checkpoint exercises on your own, you have reached this week’s learning goals.</p>
+</div><section id="checkpoint-1-1-length-of-hypotenuse">
+<h3>Checkpoint 1.1: Length of Hypotenuse<a class="headerlink" href="#checkpoint-1-1-length-of-hypotenuse" title="Link to this heading">#</a></h3>
+<p>For a right triangle with legs of length <code class="docutils literal notranslate"><span class="pre">a</span></code> and <code class="docutils literal notranslate"><span class="pre">b</span></code>, the length of the hypotenuse <code class="docutils literal notranslate"><span class="pre">c</span></code> can be calculated from the Pythagorean theorem</p>
+<div class="math notranslate nohighlight">
+\[
+a^2 + b^2 = c^2\,.
+\]</div>
+<p>Write a Python script <code class="docutils literal notranslate"><span class="pre">hypotenuse.py</span></code> where you perform the computation and print the result. In the script, you should initialize variables for the lengths of the legs of the triangle, calculate the length of the hypotenuse, and print it out.</p>
+</section>
+<section id="checkpoint-1-2-atoms-per-gram">
+<h3>Checkpoint 1.2: Atoms per Gram<a class="headerlink" href="#checkpoint-1-2-atoms-per-gram" title="Link to this heading">#</a></h3>
+<p>Given the mass <span class="math notranslate nohighlight">\(m\)</span> of an element and its molar mass <span class="math notranslate nohighlight">\(M\)</span>, we can compute the number of atoms:</p>
+<div class="math notranslate nohighlight">
+\[
+N = \frac{m}{M} N_A
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(N_A\)</span> is Avogadro’s number which is approximately <span class="math notranslate nohighlight">\(6.022 \times 10^{23}\)</span>.</p>
+<p>For example, take <span class="math notranslate nohighlight">\(10^{-3}\)</span> grams of copper which has a molar mass of 63.546 grams per mole. The number of atoms in this mass of copper is</p>
+<div class="math notranslate nohighlight">
+\[
+N = \frac{10^{-3}}{63.546} \times 6.022 \times 10^{23} \approx 9.48 \times 10^{18}\,.
+\]</div>
+<p>Write a Python script <code class="docutils literal notranslate"><span class="pre">atoms_per_gram.py</span></code> where you perform the computation and print the result. In the script, you should initialize variables for the mass of the element, its molar mass, and Avogadro’s number. After calculating the number of atoms in the given mass of the element, print it out.</p>
+</section>
+</section>
+<section id="additional-reading">
+<h2>Additional Reading<a class="headerlink" href="#additional-reading" title="Link to this heading">#</a></h2>
+<section id="benefits-of-using-idle">
+<h3>Benefits of Using IDLE<a class="headerlink" href="#benefits-of-using-idle" title="Link to this heading">#</a></h3>
+<p>You can write and run Python programs without an editor. However, using an editor can make coding easier. Despite being very simple, IDLE has useful features:</p>
+<ul class="simple">
+<li><p>You can <em>write</em> and <em>run</em> your code in the same place.</p></li>
+<li><p>You can run your code with a <em>button click</em> instead of typing a command.</p></li>
+<li><p><em>Syntax highlighting</em> colors the code to make it easier to read.</p></li>
+<li><p><em>Code completion</em> helps with writing code faster with suggestions.</p></li>
+<li><p>Code is <em>checked for syntax errors</em> before execution.</p></li>
+<li><p>Definitions are kept after script execution, allowing you to continue working interactively.</p></li>
+</ul>
+</section>
+<section id="why-learn-programming">
+<h3>Why Learn Programming?<a class="headerlink" href="#why-learn-programming" title="Link to this heading">#</a></h3>
+<p>Programming is an essential skill for students at technical universities. Programming will help you in your studies, your future job, and in daily life.</p>
+<p>In 2023, the revised polytechnical foundation (in Danish <a class="reference external" href="https://www.dtu.dk/uddannelse/bachelor/uddannelsens-opbygning/det-polytekniske-grundlag"><em>det polytekniske grundlag</em></a>) placed programming in the first semester for all DTU bachelor study lines. In the figure below, hover over the connections to see how Computer Programming connects with the other polytechnical foundation courses.</p>
+<div style="width: 100%; max-width: 600px; aspect-ratio: 3 / 2; position: relative; margin: 0 auto;">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-label="Course interaction between the polytechnical foundation courses.">
+    <style>
+        .node circle {
+            fill: #1cba74;
+            stroke: none;
+        }
+        .node text {
+            text-anchor: middle;
+            dominant-baseline: middle;
+            font-size: 22px;
+            font-weight: 700;
+            font-family: Arial, sans-serif;
+            fill: #ffffff;
+        }
+        .edge .line {
+            stroke: #888888;
+            stroke-width: 3;
+            opacity: 0.72;
+            marker-end: url(#arrowHead);
+        }
+        .edge .hit {
+            stroke: transparent;
+            stroke-width: 16;
+            pointer-events: stroke;
+        }
+        .tooltip-layer {
+            opacity: 0;
+            pointer-events: none;
+        }
+        .tooltip-layer.active {
+            opacity: 1;
+        }
+        .tooltip-layer rect {
+            fill: rgba(244, 244, 244, 0.92);
+            stroke: #888888;
+            stroke-width: 1;
+        }
+        .tooltip-layer text {
+            fill: #2f2a24;
+            font-size: 20px;
+            font-weight: 400;
+            font-family: Arial, sans-serif;
+            text-anchor: middle;
+            dominant-baseline: middle;
+        }
+        .edge:hover .line,
+        .edge.active .line {
+            stroke: #900;
+            stroke-width: 5;
+            opacity: 1;
+            filter: drop-shadow(0 0 2px rgba(144, 0, 0, 0.45));
+            marker-end: url(#arrowHeadHover);
+        }
+    </style>
+    <defs>
+        <marker id="arrowHead" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+            <polygon points="0,0 10,4 0,8" fill="#888888"></polygon>
+        </marker>
+        <marker id="arrowHeadHover" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+            <polygon points="0,0 10,4 0,8" fill="#900"></polygon>
+        </marker>
+    </defs>
+      <g class="node" transform="translate(450,159)">
+        <circle r="95"></circle>
+        <text>
+          <tspan x="0" dy="-24">Computer</tspan>
+          <tspan x="0" dy="24">Programming</tspan>
+          <tspan x="0" dy="24">02002/02003</tspan>
+        </text>
+            </g>
+      <g class="node" transform="translate(786.0383579260649,101.04120427101783)">
+        <circle r="95"></circle>
+        <text>
+          <tspan x="0" dy="-12">Physics</tspan>
+          <tspan x="0" dy="24">10060</tspan>
+        </text>
+            </g>
+      <g class="node" transform="translate(762.7742700094691,294.8427621187219)">
+        <circle r="95"></circle>
+        <text>
+          <tspan x="0" dy="-24">Chemistry</tspan>
+          <tspan x="0" dy="24">26020/26021/</tspan>
+          <tspan x="0" dy="24">26022</tspan>
+        </text>
+            </g>
+      <g class="node" transform="translate(637.0275622969993,444.1345137671728)">
+        <circle r="95"></circle>
+        <text>
+          <tspan x="0" dy="-12">Bioengineering</tspan>
+          <tspan x="0" dy="24">27020</tspan>
+        </text>
+            </g>
+      <g class="node" transform="translate(450.00000000000017,500.0)">
+        <circle r="95"></circle>
+        <text>
+          <tspan x="0" dy="-12">Statistics</tspan>
+          <tspan x="0" dy="24">02402</tspan>
+        </text>
+            </g>
+      <g class="node" transform="translate(262.972437703001,444.13451376717296)">
+        <circle r="95"></circle>
+        <text>
+          <tspan x="0" dy="-12">Mathematics 1b</tspan>
+          <tspan x="0" dy="24">01002/01004</tspan>
+        </text>
+            </g>
+      <g class="node" transform="translate(137.22572999053097,294.84276211872225)">
+        <circle r="95"></circle>
+        <text>
+          <tspan x="0" dy="-12">Mathematics 1a</tspan>
+          <tspan x="0" dy="24">01001/01003</tspan>
+        </text>
+            </g>
+      <g class="node" transform="translate(113.96164207393508,101.04120427101802)">
+        <circle r="95"></circle>
+        <text>
+          <tspan x="0" dy="-36">Science,</tspan>
+          <tspan x="0" dy="24">Technology</tspan>
+          <tspan x="0" dy="24">and Society</tspan>
+          <tspan x="0" dy="24">42620/42622</tspan>
+        </text>
+            </g>
+      <g class="edge edge-0" data-edge-id="0">
+        <line class="line" x1="545.5" y1="124.3" x2="684.4" y2="100.3"></line>
+        <line class="hit" x1="545.5" y1="124.3" x2="684.4" y2="100.3"></line>
+      </g>
+      <g class="edge edge-1" data-edge-id="1">
+        <line class="line" x1="690.6" y1="135.8" x2="551.6" y2="159.7"></line>
+        <line class="hit" x1="690.6" y1="135.8" x2="551.6" y2="159.7"></line>
+      </g>
+      <g class="edge edge-2" data-edge-id="2">
+        <line class="line" x1="548.9" y1="182.3" x2="678.2" y2="238.5"></line>
+        <line class="hit" x1="548.9" y1="182.3" x2="678.2" y2="238.5"></line>
+      </g>
+      <g class="edge edge-3" data-edge-id="3">
+        <line class="line" x1="663.9" y1="271.5" x2="534.6" y2="215.3"></line>
+        <line class="hit" x1="663.9" y1="271.5" x2="534.6" y2="215.3"></line>
+      </g>
+      <g class="edge edge-4" data-edge-id="4">
+        <line class="line" x1="519.9" y1="232.7" x2="597.2" y2="350.6"></line>
+        <line class="hit" x1="519.9" y1="232.7" x2="597.2" y2="350.6"></line>
+      </g>
+      <g class="edge edge-5" data-edge-id="5">
+        <line class="line" x1="567.1" y1="370.4" x2="489.8" y2="252.5"></line>
+        <line class="hit" x1="567.1" y1="370.4" x2="489.8" y2="252.5"></line>
+      </g>
+      <g class="edge edge-6" data-edge-id="6">
+        <line class="line" x1="468.0" y1="259.0" x2="468.0" y2="400.0"></line>
+        <line class="hit" x1="468.0" y1="259.0" x2="468.0" y2="400.0"></line>
+      </g>
+      <g class="edge edge-7" data-edge-id="7">
+        <line class="line" x1="432.0" y1="400.0" x2="432.0" y2="259.0"></line>
+        <line class="hit" x1="432.0" y1="400.0" x2="432.0" y2="259.0"></line>
+      </g>
+      <g class="edge edge-8" data-edge-id="8">
+        <line class="line" x1="410.2" y1="252.5" x2="332.9" y2="370.4"></line>
+        <line class="hit" x1="410.2" y1="252.5" x2="332.9" y2="370.4"></line>
+      </g>
+      <g class="edge edge-9" data-edge-id="9">
+        <line class="line" x1="302.8" y1="350.6" x2="380.1" y2="232.7"></line>
+        <line class="hit" x1="302.8" y1="350.6" x2="380.1" y2="232.7"></line>
+      </g>
+      <g class="edge edge-10" data-edge-id="10">
+        <line class="line" x1="365.4" y1="215.3" x2="236.1" y2="271.5"></line>
+        <line class="hit" x1="365.4" y1="215.3" x2="236.1" y2="271.5"></line>
+      </g>
+      <g class="edge edge-11" data-edge-id="11">
+        <line class="line" x1="221.8" y1="238.5" x2="351.1" y2="182.3"></line>
+        <line class="hit" x1="221.8" y1="238.5" x2="351.1" y2="182.3"></line>
+      </g>
+      <g class="edge edge-12" data-edge-id="12">
+        <line class="line" x1="348.4" y1="159.7" x2="209.4" y2="135.8"></line>
+        <line class="hit" x1="348.4" y1="159.7" x2="209.4" y2="135.8"></line>
+      </g>
+      <g class="edge edge-13" data-edge-id="13">
+        <line class="line" x1="215.6" y1="100.3" x2="354.5" y2="124.3"></line>
+        <line class="hit" x1="215.6" y1="100.3" x2="354.5" y2="124.3"></line>
+      </g>
+      <g class="tooltip-layer tooltip-edge-0" data-edge-id="0" transform="translate(611.6,92.6)">
+                <rect x="-152.5" y="-55.0" width="305" height="110"></rect>
+                                <text x="0.0" y="0" text-anchor="middle">
+        <tspan x="0.0" dy="-36.0">In Physics, you use Python to</tspan>
+        <tspan x="0.0" dy="24.0">analyze and visualize data,</tspan>
+        <tspan x="0.0" dy="24.0">and to find numerical</tspan>
+        <tspan x="0.0" dy="24.0">solutions to physics problems.</tspan>
+        </text>
+      </g>
+      <g class="tooltip-layer tooltip-edge-1" data-edge-id="1" transform="translate(624.5,167.5)">
+                <rect x="-124.0" y="-55.0" width="248" height="110"></rect>
+                                <text x="0.0" y="0" text-anchor="middle">
+        <tspan x="0.0" dy="-36.0">In Programming, we solve</tspan>
+        <tspan x="0.0" dy="24.0">problems from mechanics,</tspan>
+        <tspan x="0.0" dy="24.0">thermodynamics, and</tspan>
+        <tspan x="0.0" dy="24.0">electromagnetism.</tspan>
+        </text>
+      </g>
+      <g class="tooltip-layer tooltip-edge-2" data-edge-id="2" transform="translate(621.5,192.1)">
+                <rect x="-138.0" y="-43.0" width="276" height="86"></rect>
+                                <text x="0.0" y="0" text-anchor="middle">
+        <tspan x="0.0" dy="-24.0">In Chemistry, you use</tspan>
+        <tspan x="0.0" dy="24.0">computational thinking to</tspan>
+        <tspan x="0.0" dy="24.0">process and interpret data.</tspan>
+        </text>
+      </g>
+      <g class="tooltip-layer tooltip-edge-3" data-edge-id="3" transform="translate(591.2,261.8)">
+                <rect x="-124.0" y="-55.0" width="248" height="110"></rect>
+                                <text x="0.0" y="0" text-anchor="middle">
+        <tspan x="0.0" dy="-36.0">In Programming, we solve</tspan>
+        <tspan x="0.0" dy="24.0">problems about atomic</tspan>
+        <tspan x="0.0" dy="24.0">structure and chemical</tspan>
+        <tspan x="0.0" dy="24.0">kinetics.</tspan>
+        </text>
+      </g>
+      <g class="tooltip-layer tooltip-edge-4" data-edge-id="4" transform="translate(575.3,280.7)">
+                <rect x="-147.5" y="-31.0" width="295" height="62"></rect>
+                                <text x="0.0" y="0" text-anchor="middle">
+        <tspan x="0.0" dy="-12.0">In Bioengineering, data</tspan>
+        <tspan x="0.0" dy="24.0">science plays a central role.</tspan>
+        </text>
+      </g>
+      <g class="tooltip-layer tooltip-edge-5" data-edge-id="5" transform="translate(511.7,322.4)">
+                <rect x="-147.5" y="-79.0" width="295" height="158"></rect>
+                                <text x="0.0" y="0" text-anchor="middle">
+        <tspan x="0.0" dy="-60.0">In Programming, we solve</tspan>
+        <tspan x="0.0" dy="24.0">bioengineering and</tspan>
+        <tspan x="0.0" dy="24.0">biotechnology problems,</tspan>
+        <tspan x="0.0" dy="24.0">including sequencing,</tspan>
+        <tspan x="0.0" dy="24.0">population dynamics, and data</tspan>
+        <tspan x="0.0" dy="24.0">analysis.</tspan>
+        </text>
+      </g>
+      <g class="tooltip-layer tooltip-edge-6" data-edge-id="6" transform="translate(488.0,329.5)">
+                <rect x="-147.5" y="-43.0" width="295" height="86"></rect>
+                                <text x="0.0" y="0" text-anchor="middle">
+        <tspan x="0.0" dy="-24.0">In Stat, you use Python for</tspan>
+        <tspan x="0.0" dy="24.0">data analysis, visualization,</tspan>
+        <tspan x="0.0" dy="24.0">and interpretation.</tspan>
+        </text>
+      </g>
+      <g class="tooltip-layer tooltip-edge-7" data-edge-id="7" transform="translate(412.0,329.5)">
+                <rect x="-124.0" y="-55.0" width="248" height="110"></rect>
+                                <text x="0.0" y="0" text-anchor="middle">
+        <tspan x="0.0" dy="-36.0">In Programming, we solve</tspan>
+        <tspan x="0.0" dy="24.0">problems with summary</tspan>
+        <tspan x="0.0" dy="24.0">statistics and empirical</tspan>
+        <tspan x="0.0" dy="24.0">distributions.</tspan>
+        </text>
+      </g>
+      <g class="tooltip-layer tooltip-edge-8" data-edge-id="8" transform="translate(388.3,322.4)">
+                <rect x="-152.5" y="-43.0" width="305" height="86"></rect>
+                                <text x="0.0" y="0" text-anchor="middle">
+        <tspan x="0.0" dy="-24.0">In Mat1b, you use software and</tspan>
+        <tspan x="0.0" dy="24.0">algorithms to represent and</tspan>
+        <tspan x="0.0" dy="24.0">solve mathematical problems.</tspan>
+        </text>
+      </g>
+      <g class="tooltip-layer tooltip-edge-9" data-edge-id="9" transform="translate(324.7,280.7)">
+                <rect x="-128.5" y="-43.0" width="257" height="86"></rect>
+                                <text x="0.0" y="0" text-anchor="middle">
+        <tspan x="0.0" dy="-24.0">In Programming, we solve</tspan>
+        <tspan x="0.0" dy="24.0">problems involving vector</tspan>
+        <tspan x="0.0" dy="24.0">functions and extrema.</tspan>
+        </text>
+      </g>
+      <g class="tooltip-layer tooltip-edge-10" data-edge-id="10" transform="translate(308.8,261.8)">
+                <rect x="-147.5" y="-43.0" width="295" height="86"></rect>
+                                <text x="0.0" y="0" text-anchor="middle">
+        <tspan x="0.0" dy="-24.0">In Mat1a, you use software to</tspan>
+        <tspan x="0.0" dy="24.0">represent and solve</tspan>
+        <tspan x="0.0" dy="24.0">mathematical problems.</tspan>
+        </text>
+      </g>
+      <g class="tooltip-layer tooltip-edge-11" data-edge-id="11" transform="translate(278.5,192.1)">
+                <rect x="-143.0" y="-55.0" width="286" height="110"></rect>
+                                <text x="0.0" y="0" text-anchor="middle">
+        <tspan x="0.0" dy="-36.0">In Programming, we solve</tspan>
+        <tspan x="0.0" dy="24.0">problems involving algebra,</tspan>
+        <tspan x="0.0" dy="24.0">geometry, Boolean logic, and</tspan>
+        <tspan x="0.0" dy="24.0">difference equations.</tspan>
+        </text>
+      </g>
+      <g class="tooltip-layer tooltip-edge-12" data-edge-id="12" transform="translate(275.5,167.5)">
+                <rect x="-152.5" y="-55.0" width="305" height="110"></rect>
+                                <text x="0.0" y="0" text-anchor="middle">
+        <tspan x="0.0" dy="-36.0">In STS, you use large labeled</tspan>
+        <tspan x="0.0" dy="24.0">datasets to analyze arguments,</tspan>
+        <tspan x="0.0" dy="24.0">actors, and controversies</tspan>
+        <tspan x="0.0" dy="24.0">about technology and society.</tspan>
+        </text>
+      </g>
+      <g class="tooltip-layer tooltip-edge-13" data-edge-id="13" transform="translate(288.4,92.6)">
+                <rect x="-143.0" y="-43.0" width="286" height="86"></rect>
+                                <text x="0.0" y="0" text-anchor="middle">
+        <tspan x="0.0" dy="-24.0">In Programming, we solve</tspan>
+        <tspan x="0.0" dy="24.0">problems related to societal</tspan>
+        <tspan x="0.0" dy="24.0">and economic contexts.</tspan>
+        </text>
+      </g>
+    <script><![CDATA[
+        (function () {
+            const svg = document.currentScript.ownerSVGElement;
+            const edgeGroups = Array.from(svg.querySelectorAll('.edge[data-edge-id]'));
+            const tooltipGroups = Array.from(svg.querySelectorAll('.tooltip-layer[data-edge-id]'));
+            const edgeMap = new Map(edgeGroups.map((el) => [el.dataset.edgeId, el]));
+            const tooltipMap = new Map(tooltipGroups.map((el) => [el.dataset.edgeId, el]));
+            let activeEdgeId = null;
+            function setActiveEdge(edgeId) {
+                if (!edgeMap.has(edgeId) || activeEdgeId === edgeId) {
+                    return;
+                }
+                if (activeEdgeId !== null) {
+                    edgeMap.get(activeEdgeId).classList.remove('active');
+                    tooltipMap.get(activeEdgeId).classList.remove('active');
+                }
+                activeEdgeId = edgeId;
+                edgeMap.get(edgeId).classList.add('active');
+                tooltipMap.get(edgeId).classList.add('active');
+            }
+            function clearActive() {
+                if (activeEdgeId === null) {
+                    return;
+                }
+                edgeMap.get(activeEdgeId).classList.remove('active');
+                tooltipMap.get(activeEdgeId).classList.remove('active');
+                activeEdgeId = null;
+            }
+            function edgeIdFromPoint(clientX, clientY) {
+                const elements = document.elementsFromPoint(clientX, clientY);
+                for (const el of elements) {
+                    const edgeGroup = el.closest('.edge[data-edge-id]');
+                    if (edgeGroup) {
+                        return edgeGroup.dataset.edgeId;
+                    }
+                }
+                return null;
+            }
+            function isPointInsideActiveTooltip(clientX, clientY) {
+                if (activeEdgeId === null) {
+                    return false;
+                }
+                const activeTooltip = tooltipMap.get(activeEdgeId);
+                if (!activeTooltip) {
+                    return false;
+                }
+                const r = activeTooltip.getBoundingClientRect();
+                return clientX >= r.left && clientX <= r.right && clientY >= r.top && clientY <= r.bottom;
+            }
+            svg.addEventListener('pointermove', (event) => {
+                if (event.pointerType && event.pointerType !== 'mouse') {
+                    return;
+                }
+                const hoveredEdgeId = edgeIdFromPoint(event.clientX, event.clientY);
+                if (hoveredEdgeId !== null) {
+                    setActiveEdge(hoveredEdgeId);
+                    return;
+                }
+                if (isPointInsideActiveTooltip(event.clientX, event.clientY)) {
+                    return;
+                }
+                clearActive();
+            });
+            svg.addEventListener('click', (event) => {
+                const clickedEdgeId = edgeIdFromPoint(event.clientX, event.clientY);
+                if (clickedEdgeId !== null) {
+                    setActiveEdge(clickedEdgeId);
+                    return;
+                }
+                if (isPointInsideActiveTooltip(event.clientX, event.clientY)) {
+                    return;
+                }
+                clearActive();
+            });
+            svg.addEventListener('pointerleave', (event) => {
+                if (event.pointerType && event.pointerType !== 'mouse') {
+                    return;
+                }
+                clearActive();
+            });
+        })();
+    ]]></script>
+</svg>
+</div>
+</section>
+<section id="why-learn-python">
+<h3>Why Learn Python?<a class="headerlink" href="#why-learn-python" title="Link to this heading">#</a></h3>
+<p>Python is a popular programming language, especially in science and engineering. According to the <a class="reference external" href="https://www.tiobe.com/tiobe-index/">TIOBE Index</a>, Python is one of the most popular programming languages and is still gaining popularity. Python is simple and easy to learn. It is used in many scientific fields, including physics, chemistry, biology, life sciences, and data science, and many Python libraries are available for these fields.</p>
+<div style="width: 100%; max-width: 600px; aspect-ratio: 513 / 300; overflow: hidden; margin: 0 auto;">
+  <img src="https://imgs.xkcd.com/comics/python.png" alt="xkcd comic about Python" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 0 0;" />
+</div>
+<p>Python in <a class="reference external" href="https://xkcd.com/">xkcd</a> with <a class="reference external" href="https://www.explainxkcd.com/wiki/index.php/353:_Python">explanation</a>.</p>
+</section>
+<section id="what-exactly-is-python">
+<h3>What Exactly Is Python?<a class="headerlink" href="#what-exactly-is-python" title="Link to this heading">#</a></h3>
+<p>Python is a programming language developed in 1991. We use Python version 3, which was released in 2008. The official <a class="reference external" href="https://docs.python.org/3/">documentation</a> describes Python in full detail. Beginners may have a hard time finding specific information in the Python documentation. Still, it is a good resource, and we will link to it during the course. (Think of the documentation as a detailed user manual, similar to the user manual for a car.) The official <a class="reference external" href="https://docs.python.org/3/tutorial/index.html">Python tutorial</a> is better for learning Python, but it can still feel overwhelming for beginners.</p>
+<p>The term <em>Python</em> can also refer to the Python interpreter, which is a program that translates Python code into something that your computer understands as instructions. For example, if someone asks, “Do you have Python installed?”, they ask whether you have the interpreter installed on your computer, almost like asking whether your computer understands Python.</p>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="week01_inclass.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 1: In-Class</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week01_advanced.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 1: Advanced</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#syllabus">Syllabus</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#checkpoints">Checkpoints</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#checkpoint-1-1-length-of-hypotenuse">Checkpoint 1.1: Length of Hypotenuse</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#checkpoint-1-2-atoms-per-gram">Checkpoint 1.2: Atoms per Gram</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#additional-reading">Additional Reading</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#benefits-of-using-idle">Benefits of Using IDLE</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#why-learn-programming">Why Learn Programming?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#why-learn-python">Why Learn Python?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#what-exactly-is-python">What Exactly Is Python?</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

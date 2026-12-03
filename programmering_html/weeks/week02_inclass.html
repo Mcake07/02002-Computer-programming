@@ -1,0 +1,984 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 2: In-Class &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week02_inclass';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 2: Closure" href="week02_closure.html" />
+    <link rel="prev" title="Week 2: Preparation" href="week02_prep.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 2: In-Class</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-2-1-arrival-times">Demo 2.1: Arrival Times</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-2-2-photo-grid">Demo 2.2: Photo Grid</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-3-triangle-side">Code 2.3: Triangle Side</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-4-name-and-age">Code 2.4: Name and Age</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-5-short-sentences">Code 2.5: Short Sentences</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-6-adult">Code 2.6: Adult</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-7-are-you-a-student-at-dtu">Code 2.7: Are You a Student at DTU?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-8-new-record">Code 2.8: New Record</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-9-full-rotations">Code 2.9: Full Rotations</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-10-predict-execution">Code 2.10: Predict Execution</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-11-swap-values">Code 2.11: Swap Values</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2-12-sphere-volume">Problem 2.12: Sphere Volume</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2-13-bacterial-contamination">Problem 2.13: Bacterial Contamination</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2-14-health-analysis">Problem 2.14: Health Analysis</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2-15-population-modeling">Problem 2.15: Population Modeling</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2-16-golf-stroke">Problem 2.16: Golf Stroke</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2-17-normal-range">Problem 2.17: Normal Range</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2-18-bed-fits">Problem 2.18: Bed Fits</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 2: Variables and Types" src="../_images/w02.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-2-in-class">
+<h1>Week 2: In-Class<a class="headerlink" href="#week-2-in-class" title="Link to this heading">#</a></h1>
+<section id="demo">
+<h2>Demo<a class="headerlink" href="#demo" title="Link to this heading">#</a></h2>
+<div class="meta-info-style">
+<p><strong>A note on the demo task.</strong>
+Each In-Class session begins with a live demo problem. In class, students solve the Paper &amp; Pen part, and the coding solution is demonstrated. You are welcome to try the coding part yourself and compare your solution with the one shown in class.</p>
+<p>If you are working through the In-Class exercises on your own (outside class), skip the demo task at first. Return to it when you reach Problem Solving, since it is as challenging as the other problems.</p>
+</div><section id="demo-2-1-arrival-times">
+<h3>Demo 2.1: Arrival Times<a class="headerlink" href="#demo-2-1-arrival-times" title="Link to this heading">#</a></h3>
+<p>Given a scheduled arrival of a train (hours and minutes) and a delay in minutes, we need to determine the expected arrival time. You can assume that hours is a number between 0 and 23, minutes is a number between 0 and 59, and delay is a non-negative integer.</p>
+<div class="task admonition">
+<p class="admonition-title">Pen &amp; Paper</p>
+<p>Consider a train that is scheduled to arrive at 21:30. That is, hours is 21 and minutes is 30.</p>
+<ul class="simple">
+<li><p>What is the expected arrival time if the train is delayed by 17 minutes?</p></li>
+<li><p>What is the expected arrival time if the train is delayed by 35 minutes?</p></li>
+<li><p>Identify other special cases that the code needs to be able to handle.</p></li>
+</ul>
+<p>Write down your results. Also write down all intermediate calculations. Can you identify a general approach that will work for all cases?</p>
+</div>
+<div class="demo dropdown admonition">
+<p class="admonition-title">Demo Problem</p>
+<p>Write a script that calculates and prints the expected arrival time, given the scheduled arrival and delay in minutes. The script should start by defining three variables: <code class="docutils literal notranslate"><span class="pre">hours</span></code>, <code class="docutils literal notranslate"><span class="pre">minutes</span></code> and <code class="docutils literal notranslate"><span class="pre">delay</span></code>. Then, compute the expected arrival time.</p>
+<p>The script should print the expected arrival time as a message. For example, if the train arrives at 13:05 the message should be <code class="docutils literal notranslate"><span class="pre">The</span> <span class="pre">train</span> <span class="pre">will</span> <span class="pre">arrive</span> <span class="pre">5</span> <span class="pre">minutes</span> <span class="pre">after</span> <span class="pre">13</span></code>. Remember to handle the case when the delay causes the arrival to be postponed until the next day.</p>
+<p>As an example, consider the scheduled arrival time 12:45 and a delay of 20 minutes. With a 20-minute delay, the expected arrival is 13:05 and the message should be as above. Another example is the scheduled arrival time 23:15 with a delay of 50 minutes. The printed message should then be <code class="docutils literal notranslate"><span class="pre">The</span> <span class="pre">train</span> <span class="pre">will</span> <span class="pre">arrive</span> <span class="pre">5</span> <span class="pre">minutes</span> <span class="pre">after</span> <span class="pre">0</span></code>, since the expected arrival time is 00:05 the next day.</p>
+</div>
+</section>
+<section id="demo-2-2-photo-grid">
+<h3>Demo 2.2: Photo Grid<a class="headerlink" href="#demo-2-2-photo-grid" title="Link to this heading">#</a></h3>
+<p>Given a certain number of photos, we want to arrange them in a grid which is as close to square as possible. For example, if we have 16 photos, we can arrange them in a 4x4 square grid, but for 17 photos, we need a 5x5 square grid which leaves some cells empty.</p>
+<div class="task admonition">
+<p class="admonition-title">Pen &amp; Paper</p>
+<p>Given a number of photos, you should determine two values: the size of the square grid (number of rows and columns) needed to fit all the photos, and the number of cells that will be left empty. Do the calculations for the following numbers of photos:
+4 photos, 8 photos, 16 photos, 17 photos, and 240 photos.</p>
+<p>Write down your results for each case. Also write down all intermediate calculations. Can you find a general method that works for any number of photos?</p>
+</div>
+<div class="demo dropdown admonition">
+<p class="admonition-title">Demo Problem</p>
+<p>Write a script that calculates and prints the size of the grid and the number of empty cells, given the number of photos. The script should start by defining the variable <code class="docutils literal notranslate"><span class="pre">num_photos</span></code>, which should be a non-negative integer. Then, calculate the grid size and the number of empty cells.</p>
+<p>The script should print the size of the grid and the number of empty cells as a message. For example, if <code class="docutils literal notranslate"><span class="pre">num_photos</span></code> is 17, the message should be <code class="docutils literal notranslate"><span class="pre">A</span> <span class="pre">grid</span> <span class="pre">of</span> <span class="pre">size</span> <span class="pre">5x5</span> <span class="pre">is</span> <span class="pre">needed,</span> <span class="pre">leaving</span> <span class="pre">8</span> <span class="pre">empty</span> <span class="pre">cells.</span></code></p>
+</div>
+</section>
+</section>
+<section id="coding-practice">
+<h2>Coding Practice<a class="headerlink" href="#coding-practice" title="Link to this heading">#</a></h2>
+<section id="code-2-3-triangle-side">
+<h3>Code 2.3: Triangle Side<a class="headerlink" href="#code-2-3-triangle-side" title="Link to this heading">#</a></h3>
+<p>You know that a right-angled triangle has a hypotenuse <span class="math notranslate nohighlight">\(c=10\)</span> and an angle <span class="math notranslate nohighlight">\(\alpha = 14^\circ\)</span>. You want to compute the length of the side <span class="math notranslate nohighlight">\(a\)</span> using
+<span class="math notranslate nohighlight">\(a = c \, \sin(\alpha)\)</span>.</p>
+<div class="sd-tab-set docutils">
+<input checked="checked" id="sd-tab-item-0" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-0-content" class="sd-tab-label" for="sd-tab-item-0">
+Student A</label><div class="sd-tab-content docutils" id="sd-tab-item-0-content">
+<p>From the sketch, try to estimate the length of <span class="math notranslate nohighlight">\(a\)</span>. Is it closer to 3, 6, or 9?</p>
+<div class="center responsive-image transparent-background" style="--width-desktop: 40%; --width-mobile: 80%;">
+<p><img alt="Drawing of a triangle" src="../_images/w2_triangle_side_themeaware.svg" /></p>
+</div>
+</div>
+<input id="sd-tab-item-1" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-1-content" class="sd-tab-label" for="sd-tab-item-1">
+Student B</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content">
+<p>Execute this code which attempts to compute the length of <span class="math notranslate nohighlight">\(a\)</span>.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="n">c</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="n">alpha</span> <span class="o">=</span> <span class="mi">14</span>
+<span class="n">a</span> <span class="o">=</span> <span class="n">c</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">alpha</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Did the code give the expected result? If not, discuss what might be the problem and how to fix it.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Read the help for the <code class="docutils literal notranslate"><span class="pre">math.sin</span></code> function. You can do this in the IDLE shell by importing math and then typing <code class="docutils literal notranslate"><span class="pre">help(math.sin)</span></code>. What kind of input does it expect?</p>
+</div>
+</section>
+<section id="code-2-4-name-and-age">
+<h3>Code 2.4: Name and Age<a class="headerlink" href="#code-2-4-name-and-age" title="Link to this heading">#</a></h3>
+<p>Josefine is 8 years old. Write two assignment statements. The first statement should assign Josefine’s age (in years) to the variable <code class="docutils literal notranslate"><span class="pre">age</span></code> and the second statement should assign Josefine’s name to the variable <code class="docutils literal notranslate"><span class="pre">name</span></code>. Write one print statement that prints the values of <code class="docutils literal notranslate"><span class="pre">age</span></code> and <code class="docutils literal notranslate"><span class="pre">name</span></code> and verify that their values have been assigned correctly.</p>
+<p>Print the data types of the variables <code class="docutils literal notranslate"><span class="pre">age</span></code> and <code class="docutils literal notranslate"><span class="pre">name</span></code> as well as their values. You should use one print statement to print the value and type of <code class="docutils literal notranslate"><span class="pre">age</span></code> and a second print statement to print the value and type of <code class="docutils literal notranslate"><span class="pre">name</span></code>. Confirm that variable types are as expected.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Look at <a class="remove-link reference internal" href="week02_prep.html#w02-prep-printing-multiple"><span class="std std-ref">Prep 2.5: Printing Multiple Things at Once</span></a>.</p>
+</div>
+</section>
+<section id="code-2-5-short-sentences">
+<h3>Code 2.5: Short Sentences<a class="headerlink" href="#code-2-5-short-sentences" title="Link to this heading">#</a></h3>
+<p>Continue working with the variables <code class="docutils literal notranslate"><span class="pre">age</span></code> and <code class="docutils literal notranslate"><span class="pre">name</span></code> from the previous exercise. Using the variable <code class="docutils literal notranslate"><span class="pre">name</span></code>, define a variable <code class="docutils literal notranslate"><span class="pre">question</span></code> that contains the question <code class="docutils literal notranslate"><span class="pre">How</span> <span class="pre">many</span> <span class="pre">days</span> <span class="pre">old</span> <span class="pre">is</span> <span class="pre">Josefine?</span></code>. Using the variable <code class="docutils literal notranslate"><span class="pre">age</span></code>, define a variable <code class="docutils literal notranslate"><span class="pre">answer</span></code> that contains the answer <code class="docutils literal notranslate"><span class="pre">Josefine</span> <span class="pre">is</span> <span class="pre">2920</span> <span class="pre">days</span> <span class="pre">old.</span></code>. Here, you should assume that a year has 365 days.</p>
+<p>Print the variables <code class="docutils literal notranslate"><span class="pre">question</span></code> and <code class="docutils literal notranslate"><span class="pre">answer</span></code> and verify that they have been assigned correctly. Now change the values of <code class="docutils literal notranslate"><span class="pre">name</span></code> and <code class="docutils literal notranslate"><span class="pre">age</span></code> to your own name and age. Print the variables <code class="docutils literal notranslate"><span class="pre">question</span></code> and <code class="docutils literal notranslate"><span class="pre">answer</span></code> again. Does your code still work correctly?</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Look at the examples in <a class="remove-link reference internal" href="week02_prep.html#w02-prep-string-operators"><span class="std std-ref">Prep 2.8: Operators on Strings</span></a> from this week’s preparation exercises.</p>
+</div>
+</section>
+<section id="code-2-6-adult">
+<h3>Code 2.6: Adult<a class="headerlink" href="#code-2-6-adult" title="Link to this heading">#</a></h3>
+<p>Continue working with the variable <code class="docutils literal notranslate"><span class="pre">age</span></code> from the previous exercises. In Denmark, you are considered an adult when you are 18 years or older. Write an assignment where you define a boolean variable <code class="docutils literal notranslate"><span class="pre">is_adult</span></code>, the value of which should be computed based on the value of <code class="docutils literal notranslate"><span class="pre">age</span></code>. The value of <code class="docutils literal notranslate"><span class="pre">is_adult</span></code> should be <code class="docutils literal notranslate"><span class="pre">True</span></code> if <code class="docutils literal notranslate"><span class="pre">age</span></code> is 18 or older, and <code class="docutils literal notranslate"><span class="pre">False</span></code> otherwise.</p>
+</section>
+<section id="code-2-7-are-you-a-student-at-dtu">
+<h3>Code 2.7: Are You a Student at DTU?<a class="headerlink" href="#code-2-7-are-you-a-student-at-dtu" title="Link to this heading">#</a></h3>
+<p>First, write two assignment statements where you make a boolean variable <code class="docutils literal notranslate"><span class="pre">is_student</span></code> with the value <code class="docutils literal notranslate"><span class="pre">True</span></code> and a string variable <code class="docutils literal notranslate"><span class="pre">student_campus</span></code> with the value <code class="docutils literal notranslate"><span class="pre">&quot;Lyngby&quot;</span></code>. Now, write an assignment statement where you define a boolean variable <code class="docutils literal notranslate"><span class="pre">is_dtu_student</span></code>, the value of which should be computed based on the values of <code class="docutils literal notranslate"><span class="pre">is_student</span></code> and <code class="docutils literal notranslate"><span class="pre">student_campus</span></code>. The value of <code class="docutils literal notranslate"><span class="pre">is_dtu_student</span></code> should be <code class="docutils literal notranslate"><span class="pre">True</span></code> if the value of <code class="docutils literal notranslate"><span class="pre">is_student</span></code> is <code class="docutils literal notranslate"><span class="pre">True</span></code> and the value of <code class="docutils literal notranslate"><span class="pre">student_campus</span></code> is equal to <code class="docutils literal notranslate"><span class="pre">&quot;Lyngby&quot;</span></code>.</p>
+<p>Next, modify your code such that the variable <code class="docutils literal notranslate"><span class="pre">is_dtu_student</span></code> is equal to <code class="docutils literal notranslate"><span class="pre">True</span></code> when the value of <code class="docutils literal notranslate"><span class="pre">is_student</span></code> is <code class="docutils literal notranslate"><span class="pre">True</span></code> and the value of <code class="docutils literal notranslate"><span class="pre">student_campus</span></code> is equal to <em>either</em> <code class="docutils literal notranslate"><span class="pre">&quot;Lyngby&quot;</span></code> <em>or</em> <code class="docutils literal notranslate"><span class="pre">&quot;Ballerup&quot;</span></code>. Experiment with different values of <code class="docutils literal notranslate"><span class="pre">student_campus</span></code> and verify that your implementation is correct.</p>
+</section>
+<section id="code-2-8-new-record">
+<h3>Code 2.8: New Record<a class="headerlink" href="#code-2-8-new-record" title="Link to this heading">#</a></h3>
+<p>Create two floating-point variables, <code class="docutils literal notranslate"><span class="pre">current_record</span></code> with the value <code class="docutils literal notranslate"><span class="pre">5.21</span></code> and <code class="docutils literal notranslate"><span class="pre">new_record_attempt</span></code> with the value <code class="docutils literal notranslate"><span class="pre">5.42</span></code>. Write a reassignment statement where you reassign the variable <code class="docutils literal notranslate"><span class="pre">current_record</span></code> to the maximum of <code class="docutils literal notranslate"><span class="pre">current_record</span></code> and <code class="docutils literal notranslate"><span class="pre">new_record_attempt</span></code>. Print the value of <code class="docutils literal notranslate"><span class="pre">current_record</span></code> after the reassignment and verify that the current record is now equal to the value of <code class="docutils literal notranslate"><span class="pre">new_record_attempt</span></code>.</p>
+<p>Now set <code class="docutils literal notranslate"><span class="pre">new_record_attempt</span></code> to 5.35 and run the code. Did the current record update?</p>
+</section>
+<section id="code-2-9-full-rotations">
+<h3>Code 2.9: Full Rotations<a class="headerlink" href="#code-2-9-full-rotations" title="Link to this heading">#</a></h3>
+<p>You are conducting an astronomy experiment to estimate how many times a planet has rotated around its axis. Based on your observations, the planet has rotated a total of 1740 degrees. Calculate and print how many full 360-degree rotations the planet has made. Calculate and print the remaining degrees after completing the full rotations.</p>
+</section>
+<section id="code-2-10-predict-execution">
+<h3>Code 2.10: Predict Execution<a class="headerlink" href="#code-2-10-predict-execution" title="Link to this heading">#</a></h3>
+<p>Consider each of the following pieces of code. Without running the code, answer the questions:</p>
+<ul class="simple">
+<li><p>Which variables exist after the code has been executed?</p></li>
+<li><p>What are the values and the types of the variables?</p></li>
+<li><p>What is printed to the console?</p></li>
+<li><p>Did the code execute without errors?</p></li>
+</ul>
+<p>Note your answers and discuss them with one of your fellow students. After discussing, run the code and compare the results with your predictions.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="mf">15.5</span>
+<span class="n">b</span> <span class="o">=</span> <span class="n">a</span>
+<span class="n">a</span> <span class="o">=</span> <span class="mi">7</span>
+</pre></div>
+</div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="n">b</span> <span class="o">=</span> <span class="mi">3</span>
+<span class="n">a</span> <span class="o">=</span> <span class="n">b</span>
+<span class="n">b</span> <span class="o">=</span> <span class="n">a</span>
+</pre></div>
+</div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">i</span> <span class="o">=</span> <span class="mi">15</span>
+<span class="n">i</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="n">i</span> <span class="o">=</span> <span class="n">i</span> <span class="o">+</span> <span class="mi">1</span>
+</pre></div>
+</div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">letters</span> <span class="o">=</span> <span class="s1">'abc'</span>
+<span class="n">letters</span> <span class="o">=</span> <span class="s1">'x'</span> <span class="o">+</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">letters</span> <span class="o">+</span> <span class="s1">'y'</span>
+<span class="n">letters</span> <span class="o">=</span> <span class="s1">'x'</span> <span class="o">+</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">letters</span> <span class="o">+</span> <span class="s1">'y'</span>
+</pre></div>
+</div>
+</section>
+<section id="code-2-11-swap-values">
+<h3>Code 2.11: Swap Values<a class="headerlink" href="#code-2-11-swap-values" title="Link to this heading">#</a></h3>
+<p>Given two variables <code class="docutils literal notranslate"><span class="pre">a</span></code> and <code class="docutils literal notranslate"><span class="pre">b</span></code>, write down the steps you would take to swap their values. Verify your solution with Python. For example, start with this assignment.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="n">b</span> <span class="o">=</span> <span class="mi">3</span>
+</pre></div>
+</div>
+<p>Now, write the code which, after execution, will result in <code class="docutils literal notranslate"><span class="pre">a</span></code> having the value <code class="docutils literal notranslate"><span class="pre">3</span></code> and <code class="docutils literal notranslate"><span class="pre">b</span></code> having the value <code class="docutils literal notranslate"><span class="pre">5</span></code>, but where you use the variables <code class="docutils literal notranslate"><span class="pre">a</span></code> and <code class="docutils literal notranslate"><span class="pre">b</span></code> in your code, not the values <code class="docutils literal notranslate"><span class="pre">3</span></code> and <code class="docutils literal notranslate"><span class="pre">5</span></code>. You are free to use additional variables if needed.</p>
+</section>
+</section>
+<section id="problem-solving">
+<h2>Problem Solving<a class="headerlink" href="#problem-solving" title="Link to this heading">#</a></h2>
+<p>In the following exercises, you are asked to write code to solve some smaller and some bigger problems. Later in the course (starting from week 5), problem solving exercises will resemble the exercises you will see in the exam. For now, we may provide a few hints to guide you through the exercises. We encourage you to create an appropriately named <code class="docutils literal notranslate"><span class="pre">.py</span></code> file for each of the exercises below.</p>
+<section id="problem-2-12-sphere-volume">
+<h3>Problem 2.12: Sphere Volume<a class="headerlink" href="#problem-2-12-sphere-volume" title="Link to this heading">#</a></h3>
+<p>The volume of a three-dimensional sphere can be calculated as</p>
+<div class="math notranslate nohighlight">
+\[V = \frac{4}{3} \pi r^{3}\]</div>
+<p>where <span class="math notranslate nohighlight">\(V\)</span> is the volume of the sphere and <span class="math notranslate nohighlight">\(r\)</span> is the radius.</p>
+<p>Write code that defines a variable <code class="docutils literal notranslate"><span class="pre">radius</span></code> and assigns it a positive float of your choice. The code should calculate the volume of the sphere and print the result similar to the example below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>The volume of a sphere with radius 6 is 904.7786842338603
+</pre></div>
+</div>
+</div>
+</div>
+<p>Make sure that your code works correctly - even if you change the value of <code class="docutils literal notranslate"><span class="pre">radius</span></code>.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Remember to use the constant <code class="docutils literal notranslate"><span class="pre">math.pi</span></code> from the <code class="docutils literal notranslate"><span class="pre">math</span></code> module.</p>
+</div>
+</section>
+<section id="problem-2-13-bacterial-contamination">
+<h3>Problem 2.13: Bacterial Contamination<a class="headerlink" href="#problem-2-13-bacterial-contamination" title="Link to this heading">#</a></h3>
+<p>In a set of experiments, you are cultivating a certain species of bacteria. You are concerned that some of your experiments may have been contaminated with other kinds of bacteria.</p>
+<p>You know that all your experiments start with 500 million bacteria and that the bacterial population grows by anywhere between 600 million and 800 million per hour. If the average bacterial growth during the experiment is outside this range, you suspect that the experiment has been contaminated.</p>
+<p>Write a Python script that, given the final number of bacteria in millions and the time each bacterial colony has been allowed to grow in hours, determines whether the experiment has been contaminated and prints a message.</p>
+<p>Consider an experiment where the final number of bacteria is 1738 million and the time is 2 hours. The bacteria population has increased by 1238 million, which is 619 million per hour. This growth is within the expected range, and the message should be as shown below.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Contaminated: False
+</pre></div>
+</div>
+</div>
+</div>
+<p>Your code should start with the two lines where you define the variables <code class="docutils literal notranslate"><span class="pre">final_population</span></code> (in millions) and <code class="docutils literal notranslate"><span class="pre">hours</span></code>. By changing these values, you should be able to test different experiments.</p>
+<ul class="simple">
+<li><p>Experiment 1: final population: 1738 million, time: 2 hours.</p></li>
+<li><p>Experiment 2: final population: 2872 million, time: 3 hours.</p></li>
+<li><p>Experiment 3: final population: 2367 million, time: 1 hour.</p></li>
+<li><p>Experiment 4: final population: 5062 million, time: 5 hours.</p></li>
+<li><p>Experiment 5: final population: 4228 million, time: 4 hours.</p></li>
+</ul>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check your results</p>
+<p>Only the first two experiments are not contaminated.</p>
+</div>
+</section>
+<section id="problem-2-14-health-analysis">
+<span id="w02-health-analysis"></span><h3>Problem 2.14: Health Analysis<a class="headerlink" href="#problem-2-14-health-analysis" title="Link to this heading">#</a></h3>
+<p>You want to write code that prints a simple health analysis based on the age, weight, height, and sex of a person. The health analysis should include information regarding the body mass index (BMI), whether the BMI is in the normal range, and an estimate of the body fat percentage.</p>
+<p>The BMI is calculated as</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{BMI}= \frac{{w}}{{h}^{2}} \]</div>
+<p>where <span class="math notranslate nohighlight">\(w\)</span> is the weight in kilograms and <span class="math notranslate nohighlight">\(h\)</span> is the height in meters. The BMI is in the normal range if it is greater than or equal to 18.5 and less than 25.</p>
+<p>To estimate the percentage of body fat (PBF), you can use the Deurenberg formula</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{PBF} = 1.20\, \mathrm{BMI} + 0.23  y - 10.8  s - 5.4\]</div>
+<p>where <span class="math notranslate nohighlight">\(y\)</span> is the person’s age in years and <span class="math notranslate nohighlight">\(s\)</span> is equal to <span class="math notranslate nohighlight">\(0\)</span> for women and <span class="math notranslate nohighlight">\(1\)</span> for men.</p>
+<p>It is your task to write the code that starts with 4 lines defining the variables <code class="docutils literal notranslate"><span class="pre">age</span></code>, <code class="docutils literal notranslate"><span class="pre">weight</span></code>, <code class="docutils literal notranslate"><span class="pre">height</span></code>, and <code class="docutils literal notranslate"><span class="pre">sex</span></code>. The variable <code class="docutils literal notranslate"><span class="pre">sex</span></code> should be a string, either <code class="docutils literal notranslate"><span class="pre">'m'</span></code> for male or <code class="docutils literal notranslate"><span class="pre">'f'</span></code> for female. Using these variables, the code should calculate the BMI, check if it is in the normal range, and estimate the body fat percentage. The code should then print three messages. For example, if the person is 1.7 meters tall, weighs 60 kg, is 28 years old, and is female, the messages should be as shown below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>BMI is: 20.761245674740486
+BMI is in normal range: True
+PBF is: 25.953494809688586
+</pre></div>
+</div>
+</div>
+</div>
+<p>It is important that your code works correctly if you change the values of the variables <code class="docutils literal notranslate"><span class="pre">age</span></code>, <code class="docutils literal notranslate"><span class="pre">weight</span></code>, <code class="docutils literal notranslate"><span class="pre">height</span></code>, and <code class="docutils literal notranslate"><span class="pre">sex</span></code>, but you can assume that the values are valid. Test your code with the values of a person who is 1.78 meters tall, weighs 92 kg, is 34 years old, and is male. Test your code with a few other values as well.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Before calculating PBF, define a boolean variable <code class="docutils literal notranslate"><span class="pre">is_male</span></code> which is <code class="docutils literal notranslate"><span class="pre">True</span></code> if the person is male and <code class="docutils literal notranslate"><span class="pre">False</span></code> otherwise. You can use this variable directly in the formula for PBF.</p>
+</div>
+</section>
+<section id="problem-2-15-population-modeling">
+<h3>Problem 2.15: Population Modeling<a class="headerlink" href="#problem-2-15-population-modeling" title="Link to this heading">#</a></h3>
+<p>The number of individuals in a population over time can be modeled using an exponential function:</p>
+<div class="math notranslate nohighlight">
+\[P = P_{0} \cdot e^{rt}\]</div>
+<p>where <span class="math notranslate nohighlight">\(P\)</span> is the size of the population at time <span class="math notranslate nohighlight">\(t\)</span>, <span class="math notranslate nohighlight">\(P_{0}\)</span> is the initial size of the population, <span class="math notranslate nohighlight">\(r\)</span> is the growth rate, and <span class="math notranslate nohighlight">\(t\)</span> is the time.</p>
+<p>In this exercise, you are studying a population that starts with 1000 individuals and grows at a rate of 0.15 per year. You should write code that calculates the time it takes for the population to reach a certain size. The code should then print this time in years and months.</p>
+<p>For example, if the final population size is 4000, the time can be computed as</p>
+<div class="math notranslate nohighlight">
+\[t = \frac{1}{r}\log\left({\frac{P}{P_0}}\right) = 9.2419 \text{ years}.\]</div>
+<p>To express this in years and months, first compute the total number of months as rounded <span class="math notranslate nohighlight">\(9.2419 \cdot 12\)</span> months, which gives <span class="math notranslate nohighlight">\(111\)</span> months in total. Now, compute the number of years using integer division between total months and 12, which results in 9. Compute the remaining months by finding the remainder of the division between total months and 12, which results in 3.</p>
+<p>The code should print the message as shown below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Time to population of 4000 is 9 year(s) and 3 month(s).
+</pre></div>
+</div>
+</div>
+</div>
+<p>Use your code to calculate the time it takes for the population to reach the size of 5000, 10000, 20000, 50000, and 100000 individuals.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check your results</p>
+<p>Confirm that your code works correctly by comparing your results with the ones shown below:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>Time to population of 5000 is 10 year(s) and 9 month(s).
+Time to population of 10000 is 15 year(s) and 4 month(s).
+Time to population of 20000 is 20 year(s) and 0 month(s).
+Time to population of 50000 is 26 year(s) and 1 month(s).
+Time to population of 100000 is 30 year(s) and 8 month(s).
+</pre></div>
+</div>
+</div>
+</section>
+<section id="problem-2-16-golf-stroke">
+<h3>Problem 2.16: Golf Stroke<a class="headerlink" href="#problem-2-16-golf-stroke" title="Link to this heading">#</a></h3>
+<p>Apart from learning to code, you and your friends love to compete against each other on the local golf course. Now you want to use Python to analyze your performance.</p>
+<p>Given the initial velocity <span class="math notranslate nohighlight">\(v_0\)</span> and the launch angle <span class="math notranslate nohighlight">\(\theta\)</span> of the ball, you can calculate the horizontal distance (range) <span class="math notranslate nohighlight">\(R\)</span> the ball will travel using the formula</p>
+<div class="math notranslate nohighlight">
+\[
+R = \frac{v_{0}^{2} \sin(2 \theta)}{g}
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(g = 9.82 \mathrm{ m/}\mathrm{s}^{2}\)</span> is the acceleration due to gravity.</p>
+<p>The time of flight <span class="math notranslate nohighlight">\(T\)</span> can be calculated as</p>
+<div class="math notranslate nohighlight">
+\[T = \frac{2 v_{y}}{g}\]</div>
+<p>where <span class="math notranslate nohighlight">\(v_{y}\)</span> is the vertical velocity component, which equals <span class="math notranslate nohighlight">\(v_{0} \sin(\theta)\)</span>.</p>
+<p>You should write code that calculates the horizontal distance the ball will travel and the time of flight. The code should start with the two lines where you define the variables <code class="docutils literal notranslate"><span class="pre">v0</span></code> in meters per second and <code class="docutils literal notranslate"><span class="pre">theta</span></code> in degrees. The code should then calculate the distance traveled and the time of flight and print the results. For printing, the range should be rounded up, and the time of flight should be rounded to two decimal places using the syntax <code class="docutils literal notranslate"><span class="pre">round(T,</span> <span class="pre">2)</span></code>.</p>
+<p>For example, if the initial velocity is 20 m/s and the launch angle is 45 degrees, the message should be as shown below:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Range: 41 meters. Time of flight: 2.88 seconds.
+</pre></div>
+</div>
+</div>
+</div>
+<p>Your friends noted the following statistics of their best shot from the last golf session:</p>
+<ul class="simple">
+<li><p>Emma’s best shot: Initial velocity <span class="math notranslate nohighlight">\(v_{0} = 28\)</span> m/s, launch angle <span class="math notranslate nohighlight">\(\theta = 46\)</span> degrees.</p></li>
+<li><p>Frederik’s best shot: Initial velocity <span class="math notranslate nohighlight">\(v_{0} = 34\)</span> m/s, launch angle <span class="math notranslate nohighlight">\(\theta = 37\)</span> degrees.</p></li>
+<li><p>Josefine’s best shot: Initial velocity <span class="math notranslate nohighlight">\(v_{0} = 31\)</span> m/s, launch angle <span class="math notranslate nohighlight">\(\theta = 61\)</span> degrees.</p></li>
+</ul>
+<p>By changing the values of <code class="docutils literal notranslate"><span class="pre">v0</span></code> and <code class="docutils literal notranslate"><span class="pre">theta</span></code> in your code, answer the following questions: Which of your friends’ shots had the longest time of flight? Which of your friends’ shots covered the longest distance?</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Check your results</p>
+<p>Frederik covered the longest distance and Josefine had the longest time of flight. Emma’s shot had the shortest time of flight and covered the shortest distance.</p>
+</div>
+</section>
+<section id="problem-2-17-normal-range">
+<h3>Problem 2.17: Normal Range<a class="headerlink" href="#problem-2-17-normal-range" title="Link to this heading">#</a></h3>
+<p>Your health analysis code was a success, and now you want to expand it with another feature. Given the height of a person, you want to display a message about the normal range of the weight. Recall that the BMI is in the normal range if it is greater than or equal to 18.5 and less than 25. Weight can be calculated as <span class="math notranslate nohighlight">\(w=\mathrm{BMI}\cdot h^2\)</span>. By inserting the smallest and the largest normal BMI values, you can calculate the smallest and the largest normal weight values. When displaying the message, you should round the smaller value down and the larger value up.</p>
+<p>For example, if the height is 1.7 meters, the message should be as follows:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>For a height of 1.7 m, the normal weight range is between 53 and 73 kg.
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="problem-2-18-bed-fits">
+<h3>Problem 2.18: Bed Fits<a class="headerlink" href="#problem-2-18-bed-fits" title="Link to this heading">#</a></h3>
+<p>You need to figure out whether a bed of size 0.9 times 2 meters will fit in a room of size <code class="docutils literal notranslate"><span class="pre">width</span></code> times <code class="docutils literal notranslate"><span class="pre">length</span></code>. Write code that defines the variables <code class="docutils literal notranslate"><span class="pre">width</span></code> and <code class="docutils literal notranslate"><span class="pre">length</span></code> and assigns them positive float values. The code should then compute the boolean variable <code class="docutils literal notranslate"><span class="pre">bed_fits</span></code> which is <code class="docutils literal notranslate"><span class="pre">True</span></code> if the bed fits in the room and <code class="docutils literal notranslate"><span class="pre">False</span></code> otherwise. You need to consider that the bed can be placed in two different orientations.</p>
+<h2>Solutions to Demo Tasks</h2><div class="meta-info-style">
+<p><strong>About solutions.</strong>
+During the live demo, the focus is on solving the problem and writing the code. The solution below shows only the final code.</p>
+</div><div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 2.1: Arrival Times</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">hours</span> <span class="o">=</span> <span class="mi">12</span>
+<span class="n">minutes</span> <span class="o">=</span> <span class="mi">45</span>
+<span class="n">delay</span> <span class="o">=</span> <span class="mi">20</span>
+<span class="c1"># Calculations</span>
+<span class="n">hours</span> <span class="o">=</span> <span class="n">hours</span> <span class="o">+</span> <span class="p">(</span><span class="n">minutes</span> <span class="o">+</span> <span class="n">delay</span><span class="p">)</span> <span class="o">//</span> <span class="mi">60</span>
+<span class="n">hours</span> <span class="o">=</span> <span class="n">hours</span> <span class="o">%</span> <span class="mi">24</span>
+<span class="n">minutes</span> <span class="o">=</span> <span class="p">(</span><span class="n">minutes</span> <span class="o">+</span> <span class="n">delay</span><span class="p">)</span> <span class="o">%</span> <span class="mi">60</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"The train will arrive"</span><span class="p">,</span> <span class="n">minutes</span><span class="p">,</span> <span class="s2">"minutes after"</span><span class="p">,</span> <span class="n">hours</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 2.2: Photo Grid</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+
+<span class="n">num_photos</span> <span class="o">=</span> <span class="mi">17</span>
+<span class="n">grid</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">ceil</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">num_photos</span><span class="p">))</span>
+<span class="n">empty</span> <span class="o">=</span> <span class="n">grid</span> <span class="o">**</span> <span class="mi">2</span> <span class="o">-</span> <span class="n">num_photos</span>
+<span class="n">g</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">grid</span><span class="p">)</span> <span class="o">+</span> <span class="s1">'x'</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">grid</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'A grid of size'</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="s1">'is needed, leaving'</span><span class="p">,</span> <span class="n">empty</span><span class="p">,</span> <span class="s1">'empty cells.'</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="week02_prep.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 2: Preparation</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week02_closure.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 2: Closure</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-2-1-arrival-times">Demo 2.1: Arrival Times</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-2-2-photo-grid">Demo 2.2: Photo Grid</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-3-triangle-side">Code 2.3: Triangle Side</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-4-name-and-age">Code 2.4: Name and Age</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-5-short-sentences">Code 2.5: Short Sentences</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-6-adult">Code 2.6: Adult</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-7-are-you-a-student-at-dtu">Code 2.7: Are You a Student at DTU?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-8-new-record">Code 2.8: New Record</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-9-full-rotations">Code 2.9: Full Rotations</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-10-predict-execution">Code 2.10: Predict Execution</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-2-11-swap-values">Code 2.11: Swap Values</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2-12-sphere-volume">Problem 2.12: Sphere Volume</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2-13-bacterial-contamination">Problem 2.13: Bacterial Contamination</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2-14-health-analysis">Problem 2.14: Health Analysis</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2-15-population-modeling">Problem 2.15: Population Modeling</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2-16-golf-stroke">Problem 2.16: Golf Stroke</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2-17-normal-range">Problem 2.17: Normal Range</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2-18-bed-fits">Problem 2.18: Bed Fits</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

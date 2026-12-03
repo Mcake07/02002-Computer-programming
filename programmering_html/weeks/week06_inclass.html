@@ -1,0 +1,1106 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 6: In-Class &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week06_inclass';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 6: Closure" href="week06_closure.html" />
+    <link rel="prev" title="Week 6: Preparation" href="week06_prep.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week09_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 6: In-Class</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-6-1-stable-measurements">Demo 6.1: Stable Measurements</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-6-2-state-durations">Demo 6.2: State Durations</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-3-your-name">Code 6.3: Your Name</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-4-powers-of-2">Code 6.4: Powers of 2</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-5-average-of-a-list">Code 6.5: Average of a List</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-6-slicing-the-months">Code 6.6: Slicing the Months</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-7-long-months">Code 6.7: Long Months</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-8-how-many-joshes">Code 6.8: How Many Joshes?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-9-top-k-elements">Code 6.9: Top <code class="docutils literal notranslate"><span class="pre">k</span></code> Elements</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-10-is-available">Code 6.10: Is Available?</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-6-11-unique-values">Problem 6.11: Unique Values</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-6-12-best-buy">Problem 6.12: Best Buy</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-6-13-strategic-buy">Problem 6.13: Strategic Buy</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-6-14-duplicate-elements">Problem 6.14: Duplicate Elements</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-6-15-water-height">Problem 6.15: Water Height</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 6: Lists" src="../_images/w06.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-6-in-class">
+<h1>Week 6: In-Class<a class="headerlink" href="#week-6-in-class" title="Link to this heading">#</a></h1>
+<section id="demo">
+<h2>Demo<a class="headerlink" href="#demo" title="Link to this heading">#</a></h2>
+<section id="demo-6-1-stable-measurements">
+<h3>Demo 6.1: Stable Measurements<a class="headerlink" href="#demo-6-1-stable-measurements" title="Link to this heading">#</a></h3>
+<p>An experiment is conducted to measure the growth of microorganisms. The measuring equipment produces unstable values at the beginning of the experiment, so the measurements must be split into two parts: an unstable interval and a stable interval. Your task is to identify which measurements are unstable so the resulting dataset contains only stable measurements.</p>
+<p>The stable interval begins with the first measurement that is strictly larger than all previous measurements, and strictly smaller than all later measurements. You can assume that at least three measurements are always taken. The first or the last measurement in the dataset cannot be the start of the stable interval, as they do not have either a previous or a later measurement.</p>
+<div class="task admonition">
+<p class="admonition-title">Pen &amp; Paper</p>
+<p>Consider the sequence <code class="docutils literal notranslate"><span class="pre">4.3,</span> <span class="pre">5.7,</span> <span class="pre">5.1,</span> <span class="pre">6.4,</span> <span class="pre">7.9,</span> <span class="pre">12.8</span></code> shown in the illustration.</p>
+<div class="center responsive-image transparent-background" style="display:block;margin-left:auto;margin-right:auto;width:60%;">
+<p><img alt="Stable measurements" src="../_images/w6_stable_measurements_themeaware.svg" /></p>
+</div>
+<p>Confirm that the stable measurements for this example are <code class="docutils literal notranslate"><span class="pre">6.4,</span> <span class="pre">7.9,</span> <span class="pre">12.8</span></code>.</p>
+<p>Based on this example, determine the stable measurements for the following sequences:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">1.8,</span> <span class="pre">1.9,</span> <span class="pre">1.2,</span> <span class="pre">0.3,</span> <span class="pre">0.2,</span> <span class="pre">1.1,</span> <span class="pre">2.8,</span> <span class="pre">5.0,</span> <span class="pre">9.5,</span> <span class="pre">22.5</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">1.9,</span> <span class="pre">0.3,</span> <span class="pre">0.7,</span> <span class="pre">2.0,</span> <span class="pre">0.6,</span> <span class="pre">0.9,</span> <span class="pre">3.1,</span> <span class="pre">3.7,</span> <span class="pre">8.4</span></code></p></li>
+</ul>
+</div>
+<div class="demo dropdown admonition">
+<p class="admonition-title">Demo</p>
+<p>Create a function <code class="docutils literal notranslate"><span class="pre">stable_measurements</span></code> which takes a list with all measurements as input, and returns a list with only stable measurements. If the stable interval is not found (for example, if all measurements are equal), an empty list is to be returned.</p>
+</div>
+</section>
+<section id="demo-6-2-state-durations">
+<h3>Demo 6.2: State Durations<a class="headerlink" href="#demo-6-2-state-durations" title="Link to this heading">#</a></h3>
+<p>An air conditioning system has three states: off (code 0), heating (code 1), and cooling (code 2). Every time the state changes, the system logs the code of the new state and a timestamp measuring the number of seconds since the beginning of the log.</p>
+<p>The states are logged in one sequence, and the timestamps in another sequence. We are interested in finding out how long the system has been in each state.</p>
+<div class="task admonition">
+<p class="admonition-title">Pen &amp; Paper</p>
+<p>For example, consider states <code class="docutils literal notranslate"><span class="pre">1,</span> <span class="pre">0,</span> <span class="pre">1,</span> <span class="pre">2,</span> <span class="pre">1,</span> <span class="pre">0</span></code> with timestamps <code class="docutils literal notranslate"><span class="pre">0,</span> <span class="pre">405,</span> <span class="pre">515,</span> <span class="pre">825,</span> <span class="pre">2430,</span> <span class="pre">3060</span></code>.</p>
+<p>The system started in heating mode (code 1) at time 0, switched to off (code 0) at time 405, switched back to heating (code 1) at time 515, switched to cooling (code 2) at time 825, switched back to heating (code 1) at time 2430, and finally switched to off (code 0) at time 3060.</p>
+<p>Determine how long the system has been in each state for this example.</p>
+<p>Then, work out the total duration of each state for the following sequences of states and timestamps:</p>
+<ul class="simple">
+<li><p>States <code class="docutils literal notranslate"><span class="pre">1,</span> <span class="pre">2,</span> <span class="pre">0</span></code>, timestamps: <code class="docutils literal notranslate"><span class="pre">0,</span> <span class="pre">243,</span> <span class="pre">565</span></code>.</p></li>
+<li><p>States <code class="docutils literal notranslate"><span class="pre">2,</span> <span class="pre">1,</span> <span class="pre">2,</span> <span class="pre">0</span></code>, timestamps: <code class="docutils literal notranslate"><span class="pre">0,</span> <span class="pre">300,</span> <span class="pre">900,</span> <span class="pre">1000</span></code>.</p></li>
+</ul>
+</div>
+<div class="demo dropdown admonition">
+<p class="admonition-title">Demo</p>
+<p>Write a function <code class="docutils literal notranslate"><span class="pre">state_durations</span></code> that takes as input a list of states and a list of timestamps. The function should return a list with three elements: the total duration of state 0, the total duration of state 1, and the total duration of state 2.</p>
+</div>
+</section>
+</section>
+<section id="coding-practice">
+<h2>Coding Practice<a class="headerlink" href="#coding-practice" title="Link to this heading">#</a></h2>
+<section id="code-6-3-your-name">
+<h3>Code 6.3: Your Name<a class="headerlink" href="#code-6-3-your-name" title="Link to this heading">#</a></h3>
+<p>Define a list containing your first, last, and any middle names. For example:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">my_name</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"Lars"</span><span class="p">,</span> <span class="s2">"Løkke"</span><span class="p">,</span> <span class="s2">"Rasmussen"</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>Now, print out a message like this, but for your name, using the list you defined:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>My first name is Lars and my last name is Rasmussen
+In total, I have 3 names.
+</pre></div>
+</div>
+</div>
+</div>
+<p>Ensure that your message works for other names, with a varying number of middle names. Test with the <code class="docutils literal notranslate"><span class="pre">my_name</span></code> defined above and with a person who has no middle name.</p>
+</section>
+<section id="code-6-4-powers-of-2">
+<span id="w6-powers-of-2"></span><h3>Code 6.4: Powers of 2<a class="headerlink" href="#code-6-4-powers-of-2" title="Link to this heading">#</a></h3>
+<p>Define an integer variable <code class="docutils literal notranslate"><span class="pre">n</span></code>. Now create a list containing the first <code class="docutils literal notranslate"><span class="pre">n</span></code> powers of <span class="math notranslate nohighlight">\(2\)</span> starting with <span class="math notranslate nohighlight">\(2^1\)</span>. For example, for <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">=</span> <span class="pre">4</span></code>, the list should contain the values <span class="math notranslate nohighlight">\(2^1, 2^2, 2^3, 2^4\)</span>, so that the list is <span class=highlight><span></span><code class="docutils literal notranslate"><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">16</span><span class="p">]</span></code></span>.</p>
+<p>Test your code with <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">=</span> <span class="pre">1</span></code>, <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">=</span> <span class="pre">4</span></code>, and <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">=</span> <span class="pre">10</span></code>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Start by making an empty list, then use a loop where iterator variable <span class="math notranslate nohighlight">\(i\)</span> takes values from <span class="math notranslate nohighlight">\(1\)</span> to <span class="math notranslate nohighlight">\(n\)</span>, and add <span class="math notranslate nohighlight">\(2^i\)</span> to the end of the list in each iteration.</p>
+</div>
+</section>
+<section id="code-6-5-average-of-a-list">
+<h3>Code 6.5: Average of a List<a class="headerlink" href="#code-6-5-average-of-a-list" title="Link to this heading">#</a></h3>
+<p>Write a function <code class="docutils literal notranslate"><span class="pre">average</span></code> that takes a list of numbers as input and returns the average of the numbers in the list. Test it with the list from the previous exercise for <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">=</span> <span class="pre">4</span></code>.</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> average([2, 4, 8, 16])
+7.5
+</span></pre></div></div></div>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Instead of traversing the list to add the numbers, you can use the built-in functions <code class="docutils literal notranslate"><span class="pre">sum</span></code> and <code class="docutils literal notranslate"><span class="pre">len</span></code> to compute the average.</p>
+</div>
+</section>
+<section id="code-6-6-slicing-the-months">
+<h3>Code 6.6: Slicing the Months<a class="headerlink" href="#code-6-6-slicing-the-months" title="Link to this heading">#</a></h3>
+<p>You are given the following list:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">months</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Jan'</span><span class="p">,</span> <span class="s1">'Feb'</span><span class="p">,</span> <span class="s1">'Mar'</span><span class="p">,</span> <span class="s1">'Apr'</span><span class="p">,</span> <span class="s1">'May'</span><span class="p">,</span> <span class="s1">'Jun'</span><span class="p">,</span> <span class="s1">'Jul'</span><span class="p">,</span> <span class="s1">'Aug'</span><span class="p">,</span> <span class="s1">'Sep'</span><span class="p">,</span> <span class="s1">'Oct'</span><span class="p">,</span> <span class="s1">'Nov'</span><span class="p">,</span> <span class="s1">'Dec'</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>Use list slicing to extract the following lists from <code class="docutils literal notranslate"><span class="pre">months</span></code>. Each can be extracted with a single slice:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">spring</span></code>: The list containing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Mar'</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Apr'</span></code></span>, and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'May'</span></code></span>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">summer</span></code>: The list containing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Jun'</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Jul'</span></code></span>, and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Aug'</span></code></span>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">quarter_starts</span></code>: The list containing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Jan'</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Apr'</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Jul'</span></code></span>, and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Oct'</span></code></span> (every third month starting from January).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">quarter_ends</span></code>: The list containing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Mar'</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Jun'</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Sep'</span></code></span>, and <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Dec'</span></code></span> (every third month starting from March).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">reversed_months</span></code>: The list containing the months in reverse order.</p></li>
+</ul>
+<p>Now assign the variable <code class="docutils literal notranslate"><span class="pre">winter</span></code> containing <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Dec'</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Jan'</span></code></span>, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'Feb'</span></code></span>. For this, you will need more than just slicing.</p>
+</section>
+<section id="code-6-7-long-months">
+<h3>Code 6.7: Long Months<a class="headerlink" href="#code-6-7-long-months" title="Link to this heading">#</a></h3>
+<p>Use the <code class="docutils literal notranslate"><span class="pre">months</span></code> list from the previous exercise along with the following list, which contains the number of days in each month:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">days</span> <span class="o">=</span> <span class="p">[</span><span class="mi">31</span><span class="p">,</span> <span class="mi">28</span><span class="p">,</span> <span class="mi">31</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">31</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">31</span><span class="p">,</span> <span class="mi">31</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">31</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">31</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>Define a variable <code class="docutils literal notranslate"><span class="pre">d</span></code> containing an integer number of days, and set it initially to <code class="docutils literal notranslate"><span class="pre">30</span></code>.</p>
+<p>Given <code class="docutils literal notranslate"><span class="pre">months</span></code>, <code class="docutils literal notranslate"><span class="pre">days</span></code>, and <code class="docutils literal notranslate"><span class="pre">d</span></code>, create a new list, <code class="docutils literal notranslate"><span class="pre">long_months</span></code>, containing the names of all months that have more than <code class="docutils literal notranslate"><span class="pre">d</span></code> days. For example, for <code class="docutils literal notranslate"><span class="pre">d</span> <span class="pre">=</span> <span class="pre">30</span></code>, the list should contain:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>['Jan', 'Mar', 'May', 'Jul', 'Aug', 'Oct', 'Dec']
+</pre></div>
+</div>
+</div>
+</div>
+<p>Try it also for <code class="docutils literal notranslate"><span class="pre">d</span> <span class="pre">=</span> <span class="pre">31</span></code> and confirm that the list is empty. Confirm that the result is correct for <code class="docutils literal notranslate"><span class="pre">d</span> <span class="pre">=</span> <span class="pre">28</span></code> and <code class="docutils literal notranslate"><span class="pre">d</span> <span class="pre">=</span> <span class="pre">29</span></code>.</p>
+</section>
+<section id="code-6-8-how-many-joshes">
+<h3>Code 6.8: How Many Joshes?<a class="headerlink" href="#code-6-8-how-many-joshes" title="Link to this heading">#</a></h3>
+<p>You are given the following list:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'James'</span><span class="p">,</span> <span class="s1">'Julie'</span><span class="p">,</span> <span class="s1">'Josh'</span><span class="p">,</span> <span class="s1">'John'</span><span class="p">,</span> <span class="s1">'Josh'</span><span class="p">,</span> <span class="s1">'Jill'</span><span class="p">,</span> <span class="s1">'Josh'</span><span class="p">,</span> <span class="s1">'Jenny'</span><span class="p">,</span> <span class="s1">'Josh'</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>Write a single line of code (using a list method) to find out how many times the string <code class="docutils literal notranslate"><span class="pre">'Josh'</span></code> appears in this list.</p>
+</section>
+<section id="code-6-9-top-k-elements">
+<h3>Code 6.9: Top <code class="docutils literal notranslate"><span class="pre">k</span></code> Elements<a class="headerlink" href="#code-6-9-top-k-elements" title="Link to this heading">#</a></h3>
+<p>Create a function <code class="docutils literal notranslate"><span class="pre">top_k</span></code> that takes a list and an integer <code class="docutils literal notranslate"><span class="pre">k</span></code> as input. It should return a list containing the <code class="docutils literal notranslate"><span class="pre">k</span></code> largest elements from the list, in ascending order. You can assume the list has <code class="docutils literal notranslate"><span class="pre">k</span></code> or more elements. Here are examples of using the function:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> top_k([0, -5, 2], 1)
+[2]
+>>> top_k([6, 6, 2, 25, 1, 999, -5], 3)
+[6, 25, 999]
+</span></pre></div></div></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>You need to sort the list and then return the last <code class="docutils literal notranslate"><span class="pre">k</span></code> elements.</p>
+</div>
+<p>After this, modify your function so that the returned list has the items in descending order.</p>
+</section>
+<section id="code-6-10-is-available">
+<h3>Code 6.10: Is Available?<a class="headerlink" href="#code-6-10-is-available" title="Link to this heading">#</a></h3>
+<p>You are given the following list with the food items available:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">menu</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"pasta"</span><span class="p">,</span> <span class="s2">"pizza"</span><span class="p">,</span> <span class="s2">"salad"</span><span class="p">,</span> <span class="s2">"soup"</span><span class="p">,</span> <span class="s2">"steak"</span><span class="p">,</span> <span class="s2">"chicken"</span><span class="p">,</span> <span class="s2">"sandwich"</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>Assume you have a variable <code class="docutils literal notranslate"><span class="pre">dish</span></code> containing the name of a dish you want to order.</p>
+<p>Write code that given <code class="docutils literal notranslate"><span class="pre">menu</span></code> and <code class="docutils literal notranslate"><span class="pre">dish</span></code>, sets the variable <code class="docutils literal notranslate"><span class="pre">is_available</span></code> to <code class="docutils literal notranslate"><span class="pre">True</span></code> if it’s possible to order the dish at this restaurant, or <code class="docutils literal notranslate"><span class="pre">False</span></code> if it’s not. For example, for <code class="docutils literal notranslate"><span class="pre">dish</span> <span class="pre">=</span> <span class="pre">&quot;pasta&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">is_available</span></code> should be <code class="docutils literal notranslate"><span class="pre">True</span></code>, and for <code class="docutils literal notranslate"><span class="pre">dish</span> <span class="pre">=</span> <span class="pre">&quot;burger&quot;</span></code>, it should be <code class="docutils literal notranslate"><span class="pre">False</span></code>.</p>
+<p>Now, write a function <code class="docutils literal notranslate"><span class="pre">which_available</span></code> that takes two lists, <code class="docutils literal notranslate"><span class="pre">menu</span></code> and <code class="docutils literal notranslate"><span class="pre">desired_dishes</span></code>, and returns a list of booleans indicating which of the desired dishes are available. For example:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> menu = ["pasta", "pizza", "salad", "soup", "steak", "chicken", "sandwich"]
+>>> dishes = ["salad", "beer", "pasta", "hotdog", "dog"]
+>>> which_available(menu, dishes)
+[True, False, True, False, False]
+>>> which_available([], ["salad"])
+[False]
+</span></pre></div></div></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Hint</p>
+<p>Use the <code class="docutils literal notranslate"><span class="pre">in</span></code> operator to check if a dish is in the menu. Use a loop to check each dish.</p>
+</div>
+</section>
+</section>
+<section id="problem-solving">
+<h2>Problem Solving<a class="headerlink" href="#problem-solving" title="Link to this heading">#</a></h2>
+<section id="problem-6-11-unique-values">
+<h3>Problem 6.11: Unique Values<a class="headerlink" href="#problem-6-11-unique-values" title="Link to this heading">#</a></h3>
+<p>Write a function that takes as input a list and returns a new list that only contains unique values. That is, each item only appears once in the returned list. The elements in the returned list should be in the order they first occur in the input list. You should <em>not</em> modify the input list.</p>
+<p>Here are a few examples of using the function:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> RNA = ['A', 'G', 'G', 'C', 'U', 'U', 'A', 'A', 'U', 'C', 'C', 'G']
+>>> unique_values(RNA)
+['A', 'G', 'C', 'U']
+>>> RNA # check that the original list is not changed
+['A', 'G', 'G', 'C', 'U', 'U', 'A', 'A', 'U', 'C', 'C', 'G']
+>>> unique_values(['Fr', 'Fr', 'Sa', 'Su', 'Sa', 'Sa', 'Su', 'Su', 'Mo', 'Fr', 'Sa', 'Fr'])
+['Fr', 'Sa', 'Su', 'Mo']
+>>> unique_values([1, 2, 20, 6, 210, 20, 2])
+[1, 2, 20, 6, 210]
+</span></pre></div></div></div>
+</div>
+<p>The function should have the following specification:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">unique_values.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">unique_values</span><span class="n">(input_list)</span></code></span></p>
+<p>Returns a list of unique values from the input list.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">input_list</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span></code></span></p>
+</td><td>
+<p>The list from which to extract unique values.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The unique values from the input list, in the order they first appear.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+<section id="problem-6-12-best-buy">
+<h3>Problem 6.12: Best Buy<a class="headerlink" href="#problem-6-12-best-buy" title="Link to this heading">#</a></h3>
+<p>A shopper is given a sum of money and a shopping list. They will start at the top of the list, and will be buying items one by one as long as they have enough money to buy the next item. When they do not have enough money to buy the next item, they will go home.</p>
+<p>Write a function which takes a list containing prices of the items on the shopping list and a number representing the sum of money the shopper is given as input. The function should return the total number of items bought by the shopper, before going home.</p>
+<p>Consider the following example:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> best_buy([5, 4, 6, 2, 9, 1, 1, 4], 16)
+3
+</span></pre></div></div></div>
+</div>
+<p>After three bought items the shopper has spent 5 + 4 + 6 = 15 money and has 16 − 15 = 1 money left, which is not enough to buy the next item on the list which costs 2 money. They return home with three items, and the function should therefore return 3.</p>
+<p>The function should have the following specification:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">best_buy.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">best_buy</span><span class="n">(prices, budget)</span></code></span></p>
+<p>Calculate the number of items that can be bought with the budget.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">prices</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span></code></span></p>
+</td><td>
+<p>Prices of items in the store.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">budget</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>The total budget available to spend.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The number of items bought.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+<section id="problem-6-13-strategic-buy">
+<h3>Problem 6.13: Strategic Buy<a class="headerlink" href="#problem-6-13-strategic-buy" title="Link to this heading">#</a></h3>
+<p>Given a list of prices, you have developed a strategy for shopping. You want to buy as many items as possible without exceeding your budget. The strategy is to buy the cheapest item first (if you can afford it), then the second cheapest item (if you can afford it), and keep selecting the next cheapest item until you run out of money.</p>
+<p>Write a function which implements this strategy. The function gets two inputs: a list of prices of items in the store, and your budget. The function should return the total number of items you bought.</p>
+<p>Here is an example of using the function:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> strategic_buy([1, 3, 2, 5, 4], 7)
+3
+</span></pre></div></div></div>
+</div>
+<p>Try to test the function with <a class="reference download internal" download="" href="../_downloads/497e7bbc8842ecedfb8ed76ab4a7f1ed/test_strategic_buy.py"><code class="xref download docutils literal notranslate"><span class="pre">test_strategic_buy.py</span></code></a>.</p>
+<p>The function should have the following specification:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">strategic_buy.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">strategic_buy</span><span class="n">(prices, budget)</span></code></span></p>
+<p>Determine the maximum number of items that can be bought with a given budget.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">prices</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span></code></span></p>
+</td><td>
+<p>Prices of items in the store.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">budget</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>The total budget available to spend.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The maximum number of items that can be bought without exceeding the budget.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+<section id="problem-6-14-duplicate-elements">
+<h3>Problem 6.14: Duplicate Elements<a class="headerlink" href="#problem-6-14-duplicate-elements" title="Link to this heading">#</a></h3>
+<p>Write a function that takes a list and an integer <code class="docutils literal notranslate"><span class="pre">dup</span></code>, and returns a new list with each element repeated <code class="docutils literal notranslate"><span class="pre">dup</span></code> times sequentially.</p>
+<p>Here is an example of using the function:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> duplicate_elements([4, "B", 3.9], 3)
+[4, 4, 4, 'B', 'B', 'B', 3.9, 3.9, 3.9]
+</span></pre></div></div></div>
+</div>
+<p>The function should have the following specification:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">duplicate_elements.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">duplicate_elements</span><span class="n">(elements, dup)</span></code></span></p>
+<p>Duplicate each element in the list <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">dup</span></code></span> times.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">elements</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span></code></span></p>
+</td><td>
+<p>The list of elements to duplicate.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">dup</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</td><td>
+<p>The number of times to duplicate each element.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span></code></span></p></li>
+</ul>
+</td><td>
+<p>The list with each element duplicated <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">dup</span></code></span> times.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+<section id="problem-6-15-water-height">
+<h3>Problem 6.15: Water Height<a class="headerlink" href="#problem-6-15-water-height" title="Link to this heading">#</a></h3>
+<p>The height of the water in a pond changes daily, governed by two factors: the constant decrease in height due to the water outflow and the variable increase in height due to the rain. Given the water height for one day and the rain value, the water height for the next day can be computed as:</p>
+<div class="math notranslate nohighlight">
+\[ h_{\text{today}} = h_{\text{yesterday}} + r - 2 \]</div>
+<p>where <span class="math notranslate nohighlight">\(h_{\text{today}}\)</span> is the water height today, <span class="math notranslate nohighlight">\(h_{\text{yesterday}}\)</span> is the water height yesterday, and <span class="math notranslate nohighlight">\(r\)</span> is the rainfall for that day. The water height cannot be negative, so if the computed value is negative, the water height is set to zero.</p>
+<p>Write a function that takes as input a number that describes the initial water height and a list of numbers representing the rainfall for each day, and returns the water height on the final day. Consider the following examples:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="output text_html"><div class="highlight-python notranslate highlight repl"><pre><span class="n">>>> water_height(0.0, [1.0])
+0.0
+>>> water_height(0.0, [4.0, 2.0, 3.0])
+3.0
+>>> water_height(5.0, [1.0, 0.0, 2.0, 1.0])
+1.0
+</span></pre></div></div></div>
+</div>
+<p>The function should have the following specification:</p>
+<div class="cell tag_remove-input docutils container">
+<div class="cell_output docutils container">
+<div class="sd-card sd-sphinx-override sd-mb-3 sd-shadow-sm docutils docstring-box"><div class="sd-card-body docutils"><code class="filename-label docutils literal notranslate"><span class="pre">water_height.py</span></code>
+<div class='docstring'>
+<p><span class="highlight"><code class="docutils literal notranslate"><span class="fm">water_height</span><span class="n">(h0, rain_per_day)</span></code></span></p>
+<p>Calculate the final water height after multiple days of rain.</p>
+<p><em>Parameters</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">h0</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p>
+</td><td>
+<p>Initial height of the water in the pond.</p>
+</td></tr>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">rain_per_day</span></code></span></p></li>
+</ul>
+</td><td>
+<p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span><span class="p">[</span><span class="nb">float</span><span class="p">]</span></code></span></p>
+</td><td>
+<p>List of daily rainfall amounts.</p>
+</td></tr>
+</table>
+<p><em>Returns</em>:</p>
+<table>
+<tr><td>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p></li>
+</ul>
+</td><td>
+<p>Final height of the water after accounting for daily rainfalls and outflow.</p>
+</td></tr>
+</table>
+</div>
+</div></div>
+</div>
+</div>
+<h2>Solutions to Demo Tasks</h2><div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 6.1: Stable Measurements</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">stable_measurements</span><span class="p">(</span><span class="n">values</span><span class="p">):</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">values</span><span class="p">)</span> <span class="o">-</span> <span class="mi">1</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">values</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">&gt;</span> <span class="nb">max</span><span class="p">(</span><span class="n">values</span><span class="p">[:</span><span class="n">i</span><span class="p">])</span> <span class="ow">and</span> <span class="n">values</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">&lt;</span> <span class="nb">min</span><span class="p">(</span><span class="n">values</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">:]):</span>
+            <span class="k">return</span> <span class="n">values</span><span class="p">[</span><span class="n">i</span><span class="p">:]</span>
+    <span class="k">return</span> <span class="p">[]</span>
+</pre></div>
+</div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Solution to Demo 6.2: State Durations</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">state_durations</span><span class="p">(</span><span class="n">states</span><span class="p">,</span> <span class="n">timestamps</span><span class="p">):</span>
+    <span class="n">durations</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">states</span><span class="p">)</span> <span class="o">-</span> <span class="mi">1</span><span class="p">):</span>
+        <span class="n">state</span> <span class="o">=</span> <span class="n">states</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
+        <span class="n">duration</span> <span class="o">=</span> <span class="n">timestamps</span><span class="p">[</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">timestamps</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
+        <span class="n">durations</span><span class="p">[</span><span class="n">state</span><span class="p">]</span> <span class="o">=</span> <span class="n">durations</span><span class="p">[</span><span class="n">state</span><span class="p">]</span> <span class="o">+</span> <span class="n">duration</span>
+    <span class="k">return</span> <span class="n">durations</span>
+</pre></div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="week06_prep.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 6: Preparation</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week06_closure.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 6: Closure</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#demo">Demo</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-6-1-stable-measurements">Demo 6.1: Stable Measurements</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#demo-6-2-state-durations">Demo 6.2: State Durations</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-practice">Coding Practice</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-3-your-name">Code 6.3: Your Name</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-4-powers-of-2">Code 6.4: Powers of 2</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-5-average-of-a-list">Code 6.5: Average of a List</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-6-slicing-the-months">Code 6.6: Slicing the Months</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-7-long-months">Code 6.7: Long Months</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-8-how-many-joshes">Code 6.8: How Many Joshes?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-9-top-k-elements">Code 6.9: Top <code class="docutils literal notranslate"><span class="pre">k</span></code> Elements</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#code-6-10-is-available">Code 6.10: Is Available?</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-solving">Problem Solving</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-6-11-unique-values">Problem 6.11: Unique Values</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-6-12-best-buy">Problem 6.12: Best Buy</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-6-13-strategic-buy">Problem 6.13: Strategic Buy</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-6-14-duplicate-elements">Problem 6.14: Duplicate Elements</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-6-15-water-height">Problem 6.15: Water Height</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

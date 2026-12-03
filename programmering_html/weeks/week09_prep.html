@@ -1,0 +1,1437 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Week 9: Preparation &#8212; Computer Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8cc544d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/run_python.css?v=e1ac67a2" />
+    <link rel="stylesheet" type="text/css" href="../_static/self-quiz.css?v=08d53936" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_bugs.css?v=1f1dfdf9" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=9b2bd7d6"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-M8LD2X4TXJ"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-M8LD2X4TXJ');
+            </script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'weeks/week09_prep';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://developers.panopto.com/scripts/embedapi.min.js"></script>
+    <script src="../_static/panopto.js?v=3ac5635f"></script>
+    <script src="../_static/self-quiz.js?v=9b0a38fc"></script>
+    <script src="../_static/theme_fixes.js?v=e6b4b487"></script>
+    <link rel="icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Week 9: In-Class" href="week09_inclass.html" />
+    <link rel="prev" title="Week 9: Files" href="../_scratch/w09.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this website..."
+         aria-label="Search this website..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Computer Programming</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Computer Programming
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Main Content</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w01.html">Week 1: Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week01_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week01_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w02.html">Week 2: Variables and Types</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week02_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week02_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w03.html">Week 3: Conditionals</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week03_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week03_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w04.html">Week 4: Loops</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week04_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week04_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w05.html">Week 5: Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week05_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week05_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w06.html">Week 6: Lists</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week06_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week06_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w07.html">Week 7: Strings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week07_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week07_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w08.html">Week 8: Dictionaries and Tuples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week08_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week08_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../_scratch/w09.html">Week 9: Files</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week09_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w10.html">Week 10: Classes I</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week10_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week10_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w11.html">Week 11: Classes II</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week11_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week11_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w12.html">Week 12: Numpy and Matplotlib</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week12_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week12_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../_scratch/w13.html">Week 13: Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="week13_prep.html">Preparation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_inclass.html">In-Class</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_closure.html">Closure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="week13_advanced.html">Advanced</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Content</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../additional/structure.html">How to Take This Course</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/FAQ.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/reading.html">Reading Material</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/syllabus.html">Course Syllabus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/executing.html">Executing Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/run_python.html">Run Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/policies.html">Course Policies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../additional/previous_exams.html">Previous Exams</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 9: Preparation</h1>
+    
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reading-material">Reading Material</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#copy-and-run">Copy-and-Run</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-1-current-working-directory-cwd">Prep 9.1: Current Working Directory (CWD)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-2-accessing-files">Prep 9.2: Accessing Files</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-3-reading-files">Prep 9.3: Reading Files</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-4-other-methods-for-reading-files">Prep 9.4: Other Methods for Reading Files</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-5-more-about-line-breaks">Prep 9.5: More About Line Breaks</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-6-writing-to-files">Prep 9.6: Writing to Files</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-7-other-methods-for-writing-to-files">Prep 9.7: Other Methods for Writing to Files</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-8-csv-files">Prep 9.8: CSV Files</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#self-quiz">Self Quiz</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-1">Question 9.1</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-2">Question 9.2</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-3">Question 9.3</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-4">Question 9.4</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-5">Question 9.5</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-6">Question 9.6</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-7">Question 9.7</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-8">Question 9.8</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-9">Question 9.9</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-10">Question 9.10</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-11">Question 9.11</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-12">Question 9.12</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-13">Question 9.13</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-14">Question 9.14</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-15">Question 9.15</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-16">Question 9.16</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-17">Question 9.17</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-18">Question 9.18</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-19">Question 9.19</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-20">Question 9.20</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="center">
+<p><img alt="Week 9: Files" src="../_images/w09.png" /></p>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="week-9-preparation">
+<h1>Week 9: Preparation<a class="headerlink" href="#week-9-preparation" title="Link to this heading">#</a></h1>
+
+<div class="panopto-wrapper">
+<div id="panopto-player-8d731a49-2787-40f8-a2a1-b4ec00c51d87" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; box-sizing: border-box;">
+<div class="panopto-duration", style="display: none;">0:52</div>
+</div>
+</div>
+
+<script>
+initPanoptoPlayer("panopto-player-8d731a49-2787-40f8-a2a1-b4ec00c51d87", "8d731a49-2787-40f8-a2a1-b4ec00c51d87");
+</script>
+<br>
+<p>Before you continue with this week’s preparation, please visit <a class="reference internal" href="week08_closure.html#w08-closure"><span class="std std-ref">Week 8: Closure</span></a> and make sure that you:</p>
+<ul class="simple">
+<li><p>know the concepts listed in the syllabus, and</p></li>
+<li><p>have completed the checkpoint exercises.</p></li>
+</ul>
+<section id="reading-material">
+<h2>Reading Material<a class="headerlink" href="#reading-material" title="Link to this heading">#</a></h2>
+<p>In the Think Python (TP) book, filenames and paths are covered in the first section of <a class="reference external" href="https://allendowney.github.io/ThinkPython/chap13.html#filenames-and-paths">Chapter 13 <em>Files and Databases</em>: Filenames and paths</a>. Reading files is already explained in <a class="reference external" href="https://allendowney.github.io/ThinkPython/chap07.html#reading-the-word-list">Section 7.2. <em>Reading the word list</em></a>. Writing to files is not covered in TP. For writing and reading files, look at the first three sections of the lecture notes for the CS50 course <a class="reference external" href="https://cs50.harvard.edu/python/2022/notes/6/#file-io">Lecture 6 <em>File I/O</em></a>.</p>
+</section>
+<section id="copy-and-run">
+<h2>Copy-and-Run<a class="headerlink" href="#copy-and-run" title="Link to this heading">#</a></h2>
+<section id="prep-9-1-current-working-directory-cwd">
+<span id="w9-cwd"></span><h3>Prep 9.1: Current Working Directory (CWD)<a class="headerlink" href="#prep-9-1-current-working-directory-cwd" title="Link to this heading">#</a></h3>
+<p>The code below uses the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">os</span></code></span> module to interact with the operating system. <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">os</span></code></span> is a built-in module in Python.</p>
+<p>Copy and run this code block.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="n">cwd</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">getcwd</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">cwd</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">cwd</span></code></span> is a string with the path of the <em>current working directory</em>, a directory (folder) on your computer from where your Python script is executed. The path returned by <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">os</span><span class="o">.</span><span class="n">getcwd</span><span class="p">()</span></code></span> is an absolute path, meaning it starts from the root of your file system. On Windows, this is usually <code class="docutils literal notranslate"><span class="pre">C:\</span></code>; on macOS, it is <code class="docutils literal notranslate"><span class="pre">/</span></code>.</p>
+<p>Your <em>current working directory</em> (CWD) depends on how you run your script:</p>
+<ul class="simple">
+<li><p>If you run your script in IDLE, your CWD is the folder where the script is saved.</p></li>
+<li><p>If you run your script in VS Code, your CWD depends on your VS Code settings.</p></li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>For this course, use Python scripts (.py files) in VS Code or IDLE—not Jupyter Notebooks (<code class="docutils literal notranslate"><span class="pre">.ipynb</span></code> files). If you will use Jupyter Notebooks for other courses, be aware that the CWD for Jupyter Notebooks behaves differently than for scripts in VS Code.</p>
+<p>For this week’s preparation, make sure to use a Python script (.py file) in VS Code or IDLE.</p>
+</div>
+<p>To change your CWD for scripts in VS Code, click <a class="reference external" href="https://pythonsupport.dtu.dk/learn-more/vscode/python-script.html#opening-a-folder"><code class="docutils literal notranslate"><span class="pre">File</span></code> and then <code class="docutils literal notranslate"><span class="pre">Open</span> <span class="pre">Folder...</span></code></a>. You can then select the folder you want as the CWD.</p>
+<p>Now, if you are in a script in VS Code, change your CWD to the folder where you store your files for this course. Run the code above again. Unless you already had that folder open, you should see that the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">cwd</span></code></span> has changed.</p>
+<p>If you later open another folder in VS Code, your CWD will change, even though the script has not moved. Keep this in mind if code that worked before suddenly doesn’t work!</p>
+<p>Now run the following code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="k">for</span> <span class="n">fi</span> <span class="ow">in</span> <span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">fi</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>What is the data type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">()</span></code></span>? Use the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">type</span><span class="p">()</span></code></span> function to check. What does <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">()</span></code></span> contain?</p>
+<p>You have probably recognized the elements of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">()</span></code></span> as the files and folders in your CWD. There might be some extra files that your operating system has created.</p>
+<p>The function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">()</span></code></span> also works with other directories, if you give it a path as an argument. Try to run it with a path to a folder you know, and see what it returns.</p>
+<p>Now run this slightly modified code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="k">for</span> <span class="n">fi</span> <span class="ow">in</span> <span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">():</span>
+    <span class="k">if</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">isdir</span><span class="p">(</span><span class="n">fi</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="n">fi</span><span class="p">,</span> <span class="s1">'is a directory'</span><span class="p">)</span>
+    <span class="k">elif</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">isfile</span><span class="p">(</span><span class="n">fi</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="n">fi</span><span class="p">,</span> <span class="s1">'is a file'</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="n">fi</span><span class="p">,</span> <span class="s1">'is not a directory or a file'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Now you also see whether the items listed are files or directories (folders).</p>
+<p>Download the zip file <a class="download reference external" href="../zips/week_09_files.zip">week_09_files.zip</a> and place it in your CWD.</p>
+<p>Run the code again. You should notice that it now also prints <code class="docutils literal notranslate"><span class="pre">week_09_files.zip</span> <span class="pre">is</span> <span class="pre">a</span> <span class="pre">file</span></code>. Unzip the zip file and run the code again. You should now see that it also prints <code class="docutils literal notranslate"><span class="pre">week_09_files</span> <span class="pre">is</span> <span class="pre">a</span> <span class="pre">directory</span></code>.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Note</p>
+<p>Downloading and unzipping may work differently on your computer. For example, when downloading, your computer might rename the file if it already exists. Your computer might automatically unzip the file. Moreover, when unzipping, it might place the files elsewhere. The important thing is that you know where the files are. If you want to, you can move and rename them.</p>
+</div>
+<p>Also try running the code with the path to the folder you just unzipped.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">files</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">(</span><span class="s1">'week_09_files'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">files</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Note</p>
+<p>If you encounter a <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">FileNotFoundError</span></code></span> when attempting to run the code above, it’s probably because the folder <code class="docutils literal notranslate"><span class="pre">week_09_files</span></code> is not in your CWD. Check what your CWD is and ensure that the name of the folder is correct.</p>
+</div>
+</section>
+<section id="prep-9-2-accessing-files">
+<h3>Prep 9.2: Accessing Files<a class="headerlink" href="#prep-9-2-accessing-files" title="Link to this heading">#</a></h3>
+<p>Run the following code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+
+<span class="n">file_path</span> <span class="o">=</span> <span class="s1">'week_09_files/mester_jakob.txt'</span>
+<span class="n">test</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">isfile</span><span class="p">(</span><span class="n">file_path</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">test</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>If you placed the folder <code class="docutils literal notranslate"><span class="pre">week_09_files</span></code> in your CWD, the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">test</span></code></span> should be <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">True</span></code></span>.</p>
+<p>If the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">test</span></code></span> is <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">False</span></code></span>, you need to make sure that the folder <code class="docutils literal notranslate"><span class="pre">week_09_files</span></code> containing the file <code class="docutils literal notranslate"><span class="pre">mester_jakob.txt</span></code> is in your CWD.</p>
+<p>Alternatively, you may want to have the file placed somewhere else. This is possible, but you should provide the path to this other location. Run the code below to see how.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+
+<span class="n">folder_path</span> <span class="o">=</span> <span class="s1">'week_09_files'</span> <span class="c1"># path to the folder containing the file</span>
+<span class="n">file_path</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">folder_path</span><span class="p">,</span> <span class="s1">'mester_jakob.txt'</span><span class="p">)</span>
+<span class="n">test</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">isfile</span><span class="p">(</span><span class="n">file_path</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">test</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>In the code above, you can change the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">folder_path</span></code></span>, such that it points to the directory containing the file <code class="docutils literal notranslate"><span class="pre">mester_jakob.txt</span></code>. We use <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">()</span></code></span> to make sure that <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">file_path</span></code></span> is correct.</p>
+<p>When working with files, you can use either absolute or relative paths. Absolute paths work only on your computer, so if you share your code, others will need to adjust the path. A relative path starts from your CWD. If others have the same file structure in their CWD, you can share the code without modification. For the exercises this week, you need to know your CWD, and the path to the files you are working with.</p>
+<div class="tip admonition">
+<p class="admonition-title">Examples</p>
+<p>To set the path, you can use relative paths:</p>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">folder_path</span> <span class="o">=</span> <span class="s1">''</span></code></span> or <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">folder_path</span> <span class="o">=</span> <span class="s1">'.'</span></code></span> if you placed the file <code class="docutils literal notranslate"><span class="pre">mester_jakob.txt</span></code> directly in the CWD.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">folder_path</span> <span class="o">=</span> <span class="s1">'week9/week_09_files'</span></code></span> if your CWD contains a subfolder <code class="docutils literal notranslate"><span class="pre">week9</span></code> and you placed <code class="docutils literal notranslate"><span class="pre">week_09_files</span></code> there.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">folder_path</span> <span class="o">=</span> <span class="s1">'..'</span></code></span> if you placed the file one level up from your CWD.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">folder_path</span> <span class="o">=</span> <span class="s1">'../week_09_files'</span></code></span> if you placed the file in a folder one level up from your CWD.</p></li>
+</ul>
+<p>Or absolute paths (that only work on your computer):</p>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">folder_path</span> <span class="o">=</span> <span class="s1">'C:/Users/username/Documents/week_09_files'</span></code></span> if you placed the folder in the Documents folder on Windows.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">folder_path</span> <span class="o">=</span> <span class="s1">'/Users/username/Documents/week_09_files'</span></code></span> if you are on macOS.</p></li>
+</ul>
+<p>If all this is confusing, consider visiting Python Support’s <a class="reference external" href="https://pythonsupport.dtu.dk/dropincafe/index.html">Drop-in Café</a>.</p>
+</div>
+<p>In the rest of the exercises, we assume that <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">file_path</span></code></span> correctly points from the CWD to the provided file. You cannot continue with the next exercise if <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">isfile</span><span class="p">(</span><span class="n">file_path</span><span class="p">)</span></code></span> is <span class=highlight><span></span><code class="docutils literal notranslate"><span class="kc">False</span></code></span>!</p>
+</section>
+<section id="prep-9-3-reading-files">
+<h3>Prep 9.3: Reading Files<a class="headerlink" href="#prep-9-3-reading-files" title="Link to this heading">#</a></h3>
+<p>From your file manager (File Explorer in Windows or Finder in macOS), locate the file <code class="docutils literal notranslate"><span class="pre">mester_jakob.txt</span></code> and read its content. Now run the following code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">file_path</span> <span class="o">=</span> <span class="s1">'week_09_files/mester_jakob.txt'</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">file_path</span><span class="p">)</span> <span class="k">as</span> <span class="n">file_object</span><span class="p">:</span>
+    <span class="n">content</span> <span class="o">=</span> <span class="n">file_object</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">content</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Look at the printed output. Does it contain the word <code class="docutils literal notranslate"><span class="pre">Hører</span></code>, or do you see some other characters instead of <code class="docutils literal notranslate"><span class="pre">ø</span></code>?</p>
+<p>Now run the code again, but with an additional argument <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">encoding</span><span class="o">=</span><span class="s1">'utf-8'</span></code></span> given to the function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">open</span><span class="p">()</span></code></span>.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">file_path</span> <span class="o">=</span> <span class="s1">'week_09_files/mester_jakob.txt'</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">file_path</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">'utf-8'</span><span class="p">)</span> <span class="k">as</span> <span class="n">file_object</span><span class="p">:</span>
+    <span class="n">content</span> <span class="o">=</span> <span class="n">file_object</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">content</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Does the printed output now contain the word <code class="docutils literal notranslate"><span class="pre">Hører</span></code>?</p>
+<p>Letters outside the English alphabet, such as <code class="docutils literal notranslate"><span class="pre">æøå</span></code>, can be stored in files in different ways, called encodings. The most common encoding, and the one we use, is <code class="docutils literal notranslate"><span class="pre">UTF-8</span></code>. Depending on your computer, Python might use another encoding by default. If the word <code class="docutils literal notranslate"><span class="pre">Hører</span></code> was printed incorrectly the first time, you should add the argument <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">encoding</span><span class="o">=</span><span class="s1">'utf-8'</span></code></span> whenever you read or write files with such letters.</p>
+<p>Now let us check what this code gives us. What is the data type of the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">content</span></code></span>? Use the function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">type</span><span class="p">()</span></code></span> to check. How many elements are there in the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">content</span></code></span>? Use the function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">len</span><span class="p">()</span></code></span> to check.</p>
+
+<p>Let us take a better look at the elements of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">content</span></code></span>. The code snippets below should be <em>added</em> to the code that you already have.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">content</span><span class="p">)):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">i</span><span class="p">,</span> <span class="n">content</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+</pre></div>
+</div>
+<p>Look at the printed output. What is the element of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">content</span></code></span> with index <span class=highlight><span></span><code class="docutils literal notranslate"><span class="mi">26</span></code></span>? Print it.</p>
+<p>In week 7, you used the function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">repr</span><span class="p">()</span></code></span> to see the escape characters in a string. Now run the code below.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="nb">repr</span><span class="p">(</span><span class="n">content</span><span class="p">[</span><span class="mi">26</span><span class="p">]))</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">repr</span><span class="p">(</span><span class="n">content</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>Can you see where each line of the file ends?</p>
+<p>Try to add the following line to your script.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">lines</span> <span class="o">=</span> <span class="n">content</span><span class="o">.</span><span class="n">splitlines</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">lines</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>What is the type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">lines</span></code></span>? Use the function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">type</span><span class="p">()</span></code></span> to check. How many elements does it have? Use the function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">len</span><span class="p">()</span></code></span> to check. What are the elements of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">lines</span></code></span>? Use <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">print</span><span class="p">(</span><span class="n">line</span><span class="p">)</span></code></span> to traverse and print the elements.</p>
+<p>Now look back at the code that reads the file, and identify the two code lines that open the file and read its content. Replace these two lines with the following three lines. Run the code, and check whether you see any difference in the output.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">file_object</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="n">file_path</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">'utf-8'</span><span class="p">)</span>
+<span class="n">content</span> <span class="o">=</span> <span class="n">file_object</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+<span class="n">file_object</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>You should not be able to see any difference, as the two versions of the code are equivalent.</p>
+<p>In the second version of the code, the function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">open</span><span class="p">()</span></code></span> returns a file object. The method <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">read</span><span class="p">()</span></code></span> operates on this file object, and returns the content of the file as a string. The method <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">close</span><span class="p">()</span></code></span> closes the file object.</p>
+<p>In the first version of the code, the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">with</span></code></span> statement makes sure that the file is closed after the indented block of code is executed. This is good practice, so it is the preferred way to work with files.</p>
+<p>We have included the second version to make it clear that <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">open</span><span class="p">()</span></code></span> returns <em>something</em>, which is a bit unclear in the first version of the code, where the keyword <span class=highlight><span></span><code class="docutils literal notranslate"><span class="k">as</span></code></span> is used instead of an assignment. This <em>something</em> returned by <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">open</span><span class="p">()</span></code></span> is a file object, which gives you access to the file content.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Note</p>
+<p>If you print the type of the file object <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">file_object</span></code></span>, it says <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">TextIOWrapper</span></code></span>, which is a common file object in Python. What this actually means is a bit technical, and you only need to know that it gives you access to the content of a text file.</p>
+</div>
+</section>
+<section id="prep-9-4-other-methods-for-reading-files">
+<h3>Prep 9.4: Other Methods for Reading Files<a class="headerlink" href="#prep-9-4-other-methods-for-reading-files" title="Link to this heading">#</a></h3>
+<p>Now run this code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">file_path</span> <span class="o">=</span> <span class="s1">'week_09_files/mester_jakob.txt'</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">file_path</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">'utf-8'</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">lines</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">readlines</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">lines</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>What is the type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">lines</span></code></span>? Use the function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">type</span><span class="p">()</span></code></span> to check. How many elements does it have? Use the function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">len</span><span class="p">()</span></code></span> to check. What are the elements of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">lines</span></code></span>?</p>
+
+<p>What is the difference between the variable <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">lines</span></code></span> you got by using <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">readlines</span><span class="p">()</span></code></span> and the one you got by using <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">splitlines</span><span class="p">()</span></code></span>? If you are not sure, try to print <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">repr</span><span class="p">()</span></code></span> of each line from both versions. Also look at the last line.</p>
+<p>As you can see, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">readlines</span><span class="p">()</span></code></span> returns a list of lines from the file, where each line ends with a newline character. Now traverse and print the elements of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">lines</span></code></span> by adding this snippet to your code. What gets printed now?</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">lines</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">line</span><span class="o">.</span><span class="n">strip</span><span class="p">())</span>
+</pre></div>
+</div>
+<p>You might see many different ways of reading files, and we show some other alternatives in the advanced section. We suggest that you familiarize yourself with the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">read</span><span class="p">()</span></code></span> method. You can always manipulate the string returned by <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">read</span><span class="p">()</span></code></span> as it suits you.</p>
+</section>
+<section id="prep-9-5-more-about-line-breaks">
+<h3>Prep 9.5: More About Line Breaks<a class="headerlink" href="#prep-9-5-more-about-line-breaks" title="Link to this heading">#</a></h3>
+<p>Run this code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">file_path</span> <span class="o">=</span> <span class="s1">'week_09_files/hamlet.txt'</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">file_path</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">content</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>How many characters are in <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">content</span></code></span>? If you split <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">content</span></code></span> into lines, how many lines do you get? Try to print <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">content</span></code></span>.</p>
+<p>From your file manager (File Explorer in Windows or Finder in macOS), locate the file <code class="docutils literal notranslate"><span class="pre">hamlet.txt</span></code> and look at its content. Does the printed output of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">print</span><span class="p">(</span><span class="n">content</span><span class="p">)</span></code></span> match the contents of the file?</p>
+<p>This text contains around ten paragraphs, separated by empty lines. Each paragraph is a single line. When viewing a file with such content, most editors will wrap the text to fit the window. If you resize the window, the text will be wrapped differently. You will also see this when you print the content of the file.</p>
+</section>
+<section id="prep-9-6-writing-to-files">
+<h3>Prep 9.6: Writing to Files<a class="headerlink" href="#prep-9-6-writing-to-files" title="Link to this heading">#</a></h3>
+<p>Now run the following code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'my_testing_place.txt'</span><span class="p">,</span> <span class="s1">'w'</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">'Just testing!'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>From your file manager (File Explorer in Windows or Finder in macOS), locate your CWD. Can you see the file you just created? Open it and check its content. Change the text that is written from <code class="docutils literal notranslate"><span class="pre">Just</span> <span class="pre">testing!</span></code> to something else, and run the code again. Can you see the changes in the file?</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Note</p>
+<p>If you are using VS Code, you can find the file in the Explorer window, and open it by double-clicking on it.</p>
+</div>
+<p>As you can see, it is very easy to overwrite the content of a file. You should be careful not to overwrite files that you want to keep.</p>
+<p>Here, we have given an additional argument <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'w'</span></code></span> to the function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">open</span><span class="p">()</span></code></span>, telling Python that we want to write to the file. Try removing it, and see what happens. Earlier, when we opened the file for reading, we gave no additional argument, as <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'r'</span></code></span> is the default. Go back to the code that reads the file, and confirm that you can add the <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'r'</span></code></span> argument and that the code still works correctly.</p>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Note</p>
+<p>If you want the file to be saved elsewhere, you can specify the path as we did when reading the file.</p>
+</div>
+<p>Now run this code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'my_testing_place.txt'</span><span class="p">,</span> <span class="s1">'w'</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">'Just testing!'</span><span class="p">)</span>
+    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">'Another test!'</span><span class="p">)</span>
+    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">'Yet another test!'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Open the file and check its content. Does it look good? Modify the code as follows.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'my_testing_place.txt'</span><span class="p">,</span> <span class="s1">'w'</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">'Just testing!</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">'Another test! '</span><span class="p">)</span>
+    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">'Yet another test!'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Is this better?</p>
+<p>Now look at the code below, and try to predict what it will do. Run it and open <code class="docutils literal notranslate"><span class="pre">my_testing_place.txt</span></code> to see if you were right.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'my_testing_place.txt'</span><span class="p">,</span> <span class="s1">'w'</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">):</span>
+        <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="mi">12</span> <span class="o">*</span> <span class="s1">'-~'</span> <span class="o">+</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+        <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="mi">5</span> <span class="o">*</span> <span class="s1">' '</span> <span class="o">+</span> <span class="s1">'Just testing!</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+        <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="mi">12</span> <span class="o">*</span> <span class="s1">'-~'</span> <span class="o">+</span> <span class="mi">4</span> <span class="o">*</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Now try to run this piece of code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'my_testing_place.txt'</span><span class="p">,</span> <span class="s1">'w'</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">content</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">content</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The reason for receiving <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">UnsupportedOperation</span></code></span> is that the file is opened for writing, and you are trying to read from it.</p>
+<p>Open the file <code class="docutils literal notranslate"><span class="pre">my_testing_place.txt</span></code> and look at its contents. Does it surprise you what you see? The file is empty because its previous content was removed when you opened it for writing. This is another warning that you should be careful when opening files for writing.</p>
+<p>You have seen that <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">open</span><span class="p">()</span></code></span> with the argument <span class=highlight><span></span><code class="docutils literal notranslate"><span class="s1">'w'</span></code></span> creates the file if it does not exist. What if we specify a path in a folder that does not exist? Will both the folder and the file be created?</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'my_test_folder/my_testing_place.txt'</span><span class="p">,</span> <span class="s1">'w'</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">'Just testing!'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>It is possible to create a folder from Python, as we show in the advanced material.</p>
+</section>
+<section id="prep-9-7-other-methods-for-writing-to-files">
+<h3>Prep 9.7: Other Methods for Writing to Files<a class="headerlink" href="#prep-9-7-other-methods-for-writing-to-files" title="Link to this heading">#</a></h3>
+<p>Now run this code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">file_path_in</span> <span class="o">=</span> <span class="s1">'week_09_files/mester_jakob.txt'</span>
+<span class="n">file_path_out</span> <span class="o">=</span> <span class="s1">'mester_jakob_out.txt'</span>
+
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">file_path_in</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">'utf-8'</span><span class="p">)</span> <span class="k">as</span> <span class="n">file_in</span><span class="p">:</span>
+    <span class="n">lines</span> <span class="o">=</span> <span class="n">file_in</span><span class="o">.</span><span class="n">readlines</span><span class="p">()</span>
+
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">lines</span><span class="p">)):</span>
+    <span class="n">lines</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">'Line </span><span class="si">{</span><span class="n">i</span><span class="si">:</span><span class="s1">02</span><span class="si">}</span><span class="s1">: '</span> <span class="o">+</span> <span class="n">lines</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
+
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">file_path_out</span><span class="p">,</span> <span class="s1">'w'</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">'utf-8'</span><span class="p">)</span> <span class="k">as</span> <span class="n">file_out</span><span class="p">:</span>
+    <span class="n">file_out</span><span class="o">.</span><span class="n">writelines</span><span class="p">(</span><span class="n">lines</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>What is the type of the input to the method <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">writelines</span><span class="p">()</span></code></span>? Use the function <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">type</span><span class="p">()</span></code></span> to check. Use <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">print</span><span class="p">(</span><span class="n">lines</span><span class="p">)</span></code></span> to check what the input to the method <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">writelines</span><span class="p">()</span></code></span> looks like.</p>
+<p>As you can see, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">writelines</span><span class="p">()</span></code></span> takes a list of strings as input, and writes each string to the file. You could easily achieve the same behavior by using a loop and calling <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">write</span><span class="p">()</span></code></span> for each string.</p>
+<p>What if you tried to use <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">writelines</span><span class="p">()</span></code></span> with this list of strings: <span class=highlight><span></span><code class="docutils literal notranslate"><span class="p">[</span><span class="s1">'Just testing!'</span><span class="p">,</span> <span class="s1">'Another test!'</span><span class="p">,</span> <span class="s1">'Yet another test!'</span><span class="p">]</span></code></span>? Would it work? Try it out.</p>
+</section>
+<section id="prep-9-8-csv-files">
+<span id="prep-csv-files"></span><h3>Prep 9.8: CSV Files<a class="headerlink" href="#prep-9-8-csv-files" title="Link to this heading">#</a></h3>
+<p>Run the following code.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">file_path</span> <span class="o">=</span> <span class="s1">'week_09_files/weather_uk_100years.csv'</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">file_path</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">content</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">content</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>What you see is the content of a comma-separated values (CSV) file. A CSV file is a text file where each line is a row of data, and the values in the row are separated by commas. The file <code class="docutils literal notranslate"><span class="pre">weather_uk_100years.csv</span></code> contains UK weather data measured every 10 years from 1912 to 2012. Each row contains the year and the temperatures for the 12 months of the year.</p>
+<p>There are dedicated readers and writers for CSV files in Python, but you can read and write them as text files, using only the functions you have already learned.</p>
+<p>Look at the code below, and try to figure out what it does before running it. Then run the code to see if you were right.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">file_path</span> <span class="o">=</span> <span class="s1">'week_09_files/weather_uk_100years.csv'</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">file_path</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">content</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+<span class="n">lines</span> <span class="o">=</span> <span class="n">content</span><span class="o">.</span><span class="n">splitlines</span><span class="p">()</span>
+<span class="n">averages</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">lines</span><span class="p">:</span>
+    <span class="n">average</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">values</span> <span class="o">=</span> <span class="n">line</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">','</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">values</span><span class="p">[</span><span class="mi">1</span><span class="p">:]:</span>
+        <span class="n">average</span> <span class="o">=</span> <span class="n">average</span> <span class="o">+</span> <span class="nb">float</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+    <span class="n">averages</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="nb">int</span><span class="p">(</span><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span> <span class="nb">round</span><span class="p">(</span><span class="n">average</span> <span class="o">/</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">2</span><span class="p">)))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">averages</span><span class="p">)</span>
+
+</pre></div>
+</div>
+<p>Answer the following questions. If needed, add print statements to the code to check your answers.</p>
+<ul class="simple">
+<li><p>What is the data type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">lines</span></code></span>?</p></li>
+<li><p>What is the data type of the elements of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">lines</span></code></span>?</p></li>
+<li><p>What is the data type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span>?</p></li>
+<li><p>What is the data type of the elements of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span>?</p></li>
+<li><p>What is the data type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">averages</span></code></span>?</p></li>
+<li><p>What is the data type of the elements of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">averages</span></code></span> when the code is finished?</p></li>
+<li><p>How many times is the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">line</span></code></span> assigned or reassigned?</p></li>
+<li><p>How many times is the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span> assigned or reassigned?</p></li>
+<li><p>How many times is the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">value</span></code></span> assigned or reassigned?</p></li>
+<li><p>How many times is the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">average</span></code></span> assigned or reassigned?</p></li>
+<li><p>How many times is the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">averages</span></code></span> modified?</p></li>
+<li><p>Would the code work without the conversion of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">value</span></code></span> to <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span><span class="p">(</span><span class="n">value</span><span class="p">)</span></code></span>?</p></li>
+<li><p>Would the code work without the conversion of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span></code></span> to <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span><span class="p">(</span><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span></code></span>?</p></li>
+<li><p>Would the code work if the inner for loop went through all <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span> instead of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span></code></span>?</p></li>
+</ul>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Answers</p>
+<ul class="simple">
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">lines</span></code></span> is a list.</p></li>
+<li><p>Elements of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">lines</span></code></span> are strings.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span> is a list.</p></li>
+<li><p>Elements of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span> are strings.</p></li>
+<li><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">averages</span></code></span> is a list.</p></li>
+<li><p>Elements of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">averages</span></code></span> are tuples, when the code is finished. When initialized, <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">averages</span></code></span> is an empty list.</p></li>
+<li><p>The value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">line</span></code></span> is assigned 11 times, once for each line of the file.</p></li>
+<li><p>The value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span> is assigned 11 times.</p></li>
+<li><p>The value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">value</span></code></span> is assigned 12 times per line, so <span class="math notranslate nohighlight">\(11 \cdot 12 = 132\)</span> times in total.</p></li>
+<li><p>The value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">average</span></code></span> is assigned 13 times per line (first initialized to 0, and then incremented 12 times), so <span class="math notranslate nohighlight">\(11 \cdot 13 = 143\)</span> times in total.</p></li>
+<li><p>The value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">averages</span></code></span> is modified 11 times, once for each line of the file.</p></li>
+<li><p>The code would not work without the conversion of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">value</span></code></span> to <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span><span class="p">(</span><span class="n">value</span><span class="p">)</span></code></span>, since <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">average</span></code></span> is initialized as the number 0, and we cannot add a string to a number.</p></li>
+<li><p>The code would work without the conversion of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span></code></span> to <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span><span class="p">(</span><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span></code></span>, but the first element of the tuple would be a string, not an integer.</p></li>
+<li><p>The code would work if the inner for loop went through all <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span></code></span> instead of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">values</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span></code></span>, but the computed average would be incorrect, as the year number would be included in the average.</p></li>
+</ul>
+</div>
+<p>Run the following code to read another CSV file.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">file_path</span> <span class="o">=</span> <span class="s1">'week_09_files/efternavne.csv'</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">file_path</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">content</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+<span class="n">lines</span> <span class="o">=</span> <span class="n">content</span><span class="o">.</span><span class="n">splitlines</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'There are </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">lines</span><span class="p">)</span><span class="si">}</span><span class="s1"> lines in the file.'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The first 10 lines are:'</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">lines</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+</pre></div>
+</div>
+<p>What is the content of <code class="docutils literal notranslate"><span class="pre">efternavne.csv</span></code>? What do you think it represents?</p>
+</section>
+</section>
+<section id="self-quiz">
+<h2>Self Quiz<a class="headerlink" href="#self-quiz" title="Link to this heading">#</a></h2>
+<div class="quiz"><section class="question" id="Question-9-1">
+<h3>Question 9.1<a class="headerlink" href="#Question-9-1" title="Link to this heading">#</a></h3>
+<p>What is the current working directory?</p>
+<label><input type="radio" name="q0" value="0">
+<b class='option'>a)</b><p>The root directory of the file system on your computer.</p>
+</label><label><input type="radio" name="q0" value="1">
+<b class='option'>b)</b><p>The directory where the Python interpreter is installed.</p>
+</label><label><input type="radio" name="q0" value="2">
+<b class='option'>c)</b><p>The directory where documents downloaded from the internet are saved by default.</p>
+</label><label><input type="radio" name="q0" value="3">
+<b class='option'>d)</b><p>The directory from where the Python script is running.</p>
+</label><label><input type="radio" name="q0" value="4">
+<b class='option'>e)</b><p>The directory given by the user as an argument to the Python script.</p>
+</label><div class="feedback" id="feedback-q0"></div></section>
+<section class="question" id="Question-9-2">
+<h3>Question 9.2<a class="headerlink" href="#Question-9-2" title="Link to this heading">#</a></h3>
+<p>What is the data type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">os</span><span class="o">.</span><span class="n">getcwd</span><span class="p">()</span></code></span>?</p>
+<label><input type="radio" name="q1" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</label><label><input type="radio" name="q1" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</label><label><input type="radio" name="q1" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span></code></span></p>
+</label><label><input type="radio" name="q1" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">file</span></code></span></p>
+</label><label><input type="radio" name="q1" value="4">
+<b class='option'>e)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">directory</span></code></span></p>
+</label><div class="feedback" id="feedback-q1"></div></section>
+<section class="question" id="Question-9-3">
+<h3>Question 9.3<a class="headerlink" href="#Question-9-3" title="Link to this heading">#</a></h3>
+<p>What gets printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="n">cwd</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">getcwd</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">isdir</span><span class="p">(</span><span class="n">cwd</span><span class="p">))</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q2" value="0">
+<b class='option'>a)</b><p>Path to the folder where the Python script is saved.</p>
+</label><label><input type="radio" name="q2" value="1">
+<b class='option'>b)</b><p>Path to the current working directory.</p>
+</label><label><input type="radio" name="q2" value="2">
+<b class='option'>c)</b><p><code class="docutils literal notranslate"><span class="pre">True</span></code></p>
+</label><label><input type="radio" name="q2" value="3">
+<b class='option'>d)</b><p><code class="docutils literal notranslate"><span class="pre">False</span></code></p>
+</label><div class="feedback" id="feedback-q2"></div></section>
+<section class="question" id="Question-9-4">
+<h3>Question 9.4<a class="headerlink" href="#Question-9-4" title="Link to this heading">#</a></h3>
+<p>You want to access the file <code class="docutils literal notranslate"><span class="pre">october.txt</span></code> in the directory <code class="docutils literal notranslate"><span class="pre">data</span></code>. How could you define <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span></code></span>?</p>
+<label><input type="radio" name="q3" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span> <span class="o">=</span> <span class="s1">''</span><span class="o">.</span><span class="n">join</span><span class="p">([</span><span class="s2">"data"</span><span class="p">,</span> <span class="s2">"october.txt"</span><span class="p">])</span></code></span></p>
+</label><label><input type="radio" name="q3" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"data"</span><span class="p">,</span> <span class="s2">"october.txt"</span><span class="p">]</span></code></span></p>
+</label><label><input type="radio" name="q3" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="s2">"data"</span><span class="p">,</span> <span class="s2">"october.txt"</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q3" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span> <span class="o">=</span> <span class="s2">"data"</span> <span class="o">+</span> <span class="s2">"october.txt"</span></code></span></p>
+</label><div class="feedback" id="feedback-q3"></div></section>
+<section class="question" id="Question-9-5">
+<h3>Question 9.5<a class="headerlink" href="#Question-9-5" title="Link to this heading">#</a></h3>
+<p>You want to open a file using <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">open</span><span class="p">(</span><span class="n">filename</span><span class="p">)</span></code></span>. What could you use to check whether the file with this name exists?</p>
+<label><input type="radio" name="q4" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span> <span class="ow">in</span> <span class="n">os</span><span class="o">.</span><span class="n">getcwd</span><span class="p">()</span></code></span></p>
+</label><label><input type="radio" name="q4" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span><span class="o">.</span><span class="n">exists</span><span class="p">()</span></code></span></p>
+</label><label><input type="radio" name="q4" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span> <span class="o">==</span> <span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">()</span></code></span></p>
+</label><label><input type="radio" name="q4" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">isfile</span><span class="p">(</span><span class="n">filename</span><span class="p">)</span></code></span></p>
+</label><label><input type="radio" name="q4" value="4">
+<b class='option'>e)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">filename</span><span class="o">.</span><span class="n">isfile</span><span class="p">()</span></code></span></p>
+</label><div class="feedback" id="feedback-q4"></div></section>
+<section class="question" id="Question-9-6">
+<h3>Question 9.6<a class="headerlink" href="#Question-9-6" title="Link to this heading">#</a></h3>
+<p>What is the data type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span></code></span> if <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">f</span></code></span> is a valid file object open for reading?</p>
+<label><input type="radio" name="q5" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</label><label><input type="radio" name="q5" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</label><label><input type="radio" name="q5" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span></code></span></p>
+</label><label><input type="radio" name="q5" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">file</span></code></span></p>
+</label><div class="feedback" id="feedback-q5"></div></section>
+<section class="question" id="Question-9-7">
+<h3>Question 9.7<a class="headerlink" href="#Question-9-7" title="Link to this heading">#</a></h3>
+<p>What is the data type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">f</span><span class="o">.</span><span class="n">readlines</span><span class="p">()</span></code></span> if <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">f</span></code></span> is a valid file object open for reading?</p>
+<label><input type="radio" name="q6" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</label><label><input type="radio" name="q6" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</label><label><input type="radio" name="q6" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span></code></span></p>
+</label><label><input type="radio" name="q6" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">file</span></code></span></p>
+</label><div class="feedback" id="feedback-q6"></div></section>
+<section class="question" id="Question-9-8">
+<h3>Question 9.8<a class="headerlink" href="#Question-9-8" title="Link to this heading">#</a></h3>
+<p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">name</span> <span class="o">=</span> <span class="s2">"Anna</span><span class="se">\n</span><span class="s2">Simonsen"</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q7" value="0">
+<b class='option'>a)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Anna\nSimonsen
+</pre></div>
+</div>
+</label><label><input type="radio" name="q7" value="1">
+<b class='option'>b)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Anna
+Simonsen
+</pre></div>
+</div>
+</label><label><input type="radio" name="q7" value="2">
+<b class='option'>c)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Anna\n
+Simonsen
+</pre></div>
+</div>
+</label><label><input type="radio" name="q7" value="3">
+<b class='option'>d)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>AnnaSimonsen
+</pre></div>
+</div>
+</label><label><input type="radio" name="q7" value="4">
+<b class='option'>e)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Anna Simonsen
+</pre></div>
+</div>
+</label><div class="feedback" id="feedback-q7"></div></section>
+<section class="question" id="Question-9-9">
+<h3>Question 9.9<a class="headerlink" href="#Question-9-9" title="Link to this heading">#</a></h3>
+<p>Say you have a file <code class="docutils literal notranslate"><span class="pre">fruits.txt</span></code>. Where should you place this file to be able to open it using <span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">open</span><span class="p">(</span><span class="s2">"fruits.txt"</span><span class="p">)</span></code></span>?</p>
+<label><input type="radio" name="q8" value="0">
+<b class='option'>a)</b><p>In the root directory of the file system on your computer.</p>
+</label><label><input type="radio" name="q8" value="1">
+<b class='option'>b)</b><p>In the directory where the Python interpreter is installed.</p>
+</label><label><input type="radio" name="q8" value="2">
+<b class='option'>c)</b><p>In the <code class="docutils literal notranslate"><span class="pre">My</span> <span class="pre">Documents</span></code> or <code class="docutils literal notranslate"><span class="pre">Documents</span></code> directory.</p>
+</label><label><input type="radio" name="q8" value="3">
+<b class='option'>d)</b><p>In the current working directory.</p>
+</label><label><input type="radio" name="q8" value="4">
+<b class='option'>e)</b><p>In the folder called <code class="docutils literal notranslate"><span class="pre">data</span></code> in the current working directory.</p>
+</label><div class="feedback" id="feedback-q8"></div></section>
+<section class="question" id="Question-9-10">
+<h3>Question 9.10<a class="headerlink" href="#Question-9-10" title="Link to this heading">#</a></h3>
+<p>Say you have the following file.</p>
+<div class="highlight-default notranslate"><div class="sd-card file-content highlight"><code class="filename-label docutils literal notranslate"><span class="pre">fruits.txt</span></code><pre id="codecell1" tabindex="-1">apple
+banana
+cherry</pre></div></div><p>What may be printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"fruits.txt"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">())</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q9" value="0">
+<b class='option'>a)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>apple, banana, cherry
+</pre></div>
+</div>
+</label><label><input type="radio" name="q9" value="1">
+<b class='option'>b)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>apple/nbanana/ncherry/n
+</pre></div>
+</div>
+</label><label><input type="radio" name="q9" value="2">
+<b class='option'>c)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>apple\nbanana\ncherry\n
+</pre></div>
+</div>
+</label><label><input type="radio" name="q9" value="3">
+<b class='option'>d)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>apple
+banana
+cherry
+</pre></div>
+</div>
+</label><label><input type="radio" name="q9" value="4">
+<b class='option'>e)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>apple
+
+banana
+
+cherry
+</pre></div>
+</div>
+</label><div class="feedback" id="feedback-q9"></div></section>
+<section class="question" id="Question-9-11">
+<h3>Question 9.11<a class="headerlink" href="#Question-9-11" title="Link to this heading">#</a></h3>
+<p>Say you have the following file.</p>
+<div class="highlight-default notranslate"><div class="sd-card file-content highlight"><code class="filename-label docutils literal notranslate"><span class="pre">fruits.txt</span></code><pre id="codecell1" tabindex="-1">apple
+banana
+cherry
+
+</pre></div></div><p>What could be the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">content</span></code></span> after running the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"fruits.txt"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">content</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q10" value="0">
+<b class='option'>a)</b><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="s2">"apple, banana, cherry"</span>
+</pre></div>
+</div>
+</label><label><input type="radio" name="q10" value="1">
+<b class='option'>b)</b><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="s2">"apple/nbanana/ncherry/n"</span>
+</pre></div>
+</div>
+</label><label><input type="radio" name="q10" value="2">
+<b class='option'>c)</b><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="s2">"apple</span><span class="se">\n</span><span class="s2">banana</span><span class="se">\n</span><span class="s2">cherry</span><span class="se">\n</span><span class="s2">"</span>
+</pre></div>
+</div>
+</label><label><input type="radio" name="q10" value="3">
+<b class='option'>d)</b><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="s2">"apple"</span><span class="p">,</span> <span class="s2">"banana"</span><span class="p">,</span> <span class="s2">"cherry"</span><span class="p">]</span>
+</pre></div>
+</div>
+</label><label><input type="radio" name="q10" value="4">
+<b class='option'>e)</b><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="s2">"apple</span><span class="se">\n</span><span class="s2">"</span><span class="p">,</span> <span class="s2">"banana</span><span class="se">\n</span><span class="s2">"</span><span class="p">,</span> <span class="s2">"cherry</span><span class="se">\n</span><span class="s2">"</span><span class="p">]</span>
+</pre></div>
+</div>
+</label><div class="feedback" id="feedback-q10"></div></section>
+<section class="question" id="Question-9-12">
+<h3>Question 9.12<a class="headerlink" href="#Question-9-12" title="Link to this heading">#</a></h3>
+<p>Say you have the following file.</p>
+<div class="highlight-default notranslate"><div class="sd-card file-content highlight"><code class="filename-label docutils literal notranslate"><span class="pre">fruits.txt</span></code><pre id="codecell1" tabindex="-1">apple
+banana
+cherry
+
+</pre></div></div><p>What could be the value of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">lines</span></code></span> after running the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"fruits.txt"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">lines</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">readlines</span><span class="p">()</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q11" value="0">
+<b class='option'>a)</b><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="s2">"apple, banana, cherry"</span>
+</pre></div>
+</div>
+</label><label><input type="radio" name="q11" value="1">
+<b class='option'>b)</b><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="s2">"apple/nbanana/ncherry/n"</span>
+</pre></div>
+</div>
+</label><label><input type="radio" name="q11" value="2">
+<b class='option'>c)</b><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="s2">"apple</span><span class="se">\n</span><span class="s2">banana</span><span class="se">\n</span><span class="s2">cherry</span><span class="se">\n</span><span class="s2">"</span>
+</pre></div>
+</div>
+</label><label><input type="radio" name="q11" value="3">
+<b class='option'>d)</b><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="s2">"apple"</span><span class="p">,</span> <span class="s2">"banana"</span><span class="p">,</span> <span class="s2">"cherry"</span><span class="p">]</span>
+</pre></div>
+</div>
+</label><label><input type="radio" name="q11" value="4">
+<b class='option'>e)</b><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="s2">"apple</span><span class="se">\n</span><span class="s2">"</span><span class="p">,</span> <span class="s2">"banana</span><span class="se">\n</span><span class="s2">"</span><span class="p">,</span> <span class="s2">"cherry</span><span class="se">\n</span><span class="s2">"</span><span class="p">]</span>
+</pre></div>
+</div>
+</label><div class="feedback" id="feedback-q11"></div></section>
+<section class="question" id="Question-9-13">
+<h3>Question 9.13<a class="headerlink" href="#Question-9-13" title="Link to this heading">#</a></h3>
+<p>What will happen when the following code is run, assuming the file <code class="docutils literal notranslate"><span class="pre">test.txt</span></code> does not exist?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"test.txt"</span><span class="p">,</span> <span class="s2">"w"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s2">"Hello, World!"</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q12" value="0">
+<b class='option'>a)</b><p>A <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">FileNotFoundError</span></code></span> will occur because the file does not exist.</p>
+</label><label><input type="radio" name="q12" value="1">
+<b class='option'>b)</b><p>The file will be created and written to.</p>
+</label><label><input type="radio" name="q12" value="2">
+<b class='option'>c)</b><p>A dialog box will appear asking for permission to create the file.</p>
+</label><label><input type="radio" name="q12" value="3">
+<b class='option'>d)</b><p>The code will print a warning and do nothing because the file does not exist.</p>
+</label><div class="feedback" id="feedback-q12"></div></section>
+<section class="question" id="Question-9-14">
+<h3>Question 9.14<a class="headerlink" href="#Question-9-14" title="Link to this heading">#</a></h3>
+<p>What will happen when the following code is run, assuming the file <code class="docutils literal notranslate"><span class="pre">test.txt</span></code> does exist?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"test.txt"</span><span class="p">,</span> <span class="s2">"w"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s2">"Hello, World!"</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q13" value="0">
+<b class='option'>a)</b><p>A <span class=highlight><span></span><code class="docutils literal notranslate"><span class="ne">FileExistsError</span></code></span> will occur because the file already exists.</p>
+</label><label><input type="radio" name="q13" value="1">
+<b class='option'>b)</b><p>The line will be appended to the file content.</p>
+</label><label><input type="radio" name="q13" value="2">
+<b class='option'>c)</b><p>The file content will be overwritten.</p>
+</label><label><input type="radio" name="q13" value="3">
+<b class='option'>d)</b><p>A dialog box will appear asking for permission to overwrite the file.</p>
+</label><label><input type="radio" name="q13" value="4">
+<b class='option'>e)</b><p>The code will print a warning and do nothing because the file already exists.</p>
+</label><div class="feedback" id="feedback-q13"></div></section>
+<section class="question" id="Question-9-15">
+<h3>Question 9.15<a class="headerlink" href="#Question-9-15" title="Link to this heading">#</a></h3>
+<p>What will be the content of <code class="docutils literal notranslate"><span class="pre">test.txt</span></code> after running the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"test.txt"</span><span class="p">,</span> <span class="s2">"w"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s2">"Hello, World!"</span><span class="p">)</span>
+    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s2">"Goodbye, World!"</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q14" value="0">
+<b class='option'>a)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Hello, World!Goodbye, World!
+</pre></div>
+</div>
+</label><label><input type="radio" name="q14" value="1">
+<b class='option'>b)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Hello, World!
+Goodbye, World!
+</pre></div>
+</div>
+</label><label><input type="radio" name="q14" value="2">
+<b class='option'>c)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Hello, World!\nGoodbye, World!\n
+</pre></div>
+</div>
+</label><label><input type="radio" name="q14" value="3">
+<b class='option'>d)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Hello, World!
+</pre></div>
+</div>
+</label><div class="feedback" id="feedback-q14"></div></section>
+<section class="question" id="Question-9-16">
+<h3>Question 9.16<a class="headerlink" href="#Question-9-16" title="Link to this heading">#</a></h3>
+<p>How many non-empty lines will <code class="docutils literal notranslate"><span class="pre">test.txt</span></code> contain after running the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"test.txt"</span><span class="p">,</span> <span class="s2">"w"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">):</span>
+        <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Line </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q15" value="0">
+<b class='option'>a)</b><p>1</p>
+</label><label><input type="radio" name="q15" value="1">
+<b class='option'>b)</b><p>2</p>
+</label><label><input type="radio" name="q15" value="2">
+<b class='option'>c)</b><p>3</p>
+</label><label><input type="radio" name="q15" value="3">
+<b class='option'>d)</b><p>4</p>
+</label><label><input type="radio" name="q15" value="4">
+<b class='option'>e)</b><p>8</p>
+</label><div class="feedback" id="feedback-q15"></div></section>
+<section class="question" id="Question-9-17">
+<h3>Question 9.17<a class="headerlink" href="#Question-9-17" title="Link to this heading">#</a></h3>
+<p>How many non-empty lines will <code class="docutils literal notranslate"><span class="pre">test.txt</span></code> contain after running the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"test.txt"</span><span class="p">,</span> <span class="s2">"w"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">f</span><span class="o">.</span><span class="n">writelines</span><span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="p">[</span><span class="s2">"A"</span><span class="p">,</span> <span class="s2">"B"</span><span class="p">,</span> <span class="s2">"C"</span><span class="p">,</span> <span class="s2">"D"</span><span class="p">])</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q16" value="0">
+<b class='option'>a)</b><p>1</p>
+</label><label><input type="radio" name="q16" value="1">
+<b class='option'>b)</b><p>2</p>
+</label><label><input type="radio" name="q16" value="2">
+<b class='option'>c)</b><p>3</p>
+</label><label><input type="radio" name="q16" value="3">
+<b class='option'>d)</b><p>4</p>
+</label><label><input type="radio" name="q16" value="4">
+<b class='option'>e)</b><p>8</p>
+</label><div class="feedback" id="feedback-q16"></div></section>
+<section class="question" id="Question-9-18">
+<h3>Question 9.18<a class="headerlink" href="#Question-9-18" title="Link to this heading">#</a></h3>
+<p>What is a CSV file?</p>
+<label><input type="radio" name="q17" value="0">
+<b class='option'>a)</b><p>A file that stores data and requires a CSV reader to open.</p>
+</label><label><input type="radio" name="q17" value="1">
+<b class='option'>b)</b><p>A file that stores data as text, with lines of values separated by commas.</p>
+</label><label><input type="radio" name="q17" value="2">
+<b class='option'>c)</b><p>A file that stores large volumes of text.</p>
+</label><label><input type="radio" name="q17" value="3">
+<b class='option'>d)</b><p>A file that stores only numeric data in a compressed format.</p>
+</label><div class="feedback" id="feedback-q17"></div></section>
+<section class="question" id="Question-9-19">
+<h3>Question 9.19<a class="headerlink" href="#Question-9-19" title="Link to this heading">#</a></h3>
+<p>Say you have the following file.</p>
+<div class="highlight-default notranslate"><div class="sd-card file-content highlight"><code class="filename-label docutils literal notranslate"><span class="pre">data.csv</span></code><pre id="codecell1" tabindex="-1">18.7, 19.2, 20.1
+21.3, 22.5, 23.8</pre></div></div><p>What is the data type of <span class=highlight><span></span><code class="docutils literal notranslate"><span class="n">a</span></code></span> after running the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"data.csv"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">content</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+<span class="n">lines</span> <span class="o">=</span> <span class="n">content</span><span class="o">.</span><span class="n">splitlines</span><span class="p">()</span>
+<span class="n">elements</span> <span class="o">=</span> <span class="n">lines</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">", "</span><span class="p">)</span>
+<span class="n">a</span> <span class="o">=</span> <span class="n">elements</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q18" value="0">
+<b class='option'>a)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">int</span></code></span></p>
+</label><label><input type="radio" name="q18" value="1">
+<b class='option'>b)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">float</span></code></span></p>
+</label><label><input type="radio" name="q18" value="2">
+<b class='option'>c)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">str</span></code></span></p>
+</label><label><input type="radio" name="q18" value="3">
+<b class='option'>d)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">list</span></code></span></p>
+</label><label><input type="radio" name="q18" value="4">
+<b class='option'>e)</b><p><span class=highlight><span></span><code class="docutils literal notranslate"><span class="nb">tuple</span></code></span></p>
+</label><div class="feedback" id="feedback-q18"></div></section>
+<section class="question" id="Question-9-20">
+<h3>Question 9.20<a class="headerlink" href="#Question-9-20" title="Link to this heading">#</a></h3>
+<p>Say you have the following file.</p>
+<div class="highlight-default notranslate"><div class="sd-card file-content highlight"><code class="filename-label docutils literal notranslate"><span class="pre">data.csv</span></code><pre id="codecell1" tabindex="-1">18.7, 19.2, 20.1
+21.3, 22.5, 23.8</pre></div></div><p>What is printed by the following code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"data.csv"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">content</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+<span class="n">lines</span> <span class="o">=</span> <span class="n">content</span><span class="o">.</span><span class="n">splitlines</span><span class="p">()</span>
+<span class="n">elements</span> <span class="o">=</span> <span class="n">lines</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">", "</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">elements</span><span class="p">)</span>
+</pre></div>
+</div>
+<label><input type="radio" name="q19" value="0">
+<b class='option'>a)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>[18.7, 19.2]
+</pre></div>
+</div>
+</label><label><input type="radio" name="q19" value="1">
+<b class='option'>b)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>18.7
+21.3
+</pre></div>
+</div>
+</label><label><input type="radio" name="q19" value="2">
+<b class='option'>c)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>['18.7', '19.2', '20.1']
+</pre></div>
+</div>
+</label><label><input type="radio" name="q19" value="3">
+<b class='option'>d)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>['18.7', '19.2']
+</pre></div>
+</div>
+</label><label><input type="radio" name="q19" value="4">
+<b class='option'>e)</b><div class="highlight-text notranslate"><div class="highlight"><pre><span></span>"18.7"
+"19.2"
+</pre></div>
+</div>
+</label><div class="feedback" id="feedback-q19"></div></section>
+
+        <button class="check-quiz-button" onclick="checkQuiz(this, [2, 16, 2, 2, 2, 8, 2, 8, 2, 2, 4, 1, 4, 4, 8, 4, 16, 4, 4, 4])">Check answers</button> 
+        <button onclick="resetQuiz(this)">Reset</button>
+        <div class="feedback" id="quiz-feedback"></div>
+        </div>    
+        </section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./weeks"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../_scratch/w09.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Week 9: Files</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="week09_inclass.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Week 9: In-Class</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reading-material">Reading Material</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#copy-and-run">Copy-and-Run</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-1-current-working-directory-cwd">Prep 9.1: Current Working Directory (CWD)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-2-accessing-files">Prep 9.2: Accessing Files</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-3-reading-files">Prep 9.3: Reading Files</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-4-other-methods-for-reading-files">Prep 9.4: Other Methods for Reading Files</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-5-more-about-line-breaks">Prep 9.5: More About Line Breaks</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-6-writing-to-files">Prep 9.6: Writing to Files</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-7-other-methods-for-writing-to-files">Prep 9.7: Other Methods for Writing to Files</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prep-9-8-csv-files">Prep 9.8: CSV Files</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#self-quiz">Self Quiz</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-1">Question 9.1</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-2">Question 9.2</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-3">Question 9.3</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-4">Question 9.4</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-5">Question 9.5</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-6">Question 9.6</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-7">Question 9.7</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-8">Question 9.8</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-9">Question 9.9</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-10">Question 9.10</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-11">Question 9.11</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-12">Question 9.12</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-13">Question 9.13</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-14">Question 9.14</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-15">Question 9.15</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-16">Question 9.16</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-17">Question 9.17</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-18">Question 9.18</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-19">Question 9.19</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Question-9-20">Question 9.20</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By DTU Compute
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
