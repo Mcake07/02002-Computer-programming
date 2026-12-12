@@ -17,4 +17,4 @@ class BikeLight:
             return self.state
         elif self.state == 'flash': 
             self.state = 'weak'
-            return self.state
+            return self.stats
