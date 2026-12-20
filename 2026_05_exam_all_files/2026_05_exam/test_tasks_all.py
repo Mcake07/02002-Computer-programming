@@ -1,0 +1,10 @@
+import test_task_01_pendulum_period
+import test_task_02_count_negatives
+import test_task_03_digit_count
+import test_task_04_sequence_difference
+import test_task_05_hour_point_distance
+import test_task_06_buying_options
+import test_task_07_password_analysis
+import test_task_08_intensity_minutes
+import test_task_09_card_player
+import test_task_10_container
